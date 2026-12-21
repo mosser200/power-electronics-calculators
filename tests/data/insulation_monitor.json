@@ -1,0 +1,930 @@
+[
+  {
+    "id": "T1_TIDA010232_RC_SETTLING",
+    "name": "400 V bridge with equal capacitors per pole, ideal bus",
+    "source": "TIDUEZ8D Fig. 1-7 and T59 two-capacitor derivation",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "expect_ok": true,
+    "tol_pct": 1e-05,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 10000.0,
+      "r_ison_kohm": 200.0,
+      "r_iso_min_kohm": 200.0,
+      "r_iso_par_kohm": 196.078431372549,
+      "r_spec_ohm_per_v": 500.0,
+      "i_leak_ma": 2.0,
+      "v_p_v": 101.22247429747418,
+      "v_n_v": -2.0244494859494835,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 1.012224742974742,
+      "t_settle_3tau_ms": 3.036674228924226,
+      "v_sense_p_mv": 178.0518457299458,
+      "v_sense_n_mv": -3.5610369145989154
+    },
+    "warn_excludes": [
+      "FAULT",
+      "WARNING"
+    ]
+  },
+  {
+    "id": "T2_SYMMETRIC_40K_WARNING",
+    "name": "100 ohms/V is the lower warning boundary",
+    "source": "Texas Instruments TIDA-010232 (TIDUEZ8D, April 2026), Sec. 1.3 p. 7 & Table 1-1 p. 8 — https://www.ti.com/lit/ug/tiduez8d/tiduez8d.pdf",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 40,
+      "r_ison_kohm": 40,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "expect_ok": true,
+    "tol_pct": 1e-05,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 40.0,
+      "r_ison_kohm": 40.0,
+      "r_iso_min_kohm": 40.0,
+      "r_iso_par_kohm": 20.0,
+      "r_spec_ohm_per_v": 100.0,
+      "i_leak_ma": 10.0,
+      "v_p_v": 154.65880752663796,
+      "v_n_v": -154.65880752663796,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 0.30931761505327593,
+      "t_settle_3tau_ms": 0.9279528451598278,
+      "v_sense_p_mv": 272.0471548401723,
+      "v_sense_n_mv": -272.0471548401723
+    },
+    "warn_contains": [
+      "WARNING"
+    ],
+    "warn_excludes": [
+      "FAULT"
+    ]
+  },
+  {
+    "id": "T3_INVERSE_SYMMETRICAL_200K",
+    "name": "Rounded inverse voltages for approximately 200 kOhm per pole",
+    "source": "Texas Instruments TIDA-010232 (TIDUEZ8D), Eq. 13-14, p. 6",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 400,
+      "v_p_v": 81.108073,
+      "v_n_v": -81.108073,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "expect_ok": true,
+    "tol_pct": 1e-05,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 199.99999901218217,
+      "r_ison_kohm": 199.99999901218217,
+      "r_iso_min_kohm": 199.99999901218217,
+      "r_iso_par_kohm": 99.99999950609109,
+      "r_spec_ohm_per_v": 499.99999753045546,
+      "i_leak_ma": 2.0000000098781783,
+      "v_p_v": 81.108073,
+      "v_n_v": -81.108073,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 0.811080725994,
+      "t_settle_3tau_ms": 2.433242177982,
+      "v_sense_p_mv": 142.67031310466137,
+      "v_sense_n_mv": -142.67031310466137
+    }
+  },
+  {
+    "id": "T4_INVERSE_ASYMMETRICAL",
+    "name": "800 V inverse case, 582.995186 and 58.299519 kOhm",
+    "source": "Texas Instruments TIDA-010232 (TIDUEZ8D), Eq. 13-14, p. 6",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 800,
+      "v_p_v": 537.535,
+      "v_n_v": -53.7535,
+      "r_st_kohm": 150,
+      "r_sense_ohm": 150,
+      "c_y_nf": 50
+    },
+    "expect_ok": true,
+    "tol_pct": 1e-05,
+    "expected": {
+      "r_warn_kohm": 400.0,
+      "r_fault_kohm": 80.0,
+      "r_isop_kohm": 582.995185894872,
+      "r_ison_kohm": 58.299518589487214,
+      "r_iso_min_kohm": 58.299518589487214,
+      "r_iso_par_kohm": 52.99956235407928,
+      "r_spec_ohm_per_v": 72.87439823685902,
+      "i_leak_ma": 13.722240240663993,
+      "v_p_v": 537.535,
+      "v_n_v": -53.7535,
+      "v_sense_max_mv": 799.2007992007992,
+      "i_branch_max_ma": 5.328005328005328,
+      "p_branch_max_w": 4.262404262404262,
+      "tau_ms": 3.917253965625001,
+      "t_settle_3tau_ms": 11.751761896875003,
+      "v_sense_p_mv": 536.998001998002,
+      "v_sense_n_mv": -53.6998001998002
+    }
+  },
+  {
+    "id": "T5_RAIL_1500V_BATTERY",
+    "name": "1500 V ideal bus, two-capacitor settling estimate",
+    "source": "TIDUEZ8D Fig. 1-7 and T59 two-capacitor derivation",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 1500,
+      "r_isop_kohm": 2000,
+      "r_ison_kohm": 1000,
+      "r_st_kohm": 300,
+      "r_sense_ohm": 150,
+      "c_y_nf": 1000
+    },
+    "expect_ok": true,
+    "tol_pct": 1e-05,
+    "expected": {
+      "r_warn_kohm": 750.0,
+      "r_fault_kohm": 150.0,
+      "r_isop_kohm": 2000.0000000000002,
+      "r_ison_kohm": 1000.0000000000001,
+      "r_iso_min_kohm": 1000.0000000000001,
+      "r_iso_par_kohm": 666.6666666666666,
+      "r_spec_ohm_per_v": 666.6666666666666,
+      "i_leak_ma": 1.5,
+      "v_p_v": 310.45182644072474,
+      "v_n_v": -155.22591322036237,
+      "v_sense_max_mv": 749.6251874062968,
+      "i_branch_max_ma": 4.997501249375313,
+      "p_branch_max_w": 7.496251874062969,
+      "tau_ms": 413.935768587633,
+      "t_settle_3tau_ms": 1241.807305762899,
+      "v_sense_p_mv": 155.14833905083694,
+      "v_sense_n_mv": -77.57416952541847
+    },
+    "warn_contains": [
+      "Slow RC"
+    ]
+  },
+  {
+    "id": "T6_800V_EV_HIGH_CY",
+    "name": "800 V EV pack with 500 nF Y-capacitance settling check",
+    "source": "TIDUEZ8D Fig. 1-7 and T59 two-capacitor derivation",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 800,
+      "r_isop_kohm": 5000,
+      "r_ison_kohm": 5000,
+      "r_st_kohm": 200,
+      "r_sense_ohm": 200,
+      "c_y_nf": 500
+    },
+    "expect_ok": true,
+    "tol_pct": 1e-05,
+    "expected": {
+      "r_warn_kohm": 400.0,
+      "r_fault_kohm": 80.0,
+      "r_isop_kohm": 5000.0,
+      "r_ison_kohm": 5000.0,
+      "r_iso_min_kohm": 5000.0,
+      "r_iso_par_kohm": 2500.0,
+      "r_spec_ohm_per_v": 6250.000000000001,
+      "i_leak_ma": 0.16,
+      "v_p_v": 29.657062439819274,
+      "v_n_v": -29.657062439819274,
+      "v_sense_max_mv": 799.2007992007992,
+      "i_branch_max_ma": 3.996003996003996,
+      "p_branch_max_w": 3.196803196803197,
+      "tau_ms": 185.35664024887052,
+      "t_settle_3tau_ms": 556.0699207466116,
+      "v_sense_p_mv": 29.627435004814462,
+      "v_sense_n_mv": -29.627435004814462
+    }
+  },
+  {
+    "id": "T7_EDGE_LOW_VOLTAGE",
+    "name": "Edge case: VDC below 60 V HV boundary rejected cleanly",
+    "source": "Input validation check (TI TIDA-01513 p. 2: HV >= 60 V)",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 0,
+      "r_isop_kohm": 1000,
+      "r_ison_kohm": 1000,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "expect_ok": false,
+    "error_field": "v_dc_v"
+  },
+  {
+    "id": "T8_EDGE_NEGATIVE_RISO",
+    "name": "Edge case: negative isolation resistance rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": -50,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "expect_ok": false,
+    "error_field": "r_isop_kohm"
+  },
+  {
+    "id": "T9_EDGE_UNPHYSICAL_INVERSE",
+    "name": "Edge case: inverse mode VP + |VN| >= VDC rejected cleanly",
+    "source": "Input validation check (Kirchhoff energy conservation)",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 400,
+      "v_p_v": 250,
+      "v_n_v": -200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "expect_ok": false,
+    "error_field": "v_p_v"
+  },
+  {
+    "id": "T10_EDGE_TEXT_INPUT",
+    "name": "Edge case: non-numeric text rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": "abc",
+      "r_isop_kohm": 1000,
+      "r_ison_kohm": 1000,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "expect_ok": false,
+    "error_field": "v_dc_v"
+  },
+  {
+    "id": "L1_zero",
+    "name": "L1 zero",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 0,
+      "c_y_nf": 10
+    },
+    "error_field": "r_sense_ohm",
+    "source": "T59 resultats.csv",
+    "expect_ok": false
+  },
+  {
+    "id": "L2_negatif",
+    "name": "L2 negatif",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": -1
+    },
+    "error_field": "c_y_nf",
+    "source": "T59 resultats.csv",
+    "expect_ok": false
+  },
+  {
+    "id": "L3_grand",
+    "name": "L3 grand",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 1e+100,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "r_isop_kohm",
+    "source": "T59 resultats.csv",
+    "expect_ok": false
+  },
+  {
+    "id": "L4_vide",
+    "name": "L4 vide",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": "",
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "v_dc_v",
+    "source": "T59 resultats.csv",
+    "expect_ok": false
+  },
+  {
+    "id": "L5_unite",
+    "name": "L5 unite",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": "68.1 V",
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "r_st_kohm",
+    "source": "T59 resultats.csv",
+    "expect_ok": false
+  },
+  {
+    "id": "I1_VP",
+    "name": "I1 VP",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 400,
+      "v_p_v": 0.01,
+      "v_n_v": -81.0923,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "source": "T59 resultats.csv",
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 268.2770262281376,
+      "r_ison_kohm": 2175520.1094,
+      "r_iso_min_kohm": 268.2770262281376,
+      "r_iso_par_kohm": 268.2439473849694,
+      "r_spec_ohm_per_v": 670.692565570344,
+      "i_leak_ma": 1.490996100649512,
+      "v_p_v": 0.01,
+      "v_n_v": -81.0923,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 1.0877600547,
+      "t_settle_3tau_ms": 3.2632801640999998,
+      "v_sense_p_mv": 0.01759014951627089,
+      "v_sense_n_mv": -142.64256816182936
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "I2_VN",
+    "name": "I2 VN",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 400,
+      "v_p_v": 81.0923,
+      "v_n_v": -0.01,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "source": "T59 resultats.csv",
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 2175520.1094,
+      "r_ison_kohm": 268.2770262281376,
+      "r_iso_min_kohm": 268.2770262281376,
+      "r_iso_par_kohm": 268.2439473849694,
+      "r_spec_ohm_per_v": 670.692565570344,
+      "i_leak_ma": 1.490996100649512,
+      "v_p_v": 81.0923,
+      "v_n_v": -0.01,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 1.0877600547,
+      "t_settle_3tau_ms": 3.2632801640999998,
+      "v_sense_p_mv": 142.64256816182936,
+      "v_sense_n_mv": -0.01759014951627089
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "I3_permutation",
+    "name": "I3 permutation",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 200,
+      "r_ison_kohm": 10000,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "source": "T59 resultats.csv",
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 200.0,
+      "r_ison_kohm": 10000.0,
+      "r_iso_min_kohm": 200.0,
+      "r_iso_par_kohm": 196.078431372549,
+      "r_spec_ohm_per_v": 500.0,
+      "i_leak_ma": 2.0,
+      "v_p_v": 2.0244494859494835,
+      "v_n_v": -101.22247429747418,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 1.012224742974742,
+      "t_settle_3tau_ms": 3.036674228924226,
+      "v_sense_p_mv": 3.5610369145989154,
+      "v_sense_n_mv": -178.0518457299458
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "I4_prefixe",
+    "name": "I4 prefixe",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68100,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "r_st_kohm",
+    "source": "T59 resultats.csv",
+    "expect_ok": false
+  },
+  {
+    "id": "I5_egalite",
+    "name": "I5 egalite",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 400,
+      "v_p_v": 120,
+      "v_n_v": -280,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "v_p_v",
+    "source": "T59 resultats.csv",
+    "expect_ok": false
+  },
+  {
+    "id": "IMD_KOHM_39.999",
+    "name": "IMD KOHM 39.999",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 39.999,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "warn_contains": [
+      "FAULT"
+    ],
+    "warn_excludes": [
+      "WARNING"
+    ],
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 10000.0,
+      "r_ison_kohm": 39.999,
+      "r_iso_min_kohm": 39.999,
+      "r_iso_par_kohm": 39.839645402355124,
+      "r_spec_ohm_per_v": 99.9975,
+      "i_leak_ma": 10.000250006250155,
+      "v_p_v": 251.52114347983684,
+      "v_n_v": -1.0060594218049994,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 0.5030297109024997,
+      "t_settle_3tau_ms": 1.5090891327074991,
+      "v_sense_p_mv": 442.4294520313753,
+      "v_sense_n_mv": -1.769673565180298
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "IMD_KOHM_40",
+    "name": "IMD KOHM 40",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 40,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "warn_contains": [
+      "WARNING"
+    ],
+    "warn_excludes": [
+      "FAULT"
+    ],
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 10000.0,
+      "r_ison_kohm": 40.0,
+      "r_iso_min_kohm": 40.0,
+      "r_iso_par_kohm": 39.8406374501992,
+      "r_spec_ohm_per_v": 100.0,
+      "i_leak_ma": 10.0,
+      "v_p_v": 251.51880934490814,
+      "v_n_v": -1.0060752373796324,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 0.5030376186898163,
+      "t_settle_3tau_ms": 1.5091128560694491,
+      "v_sense_p_mv": 442.4253462531365,
+      "v_sense_n_mv": -1.769701385012546
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "IMD_KOHM_40.001",
+    "name": "IMD KOHM 40.001",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 40.001,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "warn_contains": [
+      "WARNING"
+    ],
+    "warn_excludes": [
+      "FAULT"
+    ],
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 10000.0,
+      "r_ison_kohm": 40.001,
+      "r_iso_min_kohm": 40.001,
+      "r_iso_par_kohm": 39.841629497845666,
+      "r_spec_ohm_per_v": 100.0025,
+      "i_leak_ma": 9.999750006249844,
+      "v_p_v": 251.516475253301,
+      "v_n_v": -1.0060910526607292,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 0.5030455263303646,
+      "t_settle_3tau_ms": 1.5091365789910938,
+      "v_sense_p_mv": 442.4212405511011,
+      "v_sense_n_mv": -1.7697292043284594
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "IMD_KOHM_199.999",
+    "name": "IMD KOHM 199.999",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 199.999,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "warn_contains": [
+      "WARNING"
+    ],
+    "warn_excludes": [
+      "FAULT"
+    ],
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 10000.0,
+      "r_ison_kohm": 199.999,
+      "r_iso_min_kohm": 199.999,
+      "r_iso_par_kohm": 196.07747020367356,
+      "r_spec_ohm_per_v": 499.9975,
+      "i_leak_ma": 2.00001000005,
+      "v_p_v": 101.22285233639126,
+      "v_n_v": -2.0244469244425916,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 1.0122234622212958,
+      "t_settle_3tau_ms": 3.0366703866638876,
+      "v_sense_p_mv": 178.0525107060532,
+      "v_sense_n_mv": -3.561032408869994
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "IMD_KOHM_200",
+    "name": "IMD KOHM 200",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "warn_excludes": [
+      "FAULT",
+      "WARNING"
+    ],
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 10000.0,
+      "r_ison_kohm": 200.0,
+      "r_iso_min_kohm": 200.0,
+      "r_iso_par_kohm": 196.078431372549,
+      "r_spec_ohm_per_v": 500.0,
+      "i_leak_ma": 2.0,
+      "v_p_v": 101.22247429747418,
+      "v_n_v": -2.0244494859494835,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 1.012224742974742,
+      "t_settle_3tau_ms": 3.036674228924226,
+      "v_sense_p_mv": 178.0518457299458,
+      "v_sense_n_mv": -3.5610369145989154
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "IMD_KOHM_200.001",
+    "name": "IMD KOHM 200.001",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200.001,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "warn_excludes": [
+      "FAULT",
+      "WARNING"
+    ],
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 10000.0,
+      "r_ison_kohm": 200.001,
+      "r_iso_min_kohm": 200.001,
+      "r_iso_par_kohm": 196.07939254123602,
+      "r_spec_ohm_per_v": 500.00249999999994,
+      "i_leak_ma": 1.9999900000499997,
+      "v_p_v": 101.22209626138084,
+      "v_n_v": -2.0244520474372427,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 1.0122260237186216,
+      "t_settle_3tau_ms": 3.0366780711558645,
+      "v_sense_p_mv": 178.05118075880532,
+      "v_sense_n_mv": -3.5610414202941825
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "IMD_v_p_v_0.00999",
+    "name": "IMD v p v 0.00999",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 400,
+      "v_p_v": 0.00999,
+      "v_n_v": -81.108073,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "v_p_v",
+    "expect_ok": false
+  },
+  {
+    "id": "IMD_v_n_v_-0.00999",
+    "name": "IMD v n v -0.00999",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 400,
+      "v_p_v": 81.108073,
+      "v_n_v": -0.00999,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "v_n_v",
+    "expect_ok": false
+  },
+  {
+    "id": "IMD_v_p_v_400",
+    "name": "IMD v p v 400",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 400,
+      "v_p_v": 400,
+      "v_n_v": -81.108073,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "v_p_v",
+    "expect_ok": false
+  },
+  {
+    "id": "IMD_v_n_v_-400",
+    "name": "IMD v n v -400",
+    "inputs": {
+      "mode": "inverse",
+      "v_dc_v": 400,
+      "v_p_v": 81.108073,
+      "v_n_v": -400,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "v_n_v",
+    "expect_ok": false
+  },
+  {
+    "id": "IMD_INACTIVE",
+    "name": "IMD INACTIVE",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10,
+      "v_p_v": "bad",
+      "v_n_v": null
+    },
+    "expect_ok": true,
+    "expected": {
+      "r_warn_kohm": 200.0,
+      "r_fault_kohm": 40.0,
+      "r_isop_kohm": 10000.0,
+      "r_ison_kohm": 200.0,
+      "r_iso_min_kohm": 200.0,
+      "r_iso_par_kohm": 196.078431372549,
+      "r_spec_ohm_per_v": 500.0,
+      "i_leak_ma": 2.0,
+      "v_p_v": 101.22247429747418,
+      "v_n_v": -2.0244494859494835,
+      "v_sense_max_mv": 703.6059806508356,
+      "i_branch_max_ma": 5.8633831720902965,
+      "p_branch_max_w": 2.3453532688361185,
+      "tau_ms": 1.012224742974742,
+      "t_settle_3tau_ms": 3.036674228924226,
+      "v_sense_p_mv": 178.0518457299458,
+      "v_sense_n_mv": -3.5610369145989154
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "IMD_BAD_MODE",
+    "name": "IMD BAD MODE",
+    "inputs": {
+      "mode": "none",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": 10
+    },
+    "error_field": "mode",
+    "expect_ok": false
+  },
+  {
+    "id": "TYPE_BOOL",
+    "name": "TYPE BOOL",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": true
+    },
+    "error_field": "c_y_nf",
+    "expect_ok": false
+  },
+  {
+    "id": "TYPE_ARRAY",
+    "name": "TYPE ARRAY",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": [
+        1
+      ]
+    },
+    "error_field": "c_y_nf",
+    "expect_ok": false
+  },
+  {
+    "id": "TYPE_BLANK",
+    "name": "TYPE BLANK",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": "  "
+    },
+    "error_field": "c_y_nf",
+    "expect_ok": false
+  },
+  {
+    "id": "TYPE_HEX",
+    "name": "TYPE HEX",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": "0x10"
+    },
+    "error_field": "c_y_nf",
+    "expect_ok": false
+  },
+  {
+    "id": "TYPE_OVERFLOW",
+    "name": "TYPE OVERFLOW",
+    "inputs": {
+      "mode": "forward",
+      "v_dc_v": 400,
+      "r_isop_kohm": 10000,
+      "r_ison_kohm": 200,
+      "r_st_kohm": 68.1,
+      "r_sense_ohm": 120,
+      "c_y_nf": "1e9999"
+    },
+    "error_field": "c_y_nf",
+    "expect_ok": false
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "T1.1",
+    "inputs": {
+      "topo": "vsi3",
+      "vdc": 800,
+      "pkw": 100,
+      "m": 0.9,
+      "cosphi": 0.85,
+      "fsw": 20,
+      "vrip": 2,
+      "tech": "film",
+      "ta": 55,
+      "cunit": 110,
+      "iunit": 30
+    },
+    "expected": {
+      "I_ph,rms (A)": 154.05376496438944,
+      "I_C,rms (A)": 85.31896209865602,
+      "C_min (µF)": 170.20697167755995,
+      "C_design (µF)": 199.07248149422216,
+      "E_design (J)": 63.70319407815109,
+      "N_p": 3
+    }
+  },
+  {
+    "id": "T1.2",
+    "inputs": {
+      "topo": "vsi3",
+      "vdc": 400,
+      "pkw": 15,
+      "m": 0.6,
+      "cosphi": 0.8,
+      "fsw": 10,
+      "vrip": 3,
+      "tech": "elec",
+      "ta": 90,
+      "cunit": 220,
+      "iunit": 8
+    },
+    "expected": {
+      "I_ph,rms (A)": 73.6569563735987,
+      "I_C,rms (A)": 42.2882837002919,
+      "C_min (µF)": 217.0138888888889,
+      "C_design (µF)": 339.0842013888888,
+      "E_design (J)": 27.126736111111104,
+      "N_p": 7
+    }
+  },
+  {
+    "id": "T1.3",
+    "inputs": {
+      "topo": "buck",
+      "vdc": 48,
+      "vout": 24,
+      "pkw": 2.4,
+      "fsw": 50,
+      "vrip": 2.5,
+      "tech": "film",
+      "ta": 75,
+      "cunit": "",
+      "iunit": ""
+    },
+    "expected": {
+      "D": 0.5,
+      "I_C,rms (A)": 50.0,
+      "C_min (µF)": 416.66666666666663,
+      "C_design (µF)": 487.32943469785573,
+      "E_design (J)": 0.5614035087719298
+    }
+  },
+  {
+    "id": "C1.4",
+    "inputs": {
+      "topo": "vsi3",
+      "vdc": 650,
+      "pkw": 50,
+      "m": 0.99,
+      "cosphi": 0.95,
+      "fsw": 16,
+      "vrip": 1.5,
+      "tech": "film",
+      "ta": 60,
+      "cunit": 100,
+      "iunit": 25
+    },
+    "expected": {
+      "I_ph,rms (A)": 77.11193240764435,
+      "I_C,rms (A)": 39.54550647494886,
+      "C_min (µF)": 174.76400742257698,
+      "C_design (µF)": 204.40234786266313,
+      "E_design (J)": 43.17999598598759,
+      "N_p": 3
+    }
+  },
+  {
+    "id": "C1.5",
+    "inputs": {
+      "topo": "vsi3",
+      "load": "i",
+      "iph": 100,
+      "vdc": 400,
+      "m": 0.8,
+      "cosphi": 0,
+      "fsw": 10,
+      "vrip": 2,
+      "tech": "film",
+      "ta": 40,
+      "cunit": "",
+      "iunit": ""
+    },
+    "expected": {
+      "I_ph,rms (A)": 100,
+      "I_C,rms (A)": 46.96078770300993,
+      "C_min (µF)": 441.9417382415922,
+      "C_design (µF)": 516.8909219199909,
+      "E_design (J)": 41.35127375359927
+    }
+  },
+  {
+    "id": "C1.5-orig",
+    "inputs": {
+      "topo": "vsi3",
+      "vdc": 400,
+      "pkw": 50,
+      "m": 0.8,
+      "cosphi": 0,
+      "fsw": 10,
+      "vrip": 2,
+      "tech": "film",
+      "ta": 40,
+      "cunit": "",
+      "iunit": ""
+    },
+    "expected": {
+      "erreur attendue": "cos φ = 0 avec P imposée : courant infini"
+    }
+  },
+  {
+    "id": "C1.6",
+    "inputs": {
+      "topo": "buck",
+      "vdc": 400,
+      "vout": 200,
+      "pkw": 10,
+      "fsw": 25,
+      "vrip": 1,
+      "tech": "elec",
+      "ta": 85,
+      "cunit": 470,
+      "iunit": 5
+    },
+    "expected": {
+      "D": 0.5,
+      "I_C,rms (A)": 25.0,
+      "C_min (µF)": 125.0,
+      "C_design (µF)": 195.31249999999994,
+      "E_design (J)": 15.624999999999996,
+      "N_p": 5
+    }
+  }
+]

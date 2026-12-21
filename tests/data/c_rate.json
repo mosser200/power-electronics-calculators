@@ -1,0 +1,450 @@
+[
+  {
+    "id": "P1",
+    "name": "100 Ah at 5C",
+    "source": "MIT, A Guide to Understanding Battery Specifications, p. 1 — https://web.mit.edu/evt/summary_battery_specifications.pdf",
+    "kind": "published",
+    "published": {
+      "current_a": 500
+    },
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 100,
+      "rate_c": 5
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 500,
+      "rate_c": 5,
+      "minutes": 12,
+      "hours": 0.2
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "P2",
+    "name": "100 Ah at C/2",
+    "source": "MIT, A Guide to Understanding Battery Specifications, p. 1 — https://web.mit.edu/evt/summary_battery_specifications.pdf",
+    "kind": "published",
+    "published": {
+      "current_a": 50
+    },
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 100,
+      "rate_c": 0.5
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 50,
+      "rate_c": 0.5,
+      "minutes": 120,
+      "hours": 2
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "P3",
+    "name": "100 Ah at 100 A",
+    "source": "MIT, A Guide to Understanding Battery Specifications, p. 1 — https://web.mit.edu/evt/summary_battery_specifications.pdf",
+    "kind": "published",
+    "published": {
+      "rate_c": 1,
+      "hours": 1
+    },
+    "inputs": {
+      "mode": "current",
+      "capacity_ah": 100,
+      "current_a": 100
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 100,
+      "rate_c": 1,
+      "minutes": 60,
+      "hours": 1
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "P4",
+    "name": "10 Ah at 0.5C",
+    "source": "University of Tennessee, Battery Nomenclature, p. 25 — https://web.eecs.utk.edu/~dcostine/ECE482/Spring2017/lectures/L1_out.pdf",
+    "kind": "published",
+    "published": {
+      "current_a": 5
+    },
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 10,
+      "rate_c": 0.5
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 5,
+      "rate_c": 0.5,
+      "minutes": 120,
+      "hours": 2
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "P5",
+    "name": "10 Ah at 10C",
+    "source": "University of Tennessee, Battery Nomenclature, p. 25 — https://web.eecs.utk.edu/~dcostine/ECE482/Spring2017/lectures/L1_out.pdf",
+    "kind": "published",
+    "published": {
+      "current_a": 100
+    },
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 10,
+      "rate_c": 10
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 100,
+      "rate_c": 10,
+      "minutes": 6,
+      "hours": 0.1
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "A1",
+    "name": "Small cell",
+    "source": "Analytic test vector, defined for this prototype.",
+    "kind": "analytic",
+    "inputs": {
+      "mode": "current",
+      "capacity_ah": 0.8,
+      "current_a": 0.2
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 0.2,
+      "rate_c": 0.25,
+      "minutes": 240,
+      "hours": 4
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "A2",
+    "name": "Duration to rate",
+    "source": "Analytic test vector, defined for this prototype.",
+    "kind": "analytic",
+    "inputs": {
+      "mode": "duration",
+      "capacity_ah": 24,
+      "minutes": 15
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 96,
+      "rate_c": 4,
+      "minutes": 15,
+      "hours": 0.25
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "A3",
+    "name": "Numeric strings",
+    "source": "Analytic test vector, defined for this prototype.",
+    "kind": "analytic",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": " 2.5 ",
+      "rate_c": "2e-1"
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 0.5,
+      "rate_c": 0.2,
+      "minutes": 300,
+      "hours": 5
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "A4",
+    "name": "Fractional duration",
+    "source": "Analytic test vector, defined for this prototype.",
+    "kind": "analytic",
+    "inputs": {
+      "mode": "duration",
+      "capacity_ah": 2,
+      "minutes": 7.5
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 16,
+      "rate_c": 8,
+      "minutes": 7.5,
+      "hours": 0.125
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "A5",
+    "name": "Lower rate endpoint",
+    "source": "Analytic test vector, defined for this prototype.",
+    "kind": "analytic",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 1,
+      "rate_c": 1e-06
+    },
+    "expect_ok": true,
+    "expected": {
+      "current_a": 1e-06,
+      "rate_c": 1e-06,
+      "minutes": 60000000,
+      "hours": 1000000
+    },
+    "tol_pct": 1e-08
+  },
+  {
+    "id": "B1",
+    "name": "Unconverted rates",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 100,
+      "rate_c": "C/2"
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "rate_c"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "B2",
+    "name": "Negative current",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "current",
+      "capacity_ah": 50,
+      "current_a": -1
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "current_a"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "B3",
+    "name": "Empty duration",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "duration",
+      "capacity_ah": 10,
+      "minutes": ""
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "minutes"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XZ",
+    "name": "Zero",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 0,
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "capacity_ah"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XN",
+    "name": "Negative",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": -1,
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "capacity_ah"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XH",
+    "name": "Too large",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 1e+99,
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "capacity_ah"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XE",
+    "name": "Empty",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": "",
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "capacity_ah"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XU",
+    "name": "Unit suffix",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": "12 V",
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "capacity_ah"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XF",
+    "name": "Overflow",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": "1e999",
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "capacity_ah"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XT",
+    "name": "Boolean",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": true,
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "capacity_ah"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XK",
+    "name": "Null",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": null,
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "capacity_ah"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XL",
+    "name": "Below range",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 1e-20,
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "capacity_ah"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XW",
+    "name": "Unexpected key",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 100,
+      "rate_c": 5,
+      "extra": 4
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "form"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XM",
+    "name": "Unknown mode",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "unknown",
+      "capacity_ah": 100,
+      "rate_c": 5
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "mode"
+    ],
+    "expected": {}
+  },
+  {
+    "id": "XI",
+    "name": "Stale second input",
+    "kind": "boundary",
+    "source": "Prototype validation contract (SPEC.md)",
+    "inputs": {
+      "mode": "rate",
+      "capacity_ah": 100,
+      "rate_c": 5,
+      "minutes": 10
+    },
+    "expect_ok": false,
+    "error_fields": [
+      "form"
+    ],
+    "expected": {}
+  }
+]

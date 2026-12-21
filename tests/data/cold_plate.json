@@ -1,0 +1,283 @@
+[
+  {
+    "id": "T1_MIT_AHTT_EX7_1_LAMINAR_TUBE",
+    "description": "Published worked example: MIT AHTT 6th ed. Example 7.1 pp. 360-361 (1 mm tube, water 0.2 m/s, 6000 W/m2, L=1.788 m -> Re=343, Nu=4.364, h=2791 W/m2K, Twall=74 C)",
+    "source": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf#page=374",
+    "tol_pct": 0.5,
+    "inputs": {
+      "mode": "solve_dt",
+      "channel_shape": "circular",
+      "q_heat_w": 33.703,
+      "t_in_c": 20.0,
+      "flow_lpm": 0.009425,
+      "n_channels": 1,
+      "ch_width_mm": 1.0,
+      "ch_length_m": 1.788,
+      "rho_kg_m3": 989.3,
+      "cp_j_kgk": 4181.87,
+      "mu_pa_s": 0.000577,
+      "k_w_mk": 0.6396,
+      "f_p_add": 0.0,
+      "eta_pump": 0.5,
+      "t_tim_mm": 0.0
+    },
+    "expected": {
+      "d_h_mm": 1.0,
+      "velocity_m_s": 0.2,
+      "reynolds": 343.0,
+      "regime": "laminar",
+      "nusselt": 4.364,
+      "h_w_m2k": 2791.21,
+      "t_wall_max_c": 74.0
+    }
+  },
+  {
+    "id": "T2_MIT_AHTT_EX7_7_TURBULENT_DUCT",
+    "description": "Published worked example: MIT AHTT 6th ed. Example 7.7 p. 384 (0.3x0.3 m square air duct, u=1 m/s -> Dh=300 mm, Re=19011, f=0.02646, Nu=49.82, h=4.371 W/m2K)",
+    "source": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/6/1810/files/2024/04/AHTTv600.pdf#page=398",
+    "tol_pct": 0.5,
+    "inputs": {
+      "mode": "solve_dt",
+      "channel_shape": "rectangular",
+      "q_heat_w": 100.0,
+      "t_in_c": 17.0,
+      "flow_lpm": 5400.0,
+      "n_channels": 1,
+      "ch_width_mm": 300.0,
+      "ch_height_mm": 300.0,
+      "ch_length_m": 15.0,
+      "rho_kg_m3": 1.217,
+      "cp_j_kgk": 973.85,
+      "mu_pa_s": 1.9204e-05,
+      "k_w_mk": 0.02623,
+      "f_p_add": 0.0,
+      "eta_pump": 0.5,
+      "t_tim_mm": 0.0
+    },
+    "expected": {
+      "d_h_mm": 300.0,
+      "velocity_m_s": 1.0,
+      "reynolds": 19011.0,
+      "regime": "turbulent",
+      "friction_factor": 0.02646,
+      "nusselt": 49.82,
+      "h_w_m2k": 4.371
+    }
+  },
+  {
+    "id": "T3_BATPAC_EGW50_LAMINAR_EV",
+    "description": "Argonne BatPaC v5.0 Sec. 8.3.3 & 8.4.2 (pp. 94-97): 50/50 EG/W EV battery cold plate (3 kW, dT=5 C, 12 ch 30x3 mm, L=1.2 m, f_P,add=2.0, eta=0.5)",
+    "source": "https://publications.anl.gov/anlpubs/2022/07/176234.pdf#page=113",
+    "tol_pct": 0.5,
+    "inputs": {
+      "mode": "solve_flow",
+      "channel_shape": "rectangular",
+      "q_heat_w": 3000.0,
+      "t_in_c": 15.0,
+      "dt_clnt_c": 5.0,
+      "n_channels": 12,
+      "ch_width_mm": 30.0,
+      "ch_height_mm": 3.0,
+      "ch_length_m": 1.2,
+      "rho_kg_m3": 1070.0,
+      "cp_j_kgk": 3264.0,
+      "mu_pa_s": 0.0055,
+      "k_w_mk": 0.43,
+      "f_p_add": 2.0,
+      "eta_pump": 0.5,
+      "t_tim_mm": 0.0
+    },
+    "expected": {
+      "d_h_mm": 5.455,
+      "flow_lpm": 10.30786,
+      "velocity_m_s": 0.1591,
+      "reynolds": 168.8,
+      "prandtl": 41.749,
+      "regime": "laminar",
+      "nusselt": 9.396,
+      "h_w_m2k": 740.72,
+      "t_out_c": 20.0,
+      "t_wall_max_c": 29.38,
+      "dp_kpa": 5.081,
+      "p_hyd_w": 0.873,
+      "p_pump_w": 1.746
+    }
+  },
+  {
+    "id": "T4_FAST_CHARGE_TURBULENT_SERPENTINE",
+    "description": "EV fast-charge turbulent 50/50 EG/W serpentine cold plate (4 kW, dT=2.5 C, 2 ch 30x6 mm, L=2.5 m, 1 mm TIM)",
+    "tol_pct": 0.5,
+    "inputs": {
+      "mode": "solve_flow",
+      "channel_shape": "rectangular",
+      "q_heat_w": 4000.0,
+      "t_in_c": 20.0,
+      "dt_clnt_c": 2.5,
+      "n_channels": 2,
+      "ch_width_mm": 30.0,
+      "ch_height_mm": 6.0,
+      "ch_length_m": 2.5,
+      "rho_kg_m3": 1070.0,
+      "cp_j_kgk": 3264.0,
+      "mu_pa_s": 0.0055,
+      "k_w_mk": 0.43,
+      "f_p_add": 1.5,
+      "eta_pump": 0.5,
+      "t_tim_mm": 1.0,
+      "k_tim_w_mk": 2.5
+    },
+    "expected": {
+      "d_h_mm": 10.0,
+      "flow_lpm": 27.48763,
+      "reynolds": 2475.7,
+      "regime": "turbulent",
+      "friction_factor": 0.04859,
+      "nusselt": 31.389,
+      "h_w_m2k": 1349.73,
+      "dt_tim_c": 10.67,
+      "t_wall_max_c": 42.26,
+      "t_cell_base_c": 52.92,
+      "dp_kpa": 26.312,
+      "p_pump_w": 24.108
+    }
+  },
+  {
+    "id": "T5_FIXED_FLOW_RAIL_TRACTION",
+    "description": "Fixed-flow mode (solve_dt) on 50/50 EG/W traction battery cold plate (12 L/min, 2.5 kW, 10 ch 12x3 mm, 1 mm TIM)",
+    "tol_pct": 0.5,
+    "inputs": {
+      "mode": "solve_dt",
+      "channel_shape": "rectangular",
+      "q_heat_w": 2500.0,
+      "t_in_c": 25.0,
+      "flow_lpm": 12.0,
+      "n_channels": 10,
+      "ch_width_mm": 12.0,
+      "ch_height_mm": 3.0,
+      "ch_length_m": 1.5,
+      "rho_kg_m3": 1070.0,
+      "cp_j_kgk": 3264.0,
+      "mu_pa_s": 0.0055,
+      "k_w_mk": 0.43,
+      "f_p_add": 2.0,
+      "eta_pump": 0.5,
+      "t_tim_mm": 1.0,
+      "k_tim_w_mk": 1.5
+    },
+    "expected": {
+      "d_h_mm": 4.8,
+      "reynolds": 518.8,
+      "regime": "laminar",
+      "h_w_m2k": 1063.17,
+      "dt_clnt_c": 3.58,
+      "dt_w2f_c": 13.06,
+      "dt_tim_c": 9.26,
+      "t_out_c": 28.58,
+      "t_wall_max_c": 41.64,
+      "t_cell_base_c": 50.9,
+      "dp_kpa": 28.646,
+      "p_pump_w": 11.458
+    }
+  },
+  {
+    "id": "T6_WATER_BESS_TURBULENT",
+    "description": "Stationary BESS pure water (25 C) turbulent cold plate (4 kW, dT=5 C, 6 ch 16x4 mm, L=1.0 m)",
+    "tol_pct": 0.5,
+    "inputs": {
+      "mode": "solve_flow",
+      "channel_shape": "rectangular",
+      "q_heat_w": 4000.0,
+      "t_in_c": 22.0,
+      "dt_clnt_c": 5.0,
+      "n_channels": 6,
+      "ch_width_mm": 16.0,
+      "ch_height_mm": 4.0,
+      "ch_length_m": 1.0,
+      "rho_kg_m3": 997.0,
+      "cp_j_kgk": 4180.0,
+      "mu_pa_s": 0.00089,
+      "k_w_mk": 0.607,
+      "f_p_add": 1.0,
+      "eta_pump": 0.6,
+      "t_tim_mm": 1.0,
+      "k_tim_w_mk": 3.0
+    },
+    "expected": {
+      "d_h_mm": 6.4,
+      "flow_lpm": 11.51781,
+      "reynolds": 3584.0,
+      "regime": "turbulent",
+      "nusselt": 26.661,
+      "h_w_m2k": 2528.64,
+      "t_wall_max_c": 43.48,
+      "t_cell_base_c": 57.37,
+      "dp_kpa": 1.669,
+      "p_pump_w": 0.534
+    }
+  },
+  {
+    "id": "T7_EDGE_ZERO_HEAT",
+    "description": "Edge case: zero heat load Q=0 W must be rejected",
+    "expect_error": true,
+    "inputs": {
+      "mode": "solve_flow",
+      "channel_shape": "rectangular",
+      "q_heat_w": 0,
+      "t_in_c": 15.0,
+      "dt_clnt_c": 5.0,
+      "n_channels": 12,
+      "ch_width_mm": 30.0,
+      "ch_height_mm": 3.0,
+      "ch_length_m": 1.2
+    }
+  },
+  {
+    "id": "T8_EDGE_NEGATIVE_HEIGHT",
+    "description": "Edge case: negative channel height must be rejected",
+    "expect_error": true,
+    "inputs": {
+      "mode": "solve_flow",
+      "channel_shape": "rectangular",
+      "q_heat_w": 2000.0,
+      "t_in_c": 15.0,
+      "dt_clnt_c": 5.0,
+      "n_channels": 8,
+      "ch_width_mm": 20.0,
+      "ch_height_mm": -3.0,
+      "ch_length_m": 1.0
+    }
+  },
+  {
+    "id": "T9_EDGE_PUMP_EFF_GT_1",
+    "description": "Edge case: pump efficiency > 1.0 must be rejected",
+    "expect_error": true,
+    "inputs": {
+      "mode": "solve_flow",
+      "channel_shape": "rectangular",
+      "q_heat_w": 2000.0,
+      "t_in_c": 15.0,
+      "dt_clnt_c": 5.0,
+      "n_channels": 8,
+      "ch_width_mm": 20.0,
+      "ch_height_mm": 3.0,
+      "ch_length_m": 1.0,
+      "eta_pump": 1.5
+    }
+  },
+  {
+    "id": "T10_EDGE_TEXT_INPUT",
+    "description": "Edge case: non-numeric string input must be rejected without NaN",
+    "expect_error": true,
+    "inputs": {
+      "mode": "solve_flow",
+      "channel_shape": "rectangular",
+      "q_heat_w": "three_kw",
+      "t_in_c": 15.0,
+      "dt_clnt_c": 5.0,
+      "n_channels": 8,
+      "ch_width_mm": 20.0,
+      "ch_height_mm": 3.0,
+      "ch_length_m": 1.0
+    }
+  }
+]

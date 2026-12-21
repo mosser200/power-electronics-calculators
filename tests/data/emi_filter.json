@@ -1,0 +1,829 @@
+[
+  {
+    "id": "T1_SNVA489C_EX1_LMZ23605",
+    "description": "SNVA489C example 1 recalculated by equations (3) to (5), minimum input only",
+    "source": "https://www.ti.com/lit/an/snva489c/snva489c.pdf#page=7",
+    "tol_pct": 1e-05,
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "expected": {
+      "mode": "buck_dm",
+      "duty_cycle": 0.11,
+      "v_noise_dbuv": 76.17130686861378,
+      "att_dm_db": 36.17130686861378,
+      "c_fa_uf": 4.934327245849305,
+      "c_fb_uf": 2.546980574873175,
+      "c_f_rec_uf": 4.934327245849305,
+      "f_res_dm_khz": 79.99999999999999,
+      "f_0_lc_khz": 71.64834404555893,
+      "c_d_min_uf": 80.0,
+      "r_d_opt_ohm": 0.22360679774997896,
+      "v_cd_min_v": null,
+      "c_cm_nf": null,
+      "f_c_cm_khz": null,
+      "l_cm_mh": null
+    },
+    "expect_error": false
+  },
+  {
+    "id": "T2_SNVA489C_EX2_LMZ14202",
+    "description": "SNVA489C example 2 recalculated by equations (3) to (5), minimum input only",
+    "source": "https://www.ti.com/lit/an/snva489c/snva489c.pdf#page=9",
+    "tol_pct": 1e-05,
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 1.6,
+      "c_in_uf": 11,
+      "f_sw_khz": 370,
+      "v_max_dbuv": 40,
+      "l_f_uh": 3.9,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "expected": {
+      "mode": "buck_dm",
+      "duty_cycle": 0.11,
+      "v_noise_dbuv": 82.60179289595312,
+      "att_dm_db": 42.601792895953125,
+      "c_fa_uf": 8.34236195728849,
+      "c_fb_uf": 6.401206726357665,
+      "c_f_rec_uf": 8.34236195728849,
+      "f_res_dm_khz": 37.0,
+      "f_0_lc_khz": 27.902512644464274,
+      "c_d_min_uf": 44.0,
+      "r_d_opt_ohm": 0.5954371961386479,
+      "v_cd_min_v": null,
+      "c_cm_nf": null,
+      "f_c_cm_khz": null,
+      "l_cm_mh": null
+    },
+    "expect_error": false
+  },
+  {
+    "id": "T3_SNVA538_DAMPED_LC",
+    "description": "SNVA538 LC example with 40 V maximum design assumption",
+    "source": "https://www.ti.com/lit/an/snva538/snva538.pdf#page=14",
+    "tol_pct": 1e-05,
+    "inputs": {
+      "mode": "damped_lc",
+      "v_in_v": 40,
+      "l_f_uh": 33,
+      "c_f_uf": 47,
+      "f_sw_khz": 100,
+      "att_cm_db": 0,
+      "c_y_nf": 0,
+      "v_in_max_v": 40
+    },
+    "expected": {
+      "mode": "damped_lc",
+      "duty_cycle": null,
+      "v_noise_dbuv": null,
+      "att_dm_db": 55.7394306905967,
+      "c_fa_uf": null,
+      "c_fb_uf": null,
+      "c_f_rec_uf": 47.0,
+      "f_res_dm_khz": null,
+      "f_0_lc_khz": 4.041236182694926,
+      "c_d_min_uf": 188.0,
+      "r_d_opt_ohm": 0.8379305815963922,
+      "v_cd_min_v": 50.0,
+      "c_cm_nf": null,
+      "f_c_cm_khz": null,
+      "l_cm_mh": null
+    },
+    "expect_error": false
+  },
+  {
+    "id": "T4_RIPPLE_METHOD1_PLUS_CM",
+    "description": "Ripple method and equivalent CM series inductance",
+    "tol_pct": 1e-05,
+    "inputs": {
+      "mode": "ripple_dm",
+      "v_in_v": 24,
+      "v_ripple_p2p_mv": 10,
+      "c_in_uf": 22,
+      "f_sw_khz": 500,
+      "v_max_dbuv": 46,
+      "l_f_uh": 2.2,
+      "att_cm_db": 36,
+      "c_y_nf": 4.7
+    },
+    "expected": {
+      "mode": "ripple_dm",
+      "duty_cycle": null,
+      "v_noise_dbuv": 80.0,
+      "att_dm_db": 34.0,
+      "c_fa_uf": 5.824900529764586,
+      "c_fb_uf": 2.308221988070186,
+      "c_f_rec_uf": 5.824900529764586,
+      "f_res_dm_khz": 50.0,
+      "f_0_lc_khz": 44.45949593401766,
+      "c_d_min_uf": 88.0,
+      "r_d_opt_ohm": 0.31622776601683794,
+      "v_cd_min_v": null,
+      "c_cm_nf": 9.4,
+      "f_c_cm_khz": 62.94627058970836,
+      "l_cm_mh": 0.6800994145804194
+    },
+    "expect_error": false
+  },
+  {
+    "id": "T5_AUTOMOTIVE_CISPR25_DM_CM",
+    "description": "Buck converter with a user-specified 34 dBµV target",
+    "tol_pct": 1e-05,
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 12,
+      "v_out_v": 5.0,
+      "i_out_a": 5.0,
+      "c_in_uf": 33,
+      "f_sw_khz": 400,
+      "v_max_dbuv": 34,
+      "l_f_uh": 3.3,
+      "att_cm_db": 40,
+      "c_y_nf": 2.2
+    },
+    "expected": {
+      "mode": "buck_dm",
+      "duty_cycle": 0.4166666666666667,
+      "v_noise_dbuv": 91.380802116892,
+      "att_dm_db": 57.380802116892,
+      "c_fa_uf": 5.613467370449918,
+      "c_fb_uf": 35.485133757413685,
+      "c_f_rec_uf": 35.485133757413685,
+      "f_res_dm_khz": 21.187568645745067,
+      "f_0_lc_khz": 14.707536620126163,
+      "c_d_min_uf": 132.0,
+      "r_d_opt_ohm": 0.3162277660168379,
+      "v_cd_min_v": null,
+      "c_cm_nf": 4.4,
+      "f_c_cm_khz": 40.0,
+      "l_cm_mh": 3.5980533963898353
+    },
+    "expect_error": false
+  },
+  {
+    "id": "T6_INDUSTRIAL_48V_DM_CM",
+    "description": "Industrial 48V->12V 10A buck at 250 kHz with dual DM + CM filter stage",
+    "tol_pct": 1e-05,
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 48,
+      "v_out_v": 12,
+      "i_out_a": 10,
+      "c_in_uf": 47,
+      "f_sw_khz": 250,
+      "v_max_dbuv": 50,
+      "l_f_uh": 4.7,
+      "att_cm_db": 44,
+      "c_y_nf": 10
+    },
+    "expected": {
+      "mode": "buck_dm",
+      "duty_cycle": 0.25,
+      "v_noise_dbuv": 95.70294780343973,
+      "att_dm_db": 45.70294780343973,
+      "c_fa_uf": 10.560637196920093,
+      "c_fb_uf": 16.62684231944281,
+      "c_f_rec_uf": 16.62684231944281,
+      "f_res_dm_khz": 20.94775905363484,
+      "f_0_lc_khz": 18.003888456193156,
+      "c_d_min_uf": 188.0,
+      "r_d_opt_ohm": 0.31622776601683794,
+      "v_cd_min_v": null,
+      "c_cm_nf": 20.0,
+      "f_c_cm_khz": 19.858205868107035,
+      "l_cm_mh": 3.2116650841368712
+    },
+    "expect_error": false
+  },
+  {
+    "id": "T7_EDGE_VOUT_GT_VIN",
+    "description": "Edge case: V_OUT >= V_IN in buck mode must be rejected",
+    "expect_error": true,
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 12,
+      "v_out_v": 15,
+      "i_out_a": 2,
+      "c_in_uf": 20,
+      "f_sw_khz": 500,
+      "v_max_dbuv": 40,
+      "l_f_uh": 2.2
+    },
+    "error_field": "v_out_v"
+  },
+  {
+    "id": "T8_EDGE_LF_CIN_TOO_SMALL",
+    "description": "Edge case: L_f * C_IN too small to place resonance at f_s/10 (Eq. 4 denominator <= 0)",
+    "expect_error": true,
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 24,
+      "v_out_v": 5,
+      "i_out_a": 2,
+      "c_in_uf": 1.0,
+      "f_sw_khz": 200,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0
+    },
+    "error_field": "l_f_uh"
+  },
+  {
+    "id": "T9_EDGE_PARTIAL_CM",
+    "description": "Edge case: CM attenuation set without Y-capacitor must be rejected cleanly",
+    "expect_error": true,
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 30,
+      "c_y_nf": 0
+    },
+    "error_field": "att_cm_db"
+  },
+  {
+    "id": "T10_EDGE_TEXT_INPUT",
+    "description": "Edge case: non-numeric string input must be rejected without NaN",
+    "expect_error": true,
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": "thirty",
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0
+    },
+    "error_field": "v_in_v"
+  },
+  {
+    "id": "L1_zero",
+    "description": "L1 zero",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 0,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "error_field": "l_f_uh",
+    "source": "T59 resultats.csv",
+    "expect_error": true
+  },
+  {
+    "id": "L2_negatif",
+    "description": "L2 negatif",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": -1,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "error_field": "i_out_a",
+    "source": "T59 resultats.csv",
+    "expect_error": true
+  },
+  {
+    "id": "L3_grand",
+    "description": "L3 grand",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 1e+100,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "error_field": "f_sw_khz",
+    "source": "T59 resultats.csv",
+    "expect_error": true
+  },
+  {
+    "id": "L4_vide",
+    "description": "L4 vide",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": "",
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "error_field": "c_in_uf",
+    "source": "T59 resultats.csv",
+    "expect_error": true
+  },
+  {
+    "id": "L5_unite",
+    "description": "L5 unite",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": "800 V",
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "error_field": "f_sw_khz",
+    "source": "T59 resultats.csv",
+    "expect_error": true
+  },
+  {
+    "id": "E1_sans_Vin",
+    "description": "E1 sans Vin",
+    "inputs": {
+      "mode": "damped_lc",
+      "l_f_uh": 33,
+      "c_f_uf": 47,
+      "f_sw_khz": 100,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "source": "T59 resultats.csv",
+    "expect_error": false,
+    "expected": {
+      "mode": "damped_lc",
+      "duty_cycle": null,
+      "v_noise_dbuv": null,
+      "att_dm_db": 55.7394306905967,
+      "c_fa_uf": null,
+      "c_fb_uf": null,
+      "c_f_rec_uf": 47.0,
+      "f_res_dm_khz": null,
+      "f_0_lc_khz": 4.041236182694926,
+      "c_d_min_uf": 188.0,
+      "r_d_opt_ohm": 0.8379305815963922,
+      "v_cd_min_v": null,
+      "c_cm_nf": null,
+      "f_c_cm_khz": null,
+      "l_cm_mh": null
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "E2_arrondi",
+    "description": "E2 arrondi",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 10000,
+      "v_max_dbuv": 140,
+      "l_f_uh": 10,
+      "att_cm_db": 1,
+      "c_y_nf": 10
+    },
+    "source": "T59 resultats.csv",
+    "warn_contains": [
+      "criterion inactive"
+    ],
+    "expect_error": false,
+    "expected": {
+      "mode": "buck_dm",
+      "duty_cycle": 0.11,
+      "v_noise_dbuv": 54.233106608452644,
+      "att_dm_db": 0,
+      "c_fa_uf": 0.0025333504436403573,
+      "c_fb_uf": null,
+      "c_f_rec_uf": 0.0025333504436403573,
+      "f_res_dm_khz": 1000.0,
+      "f_0_lc_khz": 999.936672255022,
+      "c_d_min_uf": 80.0,
+      "r_d_opt_ohm": 0.7071067811865476,
+      "v_cd_min_v": null,
+      "c_cm_nf": 20.0,
+      "f_c_cm_khz": 9440.608762859234,
+      "l_cm_mh": 1.421052973230265e-05
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "E3_prefixe",
+    "description": "E3 prefixe",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800000,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "error_field": "f_sw_khz",
+    "source": "T59 resultats.csv",
+    "expect_error": true
+  },
+  {
+    "id": "E4_0dB",
+    "description": "E4 0dB",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 140,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "source": "T59 resultats.csv",
+    "warn_contains": [
+      "criterion inactive"
+    ],
+    "expect_error": false,
+    "expected": {
+      "mode": "buck_dm",
+      "duty_cycle": 0.11,
+      "v_noise_dbuv": 76.17130686861378,
+      "att_dm_db": 0,
+      "c_fa_uf": 4.934327245849305,
+      "c_fb_uf": null,
+      "c_f_rec_uf": 4.934327245849305,
+      "f_res_dm_khz": 79.99999999999999,
+      "f_0_lc_khz": 71.64834404555893,
+      "c_d_min_uf": 80.0,
+      "r_d_opt_ohm": 0.22360679774997896,
+      "v_cd_min_v": null,
+      "c_cm_nf": null,
+      "f_c_cm_khz": null,
+      "l_cm_mh": null
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "EMI_BLANK_VIN",
+    "description": "EMI BLANK VIN",
+    "inputs": {
+      "mode": "damped_lc",
+      "v_in_v": "",
+      "l_f_uh": 33,
+      "c_f_uf": 47,
+      "f_sw_khz": 100,
+      "att_cm_db": 0,
+      "c_y_nf": 0,
+      "v_in_max_v": ""
+    },
+    "expect_error": false,
+    "expected": {
+      "mode": "damped_lc",
+      "duty_cycle": null,
+      "v_noise_dbuv": null,
+      "att_dm_db": 55.7394306905967,
+      "c_fa_uf": null,
+      "c_fb_uf": null,
+      "c_f_rec_uf": 47.0,
+      "f_res_dm_khz": null,
+      "f_0_lc_khz": 4.041236182694926,
+      "c_d_min_uf": 188.0,
+      "r_d_opt_ohm": 0.8379305815963922,
+      "v_cd_min_v": null,
+      "c_cm_nf": null,
+      "f_c_cm_khz": null,
+      "l_cm_mh": null
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "EMI_RATING",
+    "description": "EMI RATING",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0,
+      "v_in_max_v": 48
+    },
+    "expect_error": false,
+    "expected": {
+      "mode": "buck_dm",
+      "duty_cycle": 0.11,
+      "v_noise_dbuv": 76.17130686861378,
+      "att_dm_db": 36.17130686861378,
+      "c_fa_uf": 4.934327245849305,
+      "c_fb_uf": 2.546980574873175,
+      "c_f_rec_uf": 4.934327245849305,
+      "f_res_dm_khz": 79.99999999999999,
+      "f_0_lc_khz": 71.64834404555893,
+      "c_d_min_uf": 80.0,
+      "r_d_opt_ohm": 0.22360679774997896,
+      "v_cd_min_v": 60.0,
+      "c_cm_nf": null,
+      "f_c_cm_khz": null,
+      "l_cm_mh": null
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "EMI_MAX_TOO_LOW",
+    "description": "EMI MAX TOO LOW",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0,
+      "v_in_max_v": 29
+    },
+    "error_field": "v_in_max_v",
+    "expect_error": true
+  },
+  {
+    "id": "EMI_OTHER_PARTIAL",
+    "description": "EMI OTHER PARTIAL",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 1
+    },
+    "error_field": "c_y_nf",
+    "expect_error": true
+  },
+  {
+    "id": "EMI_BAD_OPTION",
+    "description": "EMI BAD OPTION",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0,
+      "v_in_max_v": "48 W"
+    },
+    "error_field": "v_in_max_v",
+    "expect_error": true
+  },
+  {
+    "id": "EMI_INACTIVE",
+    "description": "EMI INACTIVE",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0,
+      "c_f_uf": "bad",
+      "v_ripple_p2p_mv": -100
+    },
+    "expect_error": false,
+    "expected": {
+      "mode": "buck_dm",
+      "duty_cycle": 0.11,
+      "v_noise_dbuv": 76.17130686861378,
+      "att_dm_db": 36.17130686861378,
+      "c_fa_uf": 4.934327245849305,
+      "c_fb_uf": 2.546980574873175,
+      "c_f_rec_uf": 4.934327245849305,
+      "f_res_dm_khz": 79.99999999999999,
+      "f_0_lc_khz": 71.64834404555893,
+      "c_d_min_uf": 80.0,
+      "r_d_opt_ohm": 0.22360679774997896,
+      "v_cd_min_v": null,
+      "c_cm_nf": null,
+      "f_c_cm_khz": null,
+      "l_cm_mh": null
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "EMI_CM_UNDERFLOW",
+    "description": "EMI CM UNDERFLOW",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 100,
+      "c_y_nf": 1e-310
+    },
+    "error_field": "c_y_nf",
+    "expect_error": true
+  },
+  {
+    "id": "EMI_BAD_MODE",
+    "description": "EMI BAD MODE",
+    "inputs": {
+      "mode": "no",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": 0,
+      "c_y_nf": 0
+    },
+    "error_field": "mode",
+    "expect_error": true
+  },
+  {
+    "id": "EMI_ZERO_ATT",
+    "description": "EMI ZERO ATT",
+    "inputs": {
+      "mode": "ripple_dm",
+      "v_in_v": 24,
+      "v_ripple_p2p_mv": 10,
+      "c_in_uf": 22,
+      "f_sw_khz": 500,
+      "v_max_dbuv": 80,
+      "l_f_uh": 2.2,
+      "att_cm_db": 36,
+      "c_y_nf": 4.7
+    },
+    "warn_contains": [
+      "criterion inactive"
+    ],
+    "expect_error": false,
+    "expected": {
+      "mode": "ripple_dm",
+      "duty_cycle": null,
+      "v_noise_dbuv": 80.0,
+      "att_dm_db": 0,
+      "c_fa_uf": 5.824900529764586,
+      "c_fb_uf": null,
+      "c_f_rec_uf": 5.824900529764586,
+      "f_res_dm_khz": 50.0,
+      "f_0_lc_khz": 44.45949593401766,
+      "c_d_min_uf": 88.0,
+      "r_d_opt_ohm": 0.31622776601683794,
+      "v_cd_min_v": null,
+      "c_cm_nf": 9.4,
+      "f_c_cm_khz": 62.94627058970836,
+      "l_cm_mh": 0.6800994145804194
+    },
+    "tol_pct": 1e-05
+  },
+  {
+    "id": "TYPE_BOOL",
+    "description": "TYPE BOOL",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": true,
+      "c_y_nf": 0
+    },
+    "error_field": "att_cm_db",
+    "expect_error": true
+  },
+  {
+    "id": "TYPE_ARRAY",
+    "description": "TYPE ARRAY",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": [
+        1
+      ],
+      "c_y_nf": 0
+    },
+    "error_field": "att_cm_db",
+    "expect_error": true
+  },
+  {
+    "id": "TYPE_BLANK",
+    "description": "TYPE BLANK",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": "  ",
+      "c_y_nf": 0
+    },
+    "error_field": "att_cm_db",
+    "expect_error": true
+  },
+  {
+    "id": "TYPE_HEX",
+    "description": "TYPE HEX",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": "0x10",
+      "c_y_nf": 0
+    },
+    "error_field": "att_cm_db",
+    "expect_error": true
+  },
+  {
+    "id": "TYPE_OVERFLOW",
+    "description": "TYPE OVERFLOW",
+    "inputs": {
+      "mode": "buck_dm",
+      "v_in_v": 30,
+      "v_out_v": 3.3,
+      "i_out_a": 3.0,
+      "c_in_uf": 20,
+      "f_sw_khz": 800,
+      "v_max_dbuv": 40,
+      "l_f_uh": 1.0,
+      "att_cm_db": "1e9999",
+      "c_y_nf": 0
+    },
+    "error_field": "att_cm_db",
+    "expect_error": true
+  }
+]

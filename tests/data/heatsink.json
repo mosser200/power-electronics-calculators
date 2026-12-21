@@ -1,0 +1,209 @@
+[
+  {
+    "id": "T1_AN1057_TO220_4W",
+    "name": "Published worked example: Infineon AN-1057 pp. 12-13 (TO-220, 4 W, Tj=150 C, Ta=50 C)",
+    "source": "Infineon / IR AN-1057, Heatsink Characteristics, pp. 12-13 — https://www.infineon.com/assets/row/public/documents/24/42/an-1057.pdf",
+    "inputs": {
+      "pd_w": 4,
+      "n_dev": 1,
+      "ta_c": 50,
+      "tj_max_c": 150,
+      "rth_jc": 3.0,
+      "tim_mode": "direct",
+      "rth_cs": 1.13,
+      "rth_sa_cand": "",
+      "rvol_cm3": 650
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "rth_sa_req": 20.87,
+      "dt_sa_req": 83.48,
+      "tj_c": 150.0,
+      "pd_max_w": 4.0
+    }
+  },
+  {
+    "id": "T2_SLVA462_TPS54325_25C",
+    "name": "Published worked example: TI SLVA462 p. 1 (TPS54325, theta_JA=44.5 C/W, Ta=25 C -> 2.25 W, 22.5 mW/C)",
+    "source": "Texas Instruments SLVA462 (May 2011), p. 1, Eq. 2 — https://www.ti.com/lit/an/slva462/slva462.pdf",
+    "inputs": {
+      "pd_w": 1.0,
+      "n_dev": 1,
+      "ta_c": 25,
+      "tj_max_c": 125,
+      "rth_jc": 44.5,
+      "tim_mode": "direct",
+      "rth_cs": 0,
+      "rth_sa_cand": 0,
+      "rvol_cm3": 650
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "rth_ja_eff": 44.5,
+      "pd_max_w": 2.2472,
+      "derating_mw_c": 22.472
+    }
+  },
+  {
+    "id": "T3_SLVA462_TPS54325_85C",
+    "name": "Published worked example: TI SLVA462 p. 1 (TPS54325 at Ta=85 C -> 0.90 W)",
+    "source": "Texas Instruments SLVA462 (May 2011), p. 1 — https://www.ti.com/lit/an/slva462/slva462.pdf",
+    "inputs": {
+      "pd_w": 0.5,
+      "n_dev": 1,
+      "ta_c": 85,
+      "tj_max_c": 125,
+      "rth_jc": 44.5,
+      "tim_mode": "direct",
+      "rth_cs": 0,
+      "rth_sa_cand": 0,
+      "rvol_cm3": 650
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "pd_max_w": 0.8989,
+      "tj_c": 107.25
+    }
+  },
+  {
+    "id": "T4_AN1057_TIM_SILICON_RUBBER",
+    "name": "Published table verification: Infineon AN-1057 p. 4 (0.005 in silicone rubber, k=0.472, TO-220 -> 1.74 C/W)",
+    "source": "Infineon / IR AN-1057, p. 4, Conduction Resistance Table — https://www.infineon.com/assets/row/public/documents/24/42/an-1057.pdf",
+    "inputs": {
+      "pd_w": 10,
+      "n_dev": 1,
+      "ta_c": 40,
+      "tj_max_c": 150,
+      "rth_jc": 1.5,
+      "tim_mode": "calc",
+      "tim_t_mm": 0.127,
+      "tim_k": 0.472,
+      "tim_a_mm2": 154.4,
+      "rth_sa_cand": "",
+      "rvol_cm3": 200
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "rth_cs_eff": 1.7426,
+      "rth_sa_req": 7.7574,
+      "vol_est_cm3": 25.78
+    }
+  },
+  {
+    "id": "T5_SHARED_HEATSINK_6_SIC",
+    "name": "6 SiC MOSFETs sharing one 3-phase inverter heatsink (50 W each, forced air 500 LFM)",
+    "source": "Independent thermal network calculation (TI SLVA462 Eq. 3-4)",
+    "inputs": {
+      "pd_w": 50,
+      "n_dev": 6,
+      "ta_c": 45,
+      "tj_max_c": 150,
+      "rth_jc": 0.45,
+      "tim_mode": "direct",
+      "rth_cs": 0.25,
+      "rth_sa_cand": 0.18,
+      "rvol_cm3": 115
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "p_total_w": 300.0,
+      "rth_sa_req": 0.2333,
+      "ts_c": 99.0,
+      "tc_c": 111.5,
+      "tj_c": 134.0,
+      "tj_margin_c": 16.0
+    }
+  },
+  {
+    "id": "T6_UNDERSIZED_INTERNAL_RISE",
+    "name": "Internal junction-to-sink rise exceeds budget (Rth,sa,req < 0 triggers warning)",
+    "source": "TI SLVA462 Eq. 4 boundary behavior",
+    "inputs": {
+      "pd_w": 80,
+      "n_dev": 1,
+      "ta_c": 50,
+      "tj_max_c": 150,
+      "rth_jc": 1.1,
+      "tim_mode": "direct",
+      "rth_cs": 0.4,
+      "rth_sa_cand": "",
+      "rvol_cm3": 200
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "rth_sa_req": -0.25,
+      "vol_est_cm3": 0.0,
+      "tj_c": 170.0
+    }
+  },
+  {
+    "id": "T7_EDGE_ZERO_POWER",
+    "name": "Edge case: zero power rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "pd_w": 0,
+      "n_dev": 1,
+      "ta_c": 40,
+      "tj_max_c": 150,
+      "rth_jc": 1.5,
+      "tim_mode": "direct",
+      "rth_cs": 0.5,
+      "rvol_cm3": 650
+    },
+    "expect_ok": false
+  },
+  {
+    "id": "T8_EDGE_TA_ABOVE_TJMAX",
+    "name": "Edge case: ambient temperature >= Tj,max rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "pd_w": 10,
+      "n_dev": 1,
+      "ta_c": 150,
+      "tj_max_c": 150,
+      "rth_jc": 1.5,
+      "tim_mode": "direct",
+      "rth_cs": 0.5,
+      "rvol_cm3": 650
+    },
+    "expect_ok": false
+  },
+  {
+    "id": "T9_EDGE_NEGATIVE_RTH",
+    "name": "Edge case: negative Rth,jc rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "pd_w": 10,
+      "n_dev": 1,
+      "ta_c": 40,
+      "tj_max_c": 150,
+      "rth_jc": -1.0,
+      "tim_mode": "direct",
+      "rth_cs": 0.5,
+      "rvol_cm3": 650
+    },
+    "expect_ok": false
+  },
+  {
+    "id": "T10_EDGE_TEXT_INPUT",
+    "name": "Edge case: non-numeric text rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "pd_w": "abc",
+      "n_dev": 1,
+      "ta_c": 40,
+      "tj_max_c": 150,
+      "rth_jc": 1.5,
+      "tim_mode": "direct",
+      "rth_cs": 0.5,
+      "rvol_cm3": 650
+    },
+    "expect_ok": false
+  }
+]

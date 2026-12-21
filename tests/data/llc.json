@@ -1,0 +1,240 @@
+[
+  {
+    "id": "T1_AN2450_400W",
+    "name": "Published worked example: ST AN2450 Sec. 7 Table 1 (400 W, 390 V -> 200 V, 120 kHz)",
+    "source": "STMicroelectronics AN2450 Rev 6 (2014), Sec. 7, Table 1, p. 26 — https://www.st.com/resource/en/application_note/an2450-llc-resonant-halfbridge-converter-design-guideline-stmicroelectronics.pdf",
+    "inputs": {
+      "vdc_min": 320,
+      "vdc_nom": 390,
+      "vdc_max": 420,
+      "vout": 200,
+      "pout": 400,
+      "fr_khz": 120,
+      "fmax_khz": 150,
+      "td_ns": 270,
+      "czvs_pf": 350,
+      "kq": 0.85
+    },
+    "expect_ok": true,
+    "tol_pct": 1.8,
+    "expected": {
+      "n": 0.975,
+      "m_max": 1.22,
+      "m_min": 0.93,
+      "fn_max": 1.25,
+      "r_ac_ohm": 77.05,
+      "lambda": 0.2137,
+      "q_zvs1": 0.4146,
+      "q_zvs2": 1.01,
+      "q_zvs": 0.4146,
+      "fmin_khz": 80.6,
+      "z0_ohm": 31.95,
+      "cr_nf": 41.51,
+      "lr_uh": 42.37,
+      "lm_uh": 198.3
+    }
+  },
+  {
+    "id": "T2_SLUAAL2_180W",
+    "name": "Published worked example: TI SLUAAL2 Sec. 1.2.2 UCC25640EVM-020 (180 W, 390 V -> 12 V, 100 kHz)",
+    "source": "Texas Instruments SLUAAL2 (June 2022), Sec. 1.2.2, Eq. 24-35, pp. 7-8 — https://www.ti.com/lit/an/sluaal2/sluaal2.pdf",
+    "inputs": {
+      "vdc_min": 365,
+      "vdc_nom": 390,
+      "vdc_max": 410,
+      "vout": 12,
+      "pout": 180,
+      "fr_khz": 100,
+      "fmax_khz": 150,
+      "td_ns": 200,
+      "czvs_pf": 200,
+      "kq": 0.9,
+      "n_override": 16.5,
+      "q_override": 0.285714,
+      "lam_override": 0.181474
+    },
+    "expect_ok": true,
+    "tol_pct": 2.5,
+    "expected": {
+      "n": 16.5,
+      "r_ac_ohm": 176.542,
+      "z0_ohm": 50.44,
+      "cr_nf": 31.55,
+      "lr_uh": 80.28,
+      "lp_open_uh": 522.6,
+      "k_coupling": 0.92
+    }
+  },
+  {
+    "id": "T3_EV_OBC_3300W",
+    "name": "3.3 kW EV on-board charger (400 V PFC bus -> 400 V battery, 100 kHz)",
+    "source": "Independent verification using ST AN2450 Eq. 54-64",
+    "inputs": {
+      "vdc_min": 360,
+      "vdc_nom": 400,
+      "vdc_max": 430,
+      "vout": 400,
+      "pout": 3300,
+      "fr_khz": 100,
+      "fmax_khz": 140,
+      "td_ns": 200,
+      "czvs_pf": 500,
+      "kq": 0.9
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "n": 0.5,
+      "m_max": 1.1111,
+      "m_min": 0.9302,
+      "r_ac_ohm": 9.8251,
+      "lambda": 0.1531
+    }
+  },
+  {
+    "id": "T4_SERVER_48V_1000W",
+    "name": "1 kW 48 V telecom / server PSU (380 V -> 48 V, 150 kHz)",
+    "source": "Independent verification using ST AN2450 Eq. 54-64",
+    "inputs": {
+      "vdc_min": 350,
+      "vdc_nom": 380,
+      "vdc_max": 410,
+      "vout": 48,
+      "pout": 1000,
+      "fr_khz": 150,
+      "fmax_khz": 210,
+      "td_ns": 150,
+      "czvs_pf": 300,
+      "kq": 0.9
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "n": 3.9583,
+      "m_max": 1.0857,
+      "m_min": 0.9268,
+      "fn_max": 1.4,
+      "r_ac_ohm": 29.2615
+    }
+  },
+  {
+    "id": "T5_HIGH_CZVS_NOLOAD_LIMIT",
+    "name": "High stray capacitance where no-load Qzvs,2 constrains Q below Qzvs,1",
+    "source": "ST AN2450 Eq. 61-62",
+    "inputs": {
+      "vdc_min": 320,
+      "vdc_nom": 390,
+      "vdc_max": 420,
+      "vout": 200,
+      "pout": 400,
+      "fr_khz": 120,
+      "fmax_khz": 150,
+      "td_ns": 150,
+      "czvs_pf": 1500,
+      "kq": 0.9
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "q_zvs2": 0.13114,
+      "q_zvs": 0.13114
+    }
+  },
+  {
+    "id": "T6_HV_800V_BUS",
+    "name": "800 V SiC industrial converter (720-850 V -> 48 V, 2 kW, 200 kHz)",
+    "source": "Independent verification using ST AN2450 Eq. 54-64",
+    "inputs": {
+      "vdc_min": 720,
+      "vdc_nom": 800,
+      "vdc_max": 850,
+      "vout": 48,
+      "pout": 2000,
+      "fr_khz": 200,
+      "fmax_khz": 260,
+      "td_ns": 120,
+      "czvs_pf": 250,
+      "kq": 0.9
+    },
+    "expect_ok": true,
+    "tol_pct": 0.5,
+    "expected": {
+      "n": 8.3333,
+      "m_max": 1.1111,
+      "m_min": 0.9412,
+      "r_ac_ohm": 64.8456
+    }
+  },
+  {
+    "id": "T7_EDGE_ZERO_POWER",
+    "name": "Edge case: zero output power rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "vdc_min": 320,
+      "vdc_nom": 390,
+      "vdc_max": 420,
+      "vout": 200,
+      "pout": 0,
+      "fr_khz": 120,
+      "fmax_khz": 150,
+      "td_ns": 270,
+      "czvs_pf": 350,
+      "kq": 0.85
+    },
+    "expect_ok": false
+  },
+  {
+    "id": "T8_EDGE_NEGATIVE_FREQ",
+    "name": "Edge case: negative resonant frequency rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "vdc_min": 320,
+      "vdc_nom": 390,
+      "vdc_max": 420,
+      "vout": 200,
+      "pout": 400,
+      "fr_khz": -100,
+      "fmax_khz": 150,
+      "td_ns": 270,
+      "czvs_pf": 350,
+      "kq": 0.85
+    },
+    "expect_ok": false
+  },
+  {
+    "id": "T9_EDGE_INVERTED_VIN",
+    "name": "Edge case: Vdc,min >= Vdc,nom rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "vdc_min": 400,
+      "vdc_nom": 390,
+      "vdc_max": 420,
+      "vout": 200,
+      "pout": 400,
+      "fr_khz": 120,
+      "fmax_khz": 150,
+      "td_ns": 270,
+      "czvs_pf": 350,
+      "kq": 0.85
+    },
+    "expect_ok": false
+  },
+  {
+    "id": "T10_EDGE_TEXT_INPUT",
+    "name": "Edge case: non-numeric text input rejected cleanly",
+    "source": "Input validation check",
+    "inputs": {
+      "vdc_min": "abc",
+      "vdc_nom": 390,
+      "vdc_max": 420,
+      "vout": 200,
+      "pout": 400,
+      "fr_khz": 120,
+      "fmax_khz": 150,
+      "td_ns": 270,
+      "czvs_pf": 350,
+      "kq": 0.85
+    },
+    "expect_ok": false
+  }
+]
