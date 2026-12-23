@@ -73,3 +73,12 @@ Run `python -m pytest -q -k shunt` for one model. Battery runtime and semiconduc
 ## License
 
 [MIT](LICENSE). References and their supporting publications remain with their respective rights holders.
+## Open technical notes and author
+
+- **Interactive web calculators (no login, free):** [yasser-engineering.com/tools/](https://yasser-engineering.com/tools/)
+- **Companion worked benchmarks (MIT):** [power-electronics-calculators-examples](https://github.com/mosser200/power-electronics-calculators-examples) (HV precharge RK4 ODE, weak-grid LCL SCR shift, BESS POI-to-BOL, 48 V BMS stage)
+- **Open-access technical notes (Zenodo / CERN, CC BY 4.0):**
+  - LCL filter weak-grid resonance & HV precharge adiabatic energy: [DOI 10.5281/zenodo.25230478](https://doi.org/10.5281/zenodo.25230478)
+  - Utility-scale LFP BESS (POI to BOL) & 48 V BMS power stage: [DOI 10.5281/zenodo.25349057](https://doi.org/10.5281/zenodo.25349057)
+  - LFP cell heat generation & hot-climate thermal headroom (Bernardi balance, 45 °C BESS): [DOI 10.5281/zenodo.25535399](https://doi.org/10.5281/zenodo.25535399)
+- **Author:** Mohamed Yasser El Mekadem — [ORCID 0009-0009-9745-8483](https://orcid.org/0009-0009-9745-8483)
