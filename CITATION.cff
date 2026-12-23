@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Power Electronics Calculators"
+message: "If you use these Python reference implementations or regression test vectors, please cite this repository."
+type: software
+authors:
+  - family-names: "El Mekadem"
+    given-names: "Mohamed Yasser"
+    orcid: "https://orcid.org/0009-0009-9745-8483"
+repository-code: "https://github.com/mosser200/power-electronics-calculators"
+url: "https://yasser-engineering.com/tools/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - power-electronics
+  - battery-management-system
+  - bms
+  - bess
+  - lfp-battery
+  - thermal-management
+  - inverter
+  - engineering-calculators
