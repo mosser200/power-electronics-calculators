@@ -48,6 +48,7 @@ The web links lead to the input conventions, equations and references for each m
 | [c_rate](src/power_electronics_calculators/c_rate.py) | Battery current and nominal duration · [cases](tests/data/c_rate.json) | [Open](https://yasser-engineering.com/tools/battery-c-rate-calculator/) | MIT Electric Vehicle Team, A Guide to Understanding Battery Specifications |
 | [mppt](src/power_electronics_calculators/mppt.py) | MPPT output current and clipping · [cases](tests/data/mppt.json) | [Open](https://yasser-engineering.com/tools/mppt-charge-controller-calculator/) | Morningstar, TriStar MPPT Wind Charging Control Info, p. 5 |
 | [inverter](src/power_electronics_calculators/inverter.py) | PWM conversion between bus and line voltage · [cases](tests/data/inverter.json) | [Open](https://yasser-engineering.com/tools/three-phase-inverter-calculator/) | Sabry, JESA, equations 14–15 |
+| [data_center_battery](src/power_electronics_calculators/data_center_battery.py) | Data center backup battery and load-smoothing sizing · [cases](tests/data/data_center_battery.json) | [Open](https://yasser-engineering.com/tools/data-center-battery-calculator/) | DOE/LBNL PUE slide 21; Sungrow ST5015kWh-2500kW-2h |
 
 ## Working with the models
 
@@ -73,9 +74,11 @@ Run `python -m pytest -q -k shunt` for one model. Battery runtime and semiconduc
 ## License
 
 [MIT](LICENSE). References and their supporting publications remain with their respective rights holders.
+
 ## Open technical notes and author
 
-- **Interactive web calculators (no login, free):** [yasser-engineering.com/tools/](https://yasser-engineering.com/tools/)
+- **Interactive web calculators (28 calculators, no login, free):** [yasser-engineering.com/tools/](https://yasser-engineering.com/tools/)
+- **Structured reading path (batteries, power electronics and HIL):** [yasser-engineering.com/reading-path/](https://yasser-engineering.com/reading-path/)
 - **Companion worked benchmarks (MIT):** [power-electronics-calculators-examples](https://github.com/mosser200/power-electronics-calculators-examples) (HV precharge RK4 ODE, weak-grid LCL SCR shift, BESS POI-to-BOL, 48 V BMS stage)
 - **Open-access technical notes (Zenodo / CERN, CC BY 4.0):**
   - LCL filter weak-grid resonance & HV precharge adiabatic energy: [DOI 10.5281/zenodo.25230478](https://doi.org/10.5281/zenodo.25230478)
