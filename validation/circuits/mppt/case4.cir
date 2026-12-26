@@ -1,0 +1,13 @@
+* nameplate power typed for a summer noon, cell at 68 C
+Iph 0 d 9.22403456986091
+Bd d 0 I=1.068006604438441e-07*(exp(V(d)/2.206182666107664)-1)
+Rsh d 0 635.914692631579
+Rs d p 0.293203
+Vp p x 0
+* the converter draws its power at the module voltage and returns it to the battery with 96 % efficiency
+Vx x 0 0
+Bo 0 b I=0.96*V(x)*I(Vp)/max(V(b),1)
+Rb b e 0.02
+Ve e 0 25.6
+.dc Vx 5 50 0.02
+.end

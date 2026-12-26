@@ -1,0 +1,13 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+snubber-calculator,"20 V half bridge, Nexperia AN11160 values",normal,ringing frequency,MHz,91.74,91.7353,0.00508261,
+snubber-calculator,"20 V half bridge, Nexperia AN11160 values",normal,loss in Rs over a full cycle,W,0.104211,0.249161,-58.1754,of which 61 % while the node rises
+snubber-calculator,"400 V SiC leg, 25 nH and 200 pF",normal,ringing frequency,MHz,71.1763,71.1726,0.0050826,
+snubber-calculator,"400 V SiC leg, 25 nH and 200 pF",normal,loss in Rs over a full cycle,W,2.16125,5.28022,-59.0689,of which 61 % while the node rises
+snubber-calculator,"flyback clamp, 150 uH leakage, 0.4 A",normal,clamp voltage,V,150,149.8,0.133422,
+snubber-calculator,"flyback clamp, 150 uH leakage, 0.4 A",normal,clamp ripple,V,15,14.1952,5.66948,
+snubber-calculator,"flyback clamp, 150 uH leakage, 0.4 A",normal,clamp power,W,1.608,1.60494,0.190366,
+snubber-calculator,"same leg, Coss that varies with voltage",limit,ringing frequency,MHz,71.1763,68.9606,3.213,
+snubber-calculator,"same leg, Coss that varies with voltage",limit,loss in Rs over a full cycle,W,2.16125,6.49765,-66.738,of which 68 % while the node rises
+snubber-calculator,"flyback clamp, slow diode (500 ns recovery)",limit,clamp voltage,V,150,147.262,1.85903,
+snubber-calculator,"flyback clamp, slow diode (500 ns recovery)",limit,clamp ripple,V,15,14.8903,0.736386,
+snubber-calculator,"flyback clamp, slow diode (500 ns recovery)",limit,clamp power,W,1.608,1.551,3.67499,

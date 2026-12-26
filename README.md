@@ -1,6 +1,6 @@
 # Power electronics calculators
 
-Reproduce a converter, battery or thermal design calculation locally. Each module accepts a mapping through `compute(inputs)`. A matching fixture shows the field names, units and return values for a complete example.
+Reproduce a converter, battery or thermal design calculation locally across **22 Python modules**. Each module accepts a mapping through `compute(inputs)`. A matching fixture shows the field names, units and return values for a complete example.
 
 ## Install and run
 
@@ -70,6 +70,16 @@ Newer calculators may return an envelope with `ok`, `outputs` and errors. Older 
 Each recorded value is compared against a saved target. Where a fixture specifies a percentage tolerance the test uses it. Otherwise the relative tolerance is 1e-7. An absolute floor of 1e-10 covers floating-point cancellation near zero. The tests also check declared error fields, exclusions, warnings and rounded published results. The separate cold plate, LLC and heatsink implementations under `tests/` have independent input conventions and separate regression vectors.
 
 Run `python -m pytest -q -k shunt` for one model. Battery runtime and semiconductor switching tests include numerical integration and take longer. Numerical agreement establishes regression coverage. Check assumptions, limits and component ratings before using a result in a design.
+
+## Validation
+
+The [`validation/`](validation/) folder reproduces the independent validation of all **28 web calculators** (including the 22 Python modules here) against ngspice circuit simulations, step-by-step ODE integrations, a finite-volume cold-plate model, pvlib one-diode PV calculations and manufacturer measurements ([`validation-report.pdf`](validation/validation-report.pdf), [`validation-report.md`](validation/validation-report.md)).
+
+- **Coverage:** 144 test cases and **359 compared values** (plus 42 additional comparisons against published measurements by TI, Wolfspeed, Nexperia, TDK and one calorimetry paper), with two boundary/limit cases per calculator designed to show where simplified models break down.
+- **Accuracy in normal use:** **67 %** of values are within **1 %** of the independent reference and **80 %** within **5 %**. Seven calculators exceed 10 % on at least one quantity in normal use, and 24 exceed 10 % at the limits.
+- **Errors found and fixed (v1.1):** Six formula/implementation errors were identified across the web calculators; the four affecting the Python modules (`snubber.py`, `power_factor.py`, `inductor.py`, `cold_plate.py`) are fixed in v1.1 (see [`CHANGELOG.md`](CHANGELOG.md)).
+- **Limits:** Analytical design calculators rely on idealized assumptions (e.g., lossless duty cycle above 2 V, no PCB stray inductance above ~5 nH in gate-driver turn-off dv/dt, IEC 60228 maximum conductor resistance, single-sided cooling limits on thick cells). Read the domain-of-validity table in the validation report before using a result in hardware design.
+- **Disclosure:** No new physical measurement was made. The calculations and the writing were assisted by AI.
 
 ## License
 

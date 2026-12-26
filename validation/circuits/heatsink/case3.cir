@@ -1,0 +1,11 @@
+* grease layer computed, two devices: 1 V = 1 K, 1 A = 1 W
+Va amb 0 40
+Rsa s amb 1.2
+I0 0 j0 20
+Rjc0 j0 c0 0.8
+Rcs0 c0 s 0.25000000000000006
+I1 0 j1 20
+Rjc1 j1 c1 0.8
+Rcs1 c1 s 0.25000000000000006
+.op
+.end

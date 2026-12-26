@@ -1,0 +1,11 @@
+* capacitor bank
+Bg e 0 V=326.59863237109045*cos(314.1592653589793*time)
+Vg e g0 0
+Ls g0 g 1e-12
+Rl g x 0.30000000000000004
+Ll x 0 0.0008421687986955851
+Cc g y 0.0023729703530868283
+Rc y 0 1m
+.tran 10u 0.6 0.56 10u
+.options reltol=1e-4
+.end

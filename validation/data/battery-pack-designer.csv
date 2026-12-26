@@ -1,0 +1,11 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+battery-pack-designer,"LFP, 550 to 870 V, 150 kWh: 217S3P",normal,usable energy at end of life,kWh,150.554,150.567,-0.0084891,
+battery-pack-designer,"LFP, 550 to 870 V, 150 kWh: 217S3P",normal,heat at continuous power,kW,2.04154,2.05964,-0.878969,
+battery-pack-designer,"NMC, 280 to 420 V, 60 kWh: 95S4P",normal,usable energy at end of life,kWh,60.7647,60.7833,-0.0306603,
+battery-pack-designer,"NMC, 280 to 420 V, 60 kWh: 95S4P",normal,heat at continuous power,kW,0.897869,0.887099,1.21399,
+battery-pack-designer,"LTO, 550 to 870 V, 40 kWh, 300 kW peak: 308S7P",normal,usable energy at end of life,kWh,105.922,105.956,-0.0318849,
+battery-pack-designer,"LTO, 550 to 870 V, 40 kWh, 300 kW peak: 308S7P",normal,heat at continuous power,kW,0.926798,0.919403,0.804271,
+battery-pack-designer,"NMC at its continuous limit, 2C: 96S4P",limit,usable energy at end of life,kWh,60.5559,60.5986,-0.0704096,
+battery-pack-designer,"NMC at its continuous limit, 2C: 96S4P",limit,heat at continuous power,kW,3.35616,3.31529,1.23267,
+battery-pack-designer,"LFP discharged cold, resistance x 2.5 all along: 217S3P",limit,usable energy at end of life,kWh,150.554,146.5,2.76716,
+battery-pack-designer,"LFP discharged cold, resistance x 2.5 all along: 217S3P",limit,heat at continuous power,kW,2.04154,5.43828,-62.4598,

@@ -1,0 +1,15 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+lc-filter-calculator,"input filter, 30 V, 75 W, RC damping",normal,peak output impedance,ohm,1,1,4.7675e-06,
+lc-filter-calculator,"input filter, 30 V, 75 W, RC damping",normal,frequency of the peak,Hz,268.845,268.844,0.000497165,
+lc-filter-calculator,"input filter, 30 V, 75 W, RC damping",normal,attenuation of the input current at fsw,dB,-95.7395,-95.7395,1.87049e-05,
+lc-filter-calculator,"buck output filter, 10 uH and 100 uF",normal,peak gain,dB,9.06259,9.06259,2.68419e-07,
+lc-filter-calculator,"buck output filter, 10 uH and 100 uF",normal,peak frequency,kHz,4.87893,4.87887,0.00137543,
+lc-filter-calculator,"buck output filter, 10 uH and 100 uF",normal,attenuation at the switching frequency,dB,-68.2924,-68.2924,1.88254e-05,
+lc-filter-calculator,"input filter, 48 V, 480 W, RL damping",normal,peak output impedance,ohm,0.333994,0.333994,1.41369e-05,
+lc-filter-calculator,"input filter, 48 V, 480 W, RL damping",normal,frequency of the peak,Hz,21166.2,21162.7,0.0168178,
+lc-filter-calculator,"input filter, 48 V, 480 W, RL damping",normal,attenuation of the input current at fsw,dB,-39.33,-39.33,1.11765e-05,
+lc-filter-calculator,"same first filter, capacitor with 15 nH, 500 kHz",limit,peak output impedance,ohm,1,1,-0.000440383,
+lc-filter-calculator,"same first filter, capacitor with 15 nH, 500 kHz",limit,frequency of the peak,Hz,268.845,268.844,0.000497165,
+lc-filter-calculator,"same first filter, capacitor with 15 nH, 500 kHz",limit,attenuation of the input current at fsw,dB,-123.698,-86.9954,-98.5383,
+lc-filter-calculator,undamped filter feeding a constant-power load,limit,growth rate of the oscillation,1/s,41.6039,45.2746,-8.1077,unstable on the page and in simulation
+lc-filter-calculator,undamped filter feeding a constant-power load,limit,frequency of the oscillation,Hz,403.053,403.053,5.21819e-13,

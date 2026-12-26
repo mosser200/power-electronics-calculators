@@ -1,0 +1,12 @@
+* buck 800 V to 400 V, 50 kW
+Ib 0 dc 62.5
+Cb dc 0 3.90625e-05 IC=800
+Vs dc s 0
+Vg g 0 PULSE(0 1 0 1n 1n 9.999e-06 2e-05)
+Bn gn 0 V=1-V(g)
+.model SW SW(ron=1m roff=1Meg vt=.5 vh=.1)
+S1 s x g 0 SW
+S2 x 0 gn 0 SW
+Io x 0 125.0
+.tran 4e-08 0.0002 0 4e-08 uic
+.end

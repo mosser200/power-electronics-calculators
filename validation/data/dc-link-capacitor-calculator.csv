@@ -1,0 +1,10 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+dc-link-capacitor-calculator,"800 V, 100 kW, M = 0.9, cos phi 0.85",normal,capacitor ripple current,A,85.319,84.8095,0.600727,
+dc-link-capacitor-calculator,"800 V, 100 kW, M = 0.9, cos phi 0.85",bound,voltage ripple at the minimum capacitance,V,16,9.00128,77.7525,the page gives an upper bound for any angle
+dc-link-capacitor-calculator,"800 V, 60 A, M = 0.5, cos phi 1",normal,capacitor ripple current,A,38.3208,38.1109,0.550688,
+dc-link-capacitor-calculator,"800 V, 60 A, M = 0.5, cos phi 1",bound,voltage ripple at the minimum capacitance,V,16,7.43593,115.171,the page gives an upper bound for any angle
+dc-link-capacitor-calculator,"buck 800 V to 400 V, 50 kW",normal,capacitor ripple current,A,62.5,62.4947,0.00850171,
+dc-link-capacitor-calculator,"buck 800 V to 400 V, 50 kW",normal,voltage ripple at the minimum capacitance,V,16,16.0021,-0.0133541,
+dc-link-capacitor-calculator,"M = 1.15, cos phi 0.1",limit,capacitor ripple current,A,84.1628,83.6334,0.633005,
+dc-link-capacitor-calculator,"M = 1.15, cos phi 0.1",bound,voltage ripple at the minimum capacitance,V,16,15.7491,1.5928,the page gives an upper bound for any angle
+dc-link-capacitor-calculator,phase current with 60 % ripple,limit,capacitor ripple current,A,37.5691,39.3058,-4.4184,

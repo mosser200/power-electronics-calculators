@@ -1,0 +1,17 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+battery-cold-plate-calculator,"12 channels 30 x 3 mm, laminar",normal,pressure drop in the channels,kPa,1.694,1.49238,13.5099,Re = 169
+battery-cold-plate-calculator,"12 channels 30 x 3 mm, laminar",normal,wall above coolant at the outlet,K,9.38,16.0754,-41.6501,
+battery-cold-plate-calculator,"12 channels 30 x 3 mm, laminar",normal,coolant flow,L/min,10.3079,10.3079,-1.41867e-05,
+battery-cold-plate-calculator,"20 channels 10 x 1 mm, laminar",normal,pressure drop in the channels,kPa,8.575,7.55518,13.4983,Re = 95
+battery-cold-plate-calculator,"20 channels 10 x 1 mm, laminar",normal,wall above coolant at the outlet,K,9.87,15.7028,-37.1451,
+battery-cold-plate-calculator,"20 channels 10 x 1 mm, laminar",normal,coolant flow,L/min,3.22121,3.22121,0.000102229,
+battery-cold-plate-calculator,"6 round tubes of 8 mm, laminar",normal,pressure drop in the channels,kPa,0.418,0.417732,0.0641795,Re = 236
+battery-cold-plate-calculator,"6 round tubes of 8 mm, laminar",normal,wall above coolant at the outlet,K,22.62,17.0625,32.5717,
+battery-cold-plate-calculator,"6 round tubes of 8 mm, laminar",normal,coolant flow,L/min,2.74876,2.74876,-0.0001112,
+battery-cold-plate-calculator,"30 square channels 3 x 3 mm, laminar",limit,pressure drop in the channels,kPa,3.111,1.84095,68.989,Re = 124
+battery-cold-plate-calculator,"30 square channels 3 x 3 mm, laminar",limit,wall above coolant at the outlet,K,16.66,38.5178,-56.7473,
+battery-cold-plate-calculator,"30 square channels 3 x 3 mm, laminar",limit,coolant flow,L/min,3.43595,3.43595,-0.0001112,
+battery-cold-plate-calculator,"8 channels 10 x 5 mm, laminar",limit,pressure drop in the channels,kPa,0.408,0.263948,54.576,Re = 111
+battery-cold-plate-calculator,"8 channels 10 x 5 mm, laminar",limit,wall above coolant at the outlet,K,14.63,30.3421,-51.7832,
+battery-cold-plate-calculator,"8 channels 10 x 5 mm, laminar",limit,coolant flow,L/min,2.06157,2.06157,-0.0001112,
+battery-cold-plate-calculator,"water, turbulent, milled walls (50 um roughness)",limit,pressure drop in the channels,kPa,4.971,6.34414,-21.6443,Re = 11947

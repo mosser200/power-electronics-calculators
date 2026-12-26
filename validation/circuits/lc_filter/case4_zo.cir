@@ -1,0 +1,12 @@
+* same first filter, capacitor with 15 nH, 500 kHz
+Lf s a 0.00033
+Rl a n 1e-09
+Cf n b 0.00047
+Rc b e 1e-09
+Le e 0 1.5000000000000002e-08
+Rf n f 0.6657406028527022
+Cb f 0 0.0011839906322671228
+Vs s 0 0
+Is 0 n AC 1
+.ac dec 2000 13.470787275649752 12123.708548084776
+.end

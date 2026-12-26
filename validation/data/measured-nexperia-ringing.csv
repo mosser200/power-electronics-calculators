@@ -1,0 +1,3 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+measured-nexperia-ringing,"20 V half bridge, no snubber",measured,overshoot,V,7.82873,7.9,-0.902124,I sqrt(L/C) of the page
+measured-nexperia-ringing,"same, 2.2 ohm and 1.6 nF",simulation,overshoot in our ngspice circuit,V,4.89597,2.2,122.544,checks the simulation itself

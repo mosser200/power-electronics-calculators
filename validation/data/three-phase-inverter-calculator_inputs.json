@@ -1,0 +1,65 @@
+{
+ "method": "ngspice, six switches with a sine-triangle comparator",
+ "cases": {
+  "SPWM, 700 V, M = 0.80": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "index",
+    "dc_v": 700,
+    "m": 0.8,
+    "modulation": "spwm",
+    "fsw_khz": 10.0,
+    "dead_time_us": 0.0,
+    "device_drop_v": 0
+   }
+  },
+  "SPWM ceiling, 565 V, M = 1": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "index",
+    "dc_v": 565,
+    "m": 1.0,
+    "modulation": "spwm",
+    "fsw_khz": 8.0,
+    "dead_time_us": 0.0,
+    "device_drop_v": 0
+   }
+  },
+  "SVPWM ceiling, 800 V, M = 1.1547": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "index",
+    "dc_v": 800,
+    "m": 1.1547005383792517,
+    "modulation": "svpwm",
+    "fsw_khz": 20.0,
+    "dead_time_us": 0.0,
+    "device_drop_v": 0
+   }
+  },
+  "IGBT, 565 V, dead time 2 us at 16 kHz, 1.6 V drop": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "index",
+    "dc_v": 565,
+    "m": 0.9,
+    "modulation": "svpwm",
+    "fsw_khz": 16.0,
+    "dead_time_us": 2.0,
+    "device_drop_v": 1.6
+   }
+  },
+  "overmodulation, SPWM, M = 1.40": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "index",
+    "dc_v": 700,
+    "m": 1.4,
+    "modulation": "spwm",
+    "fsw_khz": 10.0,
+    "dead_time_us": 0.0,
+    "device_drop_v": 0
+   }
+  }
+ }
+}

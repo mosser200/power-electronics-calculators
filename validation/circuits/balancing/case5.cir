@@ -1,0 +1,14 @@
+* two adjacent cells bled together, internal switches
+V1 c1 0 4.2
+V2 c2 c1 4.2
+V3 c3 c2 4.2
+R0 0 a0 20
+R1 c1 a1 20
+R2 c2 a2 20
+R3 c3 a3 20
+S1 a1 a0 on 0 SW
+S2 a2 a1 on 0 SW
+Von on 0 1
+.model SW SW(ron=25 roff=1G vt=.5 vh=.1)
+.op
+.end

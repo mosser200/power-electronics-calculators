@@ -1,0 +1,6 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+battery-c-rate-calculator,"Samsung INR21700-50E, 1C",normal,duration,min,60,58.2,3.09278,
+battery-c-rate-calculator,"Samsung INR21700-50E, 2C",normal,duration,min,30,28.5,5.26316,
+battery-c-rate-calculator,"Yuasa NP7-12 lead-acid, 0.093C",normal,duration,min,646.154,600,7.69231,
+battery-c-rate-calculator,"Yuasa NP7-12 lead-acid, 0.17C",limit,duration,min,352.941,300,17.6471,
+battery-c-rate-calculator,"Yuasa NP7-12 lead-acid, 0.6C",limit,duration,min,100,60,66.6667,

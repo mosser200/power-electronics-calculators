@@ -1,0 +1,43 @@
+{
+ "method": "oscilloscope readings of Nexperia AN11160, figure 6",
+ "cases": {
+  "20 V half bridge, no snubber": {
+   "zone": "measured",
+   "inputs": {
+    "mode": "meas",
+    "f0": 91.74,
+    "cadd": 1000,
+    "f1": 61.3,
+    "lp": 3.73,
+    "cp": 807,
+    "vdd": 20,
+    "irm": 3.64,
+    "fsw": 300,
+    "dmin": 10,
+    "rule": "nxp",
+    "kc": 2,
+    "csel": "",
+    "rsel": ""
+   }
+  },
+  "same, 2.2 ohm and 1.6 nF": {
+   "zone": "simulation",
+   "inputs": {
+    "mode": "meas",
+    "f0": 91.74,
+    "cadd": 1000,
+    "f1": 61.3,
+    "lp": 3.73,
+    "cp": 807,
+    "vdd": 20,
+    "irm": 3.64,
+    "fsw": 300,
+    "dmin": 10,
+    "rule": "nxp",
+    "kc": 2,
+    "csel": 1600,
+    "rsel": 2.2
+   }
+  }
+ }
+}

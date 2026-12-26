@@ -1,0 +1,5 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+measured-ti-llc,"225 V in, 297 W",measured,switching frequency at full load,kHz,77.4161,70,10.5944,read on the page's gain curve
+measured-ti-llc,"225 V in, 297 W",simulation,same point in our ngspice circuit,kHz,81.3665,70,16.2378,checks the simulation itself
+measured-ti-llc,"450 V in, 297 W",measured,switching frequency at full load,kHz,177.938,222,-19.8477,read on the page's gain curve
+measured-ti-llc,"450 V in, 297 W",simulation,same point in our ngspice circuit,kHz,159.937,222,-27.9565,checks the simulation itself

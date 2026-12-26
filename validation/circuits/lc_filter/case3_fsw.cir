@@ -1,0 +1,12 @@
+* input filter, 48 V, 480 W, RL damping
+Lf s a 2.2e-06
+Rl a n 0.002
+Cf n b 4.7e-05
+Rc b e 0.003
+Le e 0 1e-15
+Rf s f 0.22070722248301347
+Lb f n 1.312558723906443e-06
+Vs s 0 0
+Is 0 n AC 1
+.ac lin 1 250000.0 250000.0
+.end

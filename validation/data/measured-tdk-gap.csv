@@ -1,0 +1,9 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+measured-tdk-gap,"ETD 44/22/15, 0.2 mm",measured,inductance factor,nH,720.398,862,-16.4271,
+measured-tdk-gap,"ETD 44/22/15, 0.5 mm",measured,inductance factor,nH,361.262,438,-17.5202,
+measured-tdk-gap,"ETD 44/22/15, 1.0 mm",measured,inductance factor,nH,197.316,262,-24.6884,
+measured-tdk-gap,"ETD 44/22/15, 1.5 mm",measured,inductance factor,nH,135.723,194,-30.0395,
+measured-tdk-gap,"ETD 49/25/16, 0.5 mm",measured,inductance factor,nH,422.266,525,-19.5685,
+measured-tdk-gap,"ETD 49/25/16, 1.0 mm",measured,inductance factor,nH,235.078,314,-25.1343,
+measured-tdk-gap,"ETD 49/25/16, 1.5 mm",measured,inductance factor,nH,162.876,230,-29.1841,
+measured-tdk-gap,"ETD 49/25/16, 2.0 mm",measured,inductance factor,nH,124.605,188,-33.7206,

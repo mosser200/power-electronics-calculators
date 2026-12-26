@@ -1,0 +1,105 @@
+{
+ "method": "ngspice, rectangular converter current, damped filter and line network",
+ "cases": {
+  "30 V to 3.3 V, 3 A, 800 kHz": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "buck_dm",
+    "v_in_v": 30,
+    "v_out_v": 3.3,
+    "i_out_a": 3,
+    "v_ripple_p2p_mv": 10,
+    "c_in_uf": 20,
+    "f_sw_khz": 800,
+    "v_max_dbuv": 40,
+    "l_f_uh": 1,
+    "c_f_uf": 47,
+    "v_in_max_v": "",
+    "att_cm_db": 0,
+    "c_y_nf": 0,
+    "cin_esr_ohm": 0,
+    "cin_esl_h": 0
+   }
+  },
+  "48 V to 12 V, 10 A, 300 kHz": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "buck_dm",
+    "v_in_v": 48,
+    "v_out_v": 12,
+    "i_out_a": 10,
+    "v_ripple_p2p_mv": 10,
+    "c_in_uf": 10,
+    "f_sw_khz": 300,
+    "v_max_dbuv": 50,
+    "l_f_uh": 4.7,
+    "c_f_uf": 47,
+    "v_in_max_v": "",
+    "att_cm_db": 0,
+    "c_y_nf": 0,
+    "cin_esr_ohm": 0,
+    "cin_esl_h": 0
+   }
+  },
+  "24 V to 12 V, 5 A, 400 kHz": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "buck_dm",
+    "v_in_v": 24,
+    "v_out_v": 12,
+    "i_out_a": 5,
+    "v_ripple_p2p_mv": 10,
+    "c_in_uf": 22,
+    "f_sw_khz": 400,
+    "v_max_dbuv": 46,
+    "l_f_uh": 2.2,
+    "c_f_uf": 47,
+    "v_in_max_v": "",
+    "att_cm_db": 0,
+    "c_y_nf": 0,
+    "cin_esr_ohm": 0,
+    "cin_esl_h": 0
+   }
+  },
+  "first case, converter capacitor with 5 mohm and 1.5 nH": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "buck_dm",
+    "v_in_v": 30,
+    "v_out_v": 3.3,
+    "i_out_a": 3,
+    "v_ripple_p2p_mv": 10,
+    "c_in_uf": 20,
+    "f_sw_khz": 800,
+    "v_max_dbuv": 40,
+    "l_f_uh": 1,
+    "c_f_uf": 47,
+    "v_in_max_v": "",
+    "att_cm_db": 0,
+    "c_y_nf": 0,
+    "cin_esr_ohm": 0.005,
+    "cin_esl_h": 1.5e-09
+   }
+  },
+  "cutoff close to fsw: 1 uH, 0.1 uF at 800 kHz": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "damped_lc",
+    "v_in_v": 30,
+    "v_out_v": 3.3,
+    "i_out_a": 3,
+    "v_ripple_p2p_mv": 10,
+    "c_in_uf": 20,
+    "f_sw_khz": 800,
+    "v_max_dbuv": 40,
+    "l_f_uh": 1,
+    "c_f_uf": 0.1,
+    "v_in_max_v": "",
+    "att_cm_db": 0,
+    "c_y_nf": 0,
+    "cin_esr_ohm": 0,
+    "cin_esl_h": 0
+   }
+  }
+ }
+}

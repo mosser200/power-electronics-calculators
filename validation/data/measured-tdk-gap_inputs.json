@@ -1,0 +1,69 @@
+{
+ "method": "AL values printed by TDK for gapped N87 cores",
+ "cases": {
+  "ETD 44/22/15, 0.2 mm": {
+   "zone": "measured",
+   "inputs": {
+    "ae_mm2": 173.0,
+    "le_mm": 172.0,
+    "mu_e": 1690
+   }
+  },
+  "ETD 44/22/15, 0.5 mm": {
+   "zone": "measured",
+   "inputs": {
+    "ae_mm2": 173.0,
+    "le_mm": 172.0,
+    "mu_e": 1690
+   }
+  },
+  "ETD 44/22/15, 1.0 mm": {
+   "zone": "measured",
+   "inputs": {
+    "ae_mm2": 173.0,
+    "le_mm": 172.0,
+    "mu_e": 1690
+   }
+  },
+  "ETD 44/22/15, 1.5 mm": {
+   "zone": "measured",
+   "inputs": {
+    "ae_mm2": 173.0,
+    "le_mm": 172.0,
+    "mu_e": 1690
+   }
+  },
+  "ETD 49/25/16, 0.5 mm": {
+   "zone": "measured",
+   "inputs": {
+    "ae_mm2": 211.0,
+    "le_mm": 209.0,
+    "mu_e": 1633.7896053888403
+   }
+  },
+  "ETD 49/25/16, 1.0 mm": {
+   "zone": "measured",
+   "inputs": {
+    "ae_mm2": 211.0,
+    "le_mm": 209.0,
+    "mu_e": 1633.7896053888403
+   }
+  },
+  "ETD 49/25/16, 1.5 mm": {
+   "zone": "measured",
+   "inputs": {
+    "ae_mm2": 211.0,
+    "le_mm": 209.0,
+    "mu_e": 1633.7896053888403
+   }
+  },
+  "ETD 49/25/16, 2.0 mm": {
+   "zone": "measured",
+   "inputs": {
+    "ae_mm2": 211.0,
+    "le_mm": 209.0,
+    "mu_e": 1633.7896053888403
+   }
+  }
+ }
+}

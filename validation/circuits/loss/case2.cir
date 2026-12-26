@@ -1,0 +1,24 @@
+* SiC module, 250 A, 25 Hz, M = 0.5
+.model SW SW(ron=0.1m roff=10Meg vt=0 vh=1u)
+.model DF D(IS=1e-9 N=0.05 RS=0.1m)
+Vdc dc 0 600
+Vcar car 0 PULSE(1 -1 0 4.9999e-05 4.9999e-05 1n 0.0001)
+Br0 r0 0 V=0.5*sin(157.07963267948966*time+0)
+Br1 r1 0 V=0.5*sin(157.07963267948966*time+-2.0943951023931953)
+Br2 r2 0 V=0.5*sin(157.07963267948966*time+2.0943951023931953)
+Bz z 0 V=-0.5*(max(max(V(r0),V(r1)),V(r2))+min(min(V(r0),V(r1)),V(r2)))
+Bp0 p0 0 V=V(r0)+V(z)-V(car)-0.006
+Bn0 n0 0 V=V(car)-V(r0)-V(z)-0.006
+Vt0 dc t0 0
+Sp0 t0 u0 p0 0 SW
+Vd0 dk0 dc 1
+Dp0 u0 dk0 DF
+Sn0 u0 0 n0 0 SW
+Dn0 an0 u0 DF
+Vn0 0 an0 1
+Vi0 u0 x0 0
+Bi x0 0 I=353.5533905932738*sin(157.07963267948966*time-0.6435011087932843)
+.save v(u0) i(vt0) i(vd0) i(vi0)
+.tran 4.0000000000000003e-07 0.0402 0 4.0000000000000003e-07 uic
+.options reltol=1e-3
+.end

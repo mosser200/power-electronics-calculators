@@ -1,0 +1,9 @@
+* 300 W of electronics on 12 V, start
+Vac a 0 SIN(0 325.27 50)
+Rl a m 169.35053333333332
+Ll m 0 0.10946079047972829
+Vb e 0 12
+Rb e b 1e-06
+Bdc b 0 I=-V(a)*I(Vac)/0.88/V(b)
+.tran 20u 0.3 0.28 20u
+.end

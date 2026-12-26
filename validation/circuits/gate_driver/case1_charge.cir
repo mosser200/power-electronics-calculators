@@ -1,0 +1,14 @@
+* SiC, 800 V, 20 A, Rg 4.7 ohm: gate charge at 5 mA
+Vd dd 0 800
+IL dd d 20
+Df d dd DF
+M1 d g 0 MT
+.model MT VDMOS(nchan vto=3.0 kp=1.6 cgs=1.1e-09 cgdmax=6e-10 cgdmin=5e-12 a=0.5 cjo=9e-10 vj=2 m=0.45 rd=0.05 rs=0.1m rg=1 is=1e-12 rb=10m)
+.model DF D(IS=1e-12 N=1 RS=20m CJO=20p)
+Ig 0 g 0.005
+Rgg g 0 1G
+Cgg g 0 1p
+.ic v(g)=-5 v(d)=800.8
+.tran 5.5875e-09 2.235e-05 0 5.5875e-09
+.options reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=100
+.end

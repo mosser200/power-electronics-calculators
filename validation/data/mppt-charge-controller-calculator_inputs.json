@@ -1,0 +1,60 @@
+{
+ "method": "ngspice, one-diode module and averaged converter swept over its duty cycle",
+ "cases": {
+  "350 W module, 800 W/m2, 48 C, 24 V battery": {
+   "zone": "normal",
+   "inputs": {
+    "pv_w": 253.35560171410455,
+    "battery_v": 25.788627351899542,
+    "limit_a": 20,
+    "eff_pct": 96,
+    "irradiance": 800,
+    "cell_c": 48
+   }
+  },
+  "same, 12 V battery, 15 A limit": {
+   "zone": "normal",
+   "inputs": {
+    "pv_w": 282.20603489489594,
+    "battery_v": 13.3,
+    "limit_a": 15,
+    "eff_pct": 96,
+    "irradiance": 900,
+    "cell_c": 50
+   }
+  },
+  "same, 48 V battery, 400 W/m2": {
+   "zone": "normal",
+   "inputs": {
+    "pv_w": 133.18906799839166,
+    "battery_v": 52.872549092975355,
+    "limit_a": 20,
+    "eff_pct": 96,
+    "irradiance": 400,
+    "cell_c": 35
+   }
+  },
+  "nameplate power typed for a summer noon, cell at 68 C": {
+   "zone": "limit",
+   "inputs": {
+    "pv_w": 349.55399179204215,
+    "battery_v": 25.802657945606096,
+    "limit_a": 20,
+    "eff_pct": 96,
+    "irradiance": 950,
+    "cell_c": 68
+   }
+  },
+  "nameplate power typed for a hazy day, 300 W/m2": {
+   "zone": "limit",
+   "inputs": {
+    "pv_w": 349.55399179204215,
+    "battery_v": 25.674086021228877,
+    "limit_a": 20,
+    "eff_pct": 96,
+    "irradiance": 300,
+    "cell_c": 35
+   }
+  }
+ }
+}

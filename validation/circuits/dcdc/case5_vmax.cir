@@ -1,0 +1,34 @@
+* 48 V to 12 V buck, inductor losing 30 % at peak current, Vin = 60 V, D = 0.20226
+Vin in 0 60
+.param D=0.20226035669202388 T=5e-06
+.model SW SW(ron=0.003424856060857333 roff=1Meg vt=0.5 vh=0.1)
+Bg0 g0 0 V=((time/T+1.0) - floor(time/T+1.0)) < D ? 1 : 0
+Bn0 n0 0 V=1-V(g0)
+Vh0 in in0 0
+Sh0 in0 x0 g0 0 SW
+Sl0 x0 0 n0 0 SW
+Vl0 x0 y0 0
+Bf0 0 f0 I=1m*(V(y0)-V(q0))
+Cf0 f0 0 1n IC=137.73095971941754
+Rf0 f0 0 1T
+Bi0 w0 0 V=V(f0)/6.799999999999999 + 0.0001228610904453183*V(w0)^3
+Bl0 y0 q0 I=V(w0)
+Rd0 q0 out 0.002
+Bg1 g1 0 V=((time/T+0.5) - floor(time/T+0.5)) < D ? 1 : 0
+Bn1 n1 0 V=1-V(g1)
+Vh1 in in1 0
+Sh1 in1 x1 g1 0 SW
+Sl1 x1 0 n1 0 SW
+Vl1 x1 y1 0
+Bf1 0 f1 I=1m*(V(y1)-V(q1))
+Cf1 f1 0 1n IC=161.57846984305564
+Rf1 f1 0 1T
+Bi1 w1 0 V=V(f1)/6.799999999999999 + 0.0001228610904453183*V(w1)^3
+Bl1 y1 q1 I=V(w1)
+Rd1 q1 out 0.002
+Rc out c 0.002
+Co c 0 0.00021999999999999998 IC=12
+Rl out 0 0.24
+.tran 1.2500000000000001e-08 0.0007350000000000001 0.000705 1.2500000000000001e-08 uic
+.options method=trap reltol=1e-4
+.end

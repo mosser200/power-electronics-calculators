@@ -1,0 +1,6 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+dc-voltage-drop-calculator,"10 AWG copper at 75 C, 20 m loop",normal,voltage drop,V,0.939817,0.895013,5.00599,
+dc-voltage-drop-calculator,"2 AWG copper at 75 C, 20 m loop",normal,voltage drop,V,0.66342,0.636483,4.23222,
+dc-voltage-drop-calculator,"4/0 AWG copper at 75 C, 20 m loop",normal,voltage drop,V,0.524887,0.502677,4.41825,
+dc-voltage-drop-calculator,48 V feeding a 5 kW converter that holds its power,limit,voltage drop,V,3.50535,3.80727,-7.93005,
+dc-voltage-drop-calculator,2 m link at 250 A with four lugs (20 uohm each) and a fuse (0.2 mohm),limit,voltage drop,V,0.115462,0.185462,-37.7435,

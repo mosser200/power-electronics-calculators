@@ -1,0 +1,56 @@
+{
+ "method": "isothermal calorimeter, Madani et al. 2022, open access",
+ "cases": {
+  "LTO cell, 30 C, 8C discharge": {
+   "zone": "measured",
+   "inputs": {
+    "cap": 13.0,
+    "mass": 390,
+    "cp": 1000,
+    "r25": 5.834976988823143,
+    "tr": 30.0,
+    "acell": 300,
+    "cur": 8,
+    "dur": 7.5,
+    "soc0": 100,
+    "ta": 30.0,
+    "tmax": 80,
+    "h": 1000
+   }
+  },
+  "LTO cell, 40 C, 8C discharge": {
+   "zone": "measured",
+   "inputs": {
+    "cap": 13.0,
+    "mass": 390,
+    "cp": 1000,
+    "r25": 9.058185404339252,
+    "tr": 40.0,
+    "acell": 300,
+    "cur": 8,
+    "dur": 7.5,
+    "soc0": 100,
+    "ta": 40.0,
+    "tmax": 80,
+    "h": 1000
+   }
+  },
+  "LTO cell, 50 C, 8C discharge": {
+   "zone": "measured",
+   "inputs": {
+    "cap": 13.0,
+    "mass": 390,
+    "cp": 1000,
+    "r25": 11.426692965154503,
+    "tr": 50.0,
+    "acell": 300,
+    "cur": 8,
+    "dur": 7.5,
+    "soc0": 100,
+    "ta": 50.0,
+    "tmax": 80,
+    "h": 1000
+   }
+  }
+ }
+}

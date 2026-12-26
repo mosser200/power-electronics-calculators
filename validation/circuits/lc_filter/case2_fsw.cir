@@ -1,0 +1,10 @@
+* buck output filter, 10 uH and 100 uF
+Lf s a 9.999999999999999e-06
+Rl a n 0.008
+Cf n b 9.999999999999999e-05
+Rc b e 0.005
+Le e 0 1e-15
+Vs s 0 AC 1
+Rload n 0 1
+.ac lin 1 300000.0 300000.0
+.end

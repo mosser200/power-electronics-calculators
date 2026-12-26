@@ -1,0 +1,78 @@
+{
+ "method": "conductor table of the US National Electrical Code, and ngspice for loads that hold their power",
+ "cases": {
+  "10 AWG copper at 75 C, 20 m loop": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "custom",
+    "material": "cu",
+    "length_type": "loop",
+    "length_m": 20,
+    "voltage_v": 48,
+    "current_a": 11,
+    "temp_c": 75,
+    "limit_pct": 3,
+    "r20_ohm_km": 3.5126401824748146,
+    "nearest_iec_section_mm2": 6
+   }
+  },
+  "2 AWG copper at 75 C, 20 m loop": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "custom",
+    "material": "cu",
+    "length_type": "loop",
+    "length_m": 20,
+    "voltage_v": 48,
+    "current_a": 50,
+    "temp_c": 75,
+    "limit_pct": 3,
+    "r20_ohm_km": 0.5455086258179656,
+    "nearest_iec_section_mm2": 35
+   }
+  },
+  "4/0 AWG copper at 75 C, 20 m loop": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "custom",
+    "material": "cu",
+    "length_type": "loop",
+    "length_m": 20,
+    "voltage_v": 48,
+    "current_a": 126,
+    "temp_c": 75,
+    "limit_pct": 3,
+    "r20_ohm_km": 0.1712686567164179,
+    "nearest_iec_section_mm2": 120
+   }
+  },
+  "48 V feeding a 5 kW converter that holds its power": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "table",
+    "material": "cu",
+    "length_type": "loop",
+    "length_m": 40,
+    "voltage_v": 48,
+    "current_a": 104.16666666666667,
+    "temp_c": 60,
+    "limit_pct": 10,
+    "area_mm2": 25
+   }
+  },
+  "2 m link at 250 A with four lugs (20 uohm each) and a fuse (0.2 mohm)": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "table",
+    "material": "cu",
+    "length_type": "loop",
+    "length_m": 2,
+    "voltage_v": 48,
+    "current_a": 250,
+    "temp_c": 70,
+    "limit_pct": 1,
+    "area_mm2": 95
+   }
+  }
+ }
+}

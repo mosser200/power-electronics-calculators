@@ -1,0 +1,8 @@
+* 200 A, thermal EMF 3 uV/K at one terminal: node h is the shunt temperature in Celsius
+Bh 0 h I=2.8800000000000003*(1+9.999999999999999e-05*(V(h)-25))
+Rh h amb 8
+Va amb 0 25
+Bs sh 0 V=0.00040199999999999996*(1+9.999999999999999e-05*(V(h)-25))+3e-06*(V(h)-V(amb))
+Bo out 0 V=(V(sh)+1e-06)*1.001
+.op
+.end

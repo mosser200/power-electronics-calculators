@@ -1,0 +1,5 @@
+case,page_h,corrected_h,exact_h,page_gap_pct,corrected_gap_pct
+"8 A for 10 min, 1 A for 50 min, 50 Ah",24.1000,23.0208,23.0208,4.69,-0.00
+"20 A for 5 min, 0.2 A for 55 min, 100 Ah",54.0050,54.0050,54.0050,-0.00,-0.00
+"5 A for 1 min, 0.05 A for 9 min, 20 Ah",36.6700,36.6700,36.6700,0.00,0.00
+"2 A for 6 h, 6 A for 18 h, 200 Ah",41.3333,41.3333,41.3333,-0.00,-0.00

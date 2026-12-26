@@ -1,0 +1,85 @@
+{
+ "method": "ngspice, switched half bridge into a fixed output voltage",
+ "cases": {
+  "390 V to 200 V, 400 W": {
+   "zone": "normal",
+   "inputs": {
+    "vdc_min": 320,
+    "vdc_nom": 390,
+    "vdc_max": 420,
+    "vout": 200,
+    "pout": 400,
+    "fr_khz": 120,
+    "fmax_khz": 150,
+    "td_ns": 270,
+    "czvs_pf": 350,
+    "kq": 0.9,
+    "rectifier_drop_v": 0
+   }
+  },
+  "800 V to 50 V, 6 kW": {
+   "zone": "normal",
+   "inputs": {
+    "vdc_min": 720,
+    "vdc_nom": 800,
+    "vdc_max": 850,
+    "vout": 50,
+    "pout": 6000,
+    "fr_khz": 200,
+    "fmax_khz": 300,
+    "td_ns": 150,
+    "czvs_pf": 400,
+    "kq": 0.9,
+    "rectifier_drop_v": 0
+   }
+  },
+  "400 V to 48 V, 1 kW": {
+   "zone": "normal",
+   "inputs": {
+    "vdc_min": 350,
+    "vdc_nom": 400,
+    "vdc_max": 420,
+    "vout": 48,
+    "pout": 1000,
+    "fr_khz": 100,
+    "fmax_khz": 160,
+    "td_ns": 300,
+    "czvs_pf": 400,
+    "kq": 0.9,
+    "rectifier_drop_v": 0
+   }
+  },
+  "wide input, 250 to 420 V": {
+   "zone": "limit",
+   "inputs": {
+    "vdc_min": 250,
+    "vdc_nom": 390,
+    "vdc_max": 420,
+    "vout": 200,
+    "pout": 400,
+    "fr_khz": 120,
+    "fmax_khz": 200,
+    "td_ns": 270,
+    "czvs_pf": 350,
+    "kq": 0.9,
+    "rectifier_drop_v": 0
+   }
+  },
+  "12 V output, rectifier drop 0.7 V": {
+   "zone": "limit",
+   "inputs": {
+    "vdc_min": 340,
+    "vdc_nom": 390,
+    "vdc_max": 410,
+    "vout": 12,
+    "pout": 300,
+    "fr_khz": 100,
+    "fmax_khz": 150,
+    "td_ns": 270,
+    "czvs_pf": 350,
+    "kq": 0.9,
+    "rectifier_drop_v": 0.7
+   }
+  }
+ }
+}

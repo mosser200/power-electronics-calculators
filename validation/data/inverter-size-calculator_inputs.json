@@ -1,0 +1,75 @@
+{
+ "method": "ngspice, 230 V inductive load supplied from the battery through a lossy single-phase stage",
+ "cases": {
+  "905 W fridge and lights on 24 V": {
+   "zone": "normal",
+   "inputs": {
+    "run_w": 905,
+    "run_pf": 0.9,
+    "extra_w": 800,
+    "start_pf": 0.7,
+    "margin_pct": 20,
+    "voltage_v": 24,
+    "efficiency_pct": 90,
+    "battery_resistance": 0,
+    "rms_current": false
+   }
+  },
+  "2.2 kW pump on 48 V": {
+   "zone": "normal",
+   "inputs": {
+    "run_w": 2200,
+    "run_pf": 0.82,
+    "extra_w": 4000,
+    "start_pf": 0.55,
+    "margin_pct": 25,
+    "voltage_v": 48,
+    "efficiency_pct": 92,
+    "battery_resistance": 0,
+    "rms_current": false
+   }
+  },
+  "300 W of electronics on 12 V": {
+   "zone": "normal",
+   "inputs": {
+    "run_w": 300,
+    "run_pf": 0.98,
+    "extra_w": 0,
+    "start_pf": 0.98,
+    "margin_pct": 20,
+    "voltage_v": 12,
+    "efficiency_pct": 88,
+    "battery_resistance": 0,
+    "rms_current": false
+   }
+  },
+  "first case, battery and cables of 25 mohm": {
+   "zone": "limit",
+   "inputs": {
+    "run_w": 905,
+    "run_pf": 0.9,
+    "extra_w": 800,
+    "start_pf": 0.7,
+    "margin_pct": 20,
+    "voltage_v": 24,
+    "efficiency_pct": 90,
+    "battery_resistance": 0.025,
+    "rms_current": false
+   }
+  },
+  "first case, rms battery current for the fuse": {
+   "zone": "limit",
+   "inputs": {
+    "run_w": 905,
+    "run_pf": 0.9,
+    "extra_w": 800,
+    "start_pf": 0.7,
+    "margin_pct": 20,
+    "voltage_v": 24,
+    "efficiency_pct": 90,
+    "battery_resistance": 0,
+    "rms_current": true
+   }
+  }
+ }
+}

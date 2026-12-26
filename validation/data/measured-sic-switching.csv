@@ -1,0 +1,4 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+measured-sic-switching,"C3M0075120K, 800 V, 20 A, Rg = 0",measured,"dv/dt at turn-on, from the 14 ns rise time",V/ns,33.431,45.7143,-26.8696,
+measured-sic-switching,"C3M0075120K, 800 V, 20 A, Rg = 0",measured,"dv/dt at turn-off, from the 10 ns fall time",V/ns,60.3961,64,-5.63105,
+measured-sic-switching,"C3M0075120K, 800 V, 20 A, Rg = 0",measured,turn-off delay,ns,10.5418,38,-72.2584,

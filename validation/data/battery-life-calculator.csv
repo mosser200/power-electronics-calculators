@@ -1,0 +1,8 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+battery-life-calculator,"4S2P LFP, 30 W through a 92 % converter",normal,runtime,h,1.98561,1.98583,-0.0110846,
+battery-life-calculator,"100 Ah lead-acid at 20 A, exponent 1.25",normal,runtime,h,3.53553,3.53556,-0.00061234,
+battery-life-calculator,"12 V 50 Ah LFP, 8 A for 10 min then 1 A for 50 min",normal,runtime,h,24.1,23.0208,4.68778,"fault in the page, see corrections"
+battery-life-calculator,"first pack at -10 C, resistance x 4",limit,runtime,h,0.555529,0.539444,2.9817,
+battery-life-calculator,"first pack, cells spread by +/- 4 % in capacity",limit,runtime,h,1.98561,1.90639,4.15573,
+battery-life-calculator,"Yuasa NP7-12 lead-acid at 0.65 A, exponent from the 20 h and 5 h rates",normal,runtime against the maker's table,h,9.91809,10,-0.819052,
+battery-life-calculator,"Yuasa NP7-12 lead-acid at 4.2 A, exponent from the 20 h and 5 h rates",limit,runtime against the maker's table,h,1.19762,1,19.7616,

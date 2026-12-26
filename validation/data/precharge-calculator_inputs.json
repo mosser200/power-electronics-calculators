@@ -1,0 +1,133 @@
+{
+ "method": "ngspice, resistor charge with leakage and load, then contactor closing",
+ "cases": {
+  "850 V, 2 mF": {
+   "zone": "normal",
+   "inputs": {
+    "vmax": 850,
+    "vmin": 650,
+    "cap": 2000,
+    "ctol": 20,
+    "rleak": 100,
+    "pcpl": 0,
+    "von": 400,
+    "thr": 97,
+    "acc": 1,
+    "tmax": 1.5,
+    "tout": 2,
+    "ipre": 20,
+    "nrep": 3,
+    "rloop": 40,
+    "lloop": 3,
+    "imake": 600,
+    "mode": "auto",
+    "rman": 47,
+    "rtol": 5,
+    "resistor_heating": null
+   }
+  },
+  "824 V, 360 uF": {
+   "zone": "normal",
+   "inputs": {
+    "vmax": 824,
+    "vmin": 776,
+    "cap": 360,
+    "ctol": 10,
+    "rleak": 100,
+    "pcpl": 0,
+    "von": 400,
+    "thr": 97,
+    "acc": 1,
+    "tmax": 0.5,
+    "tout": 1,
+    "ipre": 10,
+    "nrep": 3,
+    "rloop": 10,
+    "lloop": 5,
+    "imake": 200,
+    "mode": "auto",
+    "rman": 47,
+    "rtol": 5,
+    "resistor_heating": null
+   }
+  },
+  "420 V, 500 uF, 40 W load starting at 200 V": {
+   "zone": "normal",
+   "inputs": {
+    "vmax": 420,
+    "vmin": 300,
+    "cap": 500,
+    "ctol": 20,
+    "rleak": 100,
+    "pcpl": 40,
+    "von": 200,
+    "thr": 97,
+    "acc": 1,
+    "tmax": 1,
+    "tout": 2,
+    "ipre": 20,
+    "nrep": 3,
+    "rloop": 40,
+    "lloop": 3,
+    "imake": 600,
+    "mode": "auto",
+    "rman": 47,
+    "rtol": 5,
+    "resistor_heating": null
+   }
+  },
+  "850 V, 2 mF, 300 W load during the charge": {
+   "zone": "limit",
+   "inputs": {
+    "vmax": 850,
+    "vmin": 650,
+    "cap": 2000,
+    "ctol": 20,
+    "rleak": 100,
+    "pcpl": 300,
+    "von": 400,
+    "thr": 97,
+    "acc": 1,
+    "tmax": 1.5,
+    "tout": 2,
+    "ipre": 20,
+    "nrep": 3,
+    "rloop": 40,
+    "lloop": 3,
+    "imake": 600,
+    "mode": "manual",
+    "rman": 47,
+    "rtol": 5,
+    "resistor_heating": null
+   }
+  },
+  "850 V, 2 mF, resistor drifting 400 ppm/K": {
+   "zone": "limit",
+   "inputs": {
+    "vmax": 850,
+    "vmin": 650,
+    "cap": 2000,
+    "ctol": 20,
+    "rleak": 100,
+    "pcpl": 0,
+    "von": 400,
+    "thr": 97,
+    "acc": 1,
+    "tmax": 1.5,
+    "tout": 2,
+    "ipre": 20,
+    "nrep": 3,
+    "rloop": 40,
+    "lloop": 3,
+    "imake": 600,
+    "mode": "auto",
+    "rman": 47,
+    "rtol": 5,
+    "resistor_heating": [
+     0.0004,
+     3.0
+    ]
+   }
+  }
+ }
+}

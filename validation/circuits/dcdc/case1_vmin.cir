@@ -1,0 +1,26 @@
+* 48 V to 12 V buck, 600 W, 2 phases, Vin = 36 V, D = 0.33702
+Vin in 0 36
+.param D=0.33701741726685497 T=5e-06
+.model SW SW(ron=0.003305080864271219 roff=1Meg vt=0.5 vh=0.1)
+Bg0 g0 0 V=((time/T+1.0) - floor(time/T+1.0)) < D ? 1 : 0
+Bn0 n0 0 V=1-V(g0)
+Vh0 in in0 0
+Sh0 in0 x0 g0 0 SW
+Sl0 x0 0 n0 0 SW
+Vl0 x0 y0 0
+L0 y0 q0 6.799999999999999e-06 IC=22.058823529411764
+Rd0 q0 out 0.002
+Bg1 g1 0 V=((time/T+0.5) - floor(time/T+0.5)) < D ? 1 : 0
+Bn1 n1 0 V=1-V(g1)
+Vh1 in in1 0
+Sh1 in1 x1 g1 0 SW
+Sl1 x1 0 n1 0 SW
+Vl1 x1 y1 0
+L1 y1 q1 6.799999999999999e-06 IC=26.49510367792372
+Rd1 q1 out 0.002
+Rc out c 0.002
+Co c 0 0.00021999999999999998 IC=12
+Rl out 0 0.24
+.tran 1.2500000000000001e-08 0.0007350000000000001 0.000705 1.2500000000000001e-08 uic
+.options method=trap reltol=1e-4
+.end

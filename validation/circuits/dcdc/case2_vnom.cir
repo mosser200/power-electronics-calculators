@@ -1,0 +1,26 @@
+* 24 V to 48 V boost, 500 W, 2 phases, Vin = 24 V, D = 0.50109
+Vin in 0 24
+.param D=0.5010938865743368 T=6.666666666666667e-06
+.model SW SW(ron=0.003029601581033539 roff=1Meg vt=0.5 vh=0.1)
+Bg0 g0 0 V=((time/T+1.0) - floor(time/T+1.0)) < D ? 1 : 0
+Bn0 n0 0 V=1-V(g0)
+Sl0 x0 0 g0 0 SW
+Sh0 x0 o0 n0 0 SW
+Vh0 o0 out 0
+Vl0 in y0 0
+L0 y0 q0 2.2000000000000003e-05 IC=8.621324119260203
+Rd0 q0 x0 0.002
+Bg1 g1 0 V=((time/T+0.5) - floor(time/T+0.5)) < D ? 1 : 0
+Bn1 n1 0 V=1-V(g1)
+Sl1 x1 0 g1 0 SW
+Sh1 x1 o1 n1 0 SW
+Vh1 o1 out 0
+Vl1 in y1 0
+L1 y1 q1 2.2000000000000003e-05 IC=12.24974958382051
+Rd1 q1 x1 0.002
+Rc out c 0.002
+Co c 0 0.00021999999999999998 IC=48
+Rl out 0 4.608
+.tran 1.6666666666666667e-08 0.004666666666666667 0.004626666666666667 1.6666666666666667e-08 uic
+.options method=trap reltol=1e-4
+.end

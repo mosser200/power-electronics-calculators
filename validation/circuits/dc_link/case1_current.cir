@@ -1,0 +1,40 @@
+* 800 V, 100 kW, M = 0.9, cos phi 0.85, stiff bus
+Vm s 0 800
+Vb s dc 0
+.model SW SW(ron=0.001 roff=1Meg vt=0 vh=1u)
+.model DF D(IS=1e-9 N=0.05 RS=1m)
+Vcar car 0 PULSE(-1 1 0 2.4999000000000002e-05 2.4999000000000002e-05 1n 5e-05)
+Br0 r0 0 V=0.9*cos(314.1592653589793*time+0)
+Br1 r1 0 V=0.9*cos(314.1592653589793*time+-2.0943951023931953)
+Br2 r2 0 V=0.9*cos(314.1592653589793*time+2.0943951023931953)
+Bz z 0 V=-0.5*(max(max(V(r0),V(r1)),V(r2))+min(min(V(r0),V(r1)),V(r2)))
+Bp0 p0 0 V=V(r0)+V(z)-V(car)-0.0008
+Bn0 n0 0 V=V(car)-V(r0)-V(z)-0.0008
+Sp0 dc a0 p0 0 SW
+Vdp0 a0 u0 0
+Dp0 u0 dc DF
+Sn0 u0 b0 n0 0 SW
+Vdn0 b0 0 0
+Dn0 0 u0 DF
+Bp1 p1 0 V=V(r1)+V(z)-V(car)-0.0008
+Bn1 n1 0 V=V(car)-V(r1)-V(z)-0.0008
+Sp1 dc a1 p1 0 SW
+Vdp1 a1 u1 0
+Dp1 u1 dc DF
+Sn1 u1 b1 n1 0 SW
+Vdn1 b1 0 0
+Dn1 0 u1 DF
+Bp2 p2 0 V=V(r2)+V(z)-V(car)-0.0008
+Bn2 n2 0 V=V(car)-V(r2)-V(z)-0.0008
+Sp2 dc a2 p2 0 SW
+Vdp2 a2 u2 0
+Dp2 u2 dc DF
+Sn2 u2 b2 n2 0 SW
+Vdn2 b2 0 0
+Dn2 0 u2 DF
+Bi0 u0 0 I=217.86492374727672*cos(314.1592653589793*time+-0.5548110329800715)
+Bi1 u1 0 I=217.86492374727672*cos(314.1592653589793*time+-2.6492061353732668)
+Bi2 u2 0 I=217.86492374727672*cos(314.1592653589793*time+1.5395840694131238)
+.tran 2e-07 21m 1m 2e-07 uic
+.options reltol=1e-3
+.end

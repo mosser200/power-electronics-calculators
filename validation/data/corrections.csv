@@ -1,0 +1,28 @@
+tool,case,quantity,unit,before,after,reference,gap_before_pct,gap_after_pct
+power-factor-calculator,"360 W PFC, 270 uF","output ripple, peak to peak",V,5.7885,11.577,11.578,-50.006,-0.011143
+snubber-calculator,"20 V half bridge, Nexperia AN11160 values",loss in Rs,W,0.10421,0.2494,0.24916,-58.175,0.097086
+snubber-calculator,"400 V SiC leg, 25 nH and 200 pF",loss in Rs,W,2.1612,5.2812,5.2802,-59.069,0.019507
+inductor-design-calculator,"ETD 44/22/15, 0.2 mm",inductance factor,nH,720.4,764.56,862,-16.427,-11.304
+inductor-design-calculator,"ETD 44/22/15, 0.5 mm",inductance factor,nH,361.26,420.41,438,-17.52,-4.0155
+inductor-design-calculator,"ETD 44/22/15, 1.0 mm",inductance factor,nH,197.32,258.88,262,-24.689,-1.1922
+inductor-design-calculator,"ETD 44/22/15, 1.5 mm",inductance factor,nH,135.72,195.68,194,-30.04,0.86425
+inductor-design-calculator,"ETD 49/25/16, 0.5 mm",inductance factor,nH,422.27,484.17,525,-19.568,-7.7764
+inductor-design-calculator,"ETD 49/25/16, 1.0 mm",inductance factor,nH,235.08,302.32,314,-25.134,-3.7205
+inductor-design-calculator,"ETD 49/25/16, 1.5 mm",inductance factor,nH,162.88,229.56,230,-29.184,-0.18914
+inductor-design-calculator,"ETD 49/25/16, 2.0 mm",inductance factor,nH,124.61,189.62,188,-33.721,0.86186
+battery-cold-plate-calculator,"12 channels 30 x 3 mm, laminar",pressure drop,kPa,1.694,1.4947,1.4924,13.51,0.15312
+battery-cold-plate-calculator,"12 channels 30 x 3 mm, laminar","wall above coolant at the outlet, bound",K,16.358,18.224,16.075,1.7607,13.364
+battery-cold-plate-calculator,"20 channels 10 x 1 mm, laminar",pressure drop,kPa,8.575,7.566,7.5552,13.498,0.14282
+battery-cold-plate-calculator,"20 channels 10 x 1 mm, laminar","wall above coolant at the outlet, bound",K,14.723,16.401,15.703,-6.2422,4.4482
+battery-cold-plate-calculator,"30 square channels 3 x 3 mm, laminar",pressure drop,kPa,3.111,1.8445,1.841,68.989,0.19348
+battery-cold-plate-calculator,"30 square channels 3 x 3 mm, laminar","wall above coolant at the outlet, bound",K,28.791,57.764,38.518,-25.253,49.967
+battery-cold-plate-calculator,"8 channels 10 x 5 mm, laminar",pressure drop,kPa,0.408,0.26447,0.26395,54.576,0.19948
+battery-cold-plate-calculator,"8 channels 10 x 5 mm, laminar","wall above coolant at the outlet, bound",K,26.991,41.506,30.342,-11.043,36.793
+lcl-filter-designer,"100 kW, 400 V, 10 kHz","ripple in L1, peak to peak",A,41.121,43.841,45.819,-10.252,-4.3158
+lcl-filter-designer,"250 kW, 690 V, 4 kHz, dead time 2 us","ripple in L1, peak to peak",A,59.506,63.452,66.802,-10.923,-5.0145
+gate-driver-calculator,"SiC, 800 V, 20 A, Rg 4.7 ohm",dv/dt at turn-off,V/ns,309.2,187.87,172.04,79.72,9.1994
+gate-driver-calculator,"SiC, 800 V, 30 A, Rg 10 and 5 ohm",dv/dt at turn-off,V/ns,319.63,281.8,197.53,61.813,42.664
+gate-driver-calculator,SiC with 15 nH in the gate loop,dv/dt at turn-off,V/ns,520.01,187.87,197.53,163.26,-4.8909
+gate-driver-calculator,SiC turning off only 1 A,dv/dt at turn-off,V/ns,221.36,9.3935,10.139,2083.2,-7.3565
+dcdc-power-stage-designer,"12 V to 1 V buck, 40 A, 5 mohm in the path","inductor ripple, nominal input",A,8.3333,9.8182,10.009,-16.739,-1.9035
+battery-life-calculator,"8 A for 10 min, 1 A for 50 min, 50 Ah",runtime with a repeated profile,h,24.1,23.021,23.021,4.6879,0

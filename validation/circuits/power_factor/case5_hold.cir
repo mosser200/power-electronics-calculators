@@ -1,0 +1,5 @@
+* hold-up
+Bl o 0 I=360/V(o)
+Co o 0 270u IC=390
+.tran 5u 30m 0 5u uic
+.end

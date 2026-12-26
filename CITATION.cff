@@ -9,8 +9,8 @@ authors:
 repository-code: "https://github.com/mosser200/power-electronics-calculators"
 url: "https://yasser-engineering.com/tools/"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-23"
+version: "1.1.0"
+date-released: "2026-12-26"
 keywords:
   - power-electronics
   - battery-management-system

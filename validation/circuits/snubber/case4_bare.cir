@@ -1,0 +1,8 @@
+* same leg, Coss that varies with voltage, no snubber
+Vd s 0 400
+Lp s x 2.5000000000000002e-08 IC=10
+Dp 0 x DJ
+.model DJ D(IS=1e-18 CJO=2.1750448743056583e-09 VJ=2 M=0.45)
+Rp x 0 559.0169943749474
+.tran 7.0248147310407265e-12 1.6859555354497743e-07 0 7.0248147310407265e-12 uic
+.end

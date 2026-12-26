@@ -1,0 +1,11 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+battery-heat-generation-calculator,"26650 cell, 3 Ah, 1C, no cooling",normal,heat of the discharge,J,926.64,926.64,-1.12369e-10,
+battery-heat-generation-calculator,"26650 cell, 3 Ah, 1C, no cooling",normal,highest temperature above ambient,K,9.73039,9.73039,-3.03776e-09,
+battery-heat-generation-calculator,"same cell, 2C, 10 W/m2K, R(T)",normal,heat of the discharge,J,1507.22,1507.22,-0.000155609,
+battery-heat-generation-calculator,"same cell, 2C, 10 W/m2K, R(T)",normal,highest temperature above ambient,K,9.3233,9.32339,-0.000970145,
+battery-heat-generation-calculator,"same cell, 1C with entropy table",normal,heat of the discharge,J,1179.85,1179.85,0.000646037,
+battery-heat-generation-calculator,"same cell, 1C with entropy table",normal,highest temperature above ambient,K,7.97014,7.97011,0.000283766,
+battery-heat-generation-calculator,"100 Ah prismatic, 28 mm, one cooled face",limit,heat of the discharge,J,27840,27840,-1.1191e-10,
+battery-heat-generation-calculator,"100 Ah prismatic, 28 mm, one cooled face",limit,highest temperature above ambient,K,0.512821,3.18889,-83.9185,hottest layer of the cell
+battery-heat-generation-calculator,"same small cell, resistance x 2.5 below 20 % SOC",limit,heat of the discharge,J,1791.5,1984.52,-9.72616,
+battery-heat-generation-calculator,"same small cell, resistance x 2.5 below 20 % SOC",limit,highest temperature above ambient,K,18.8121,20.8389,-9.72616,

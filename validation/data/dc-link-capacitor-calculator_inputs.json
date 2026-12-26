@@ -1,0 +1,110 @@
+{
+ "method": "ngspice, switched inverter with the calculated minimum capacitance",
+ "cases": {
+  "800 V, 100 kW, M = 0.9, cos phi 0.85": {
+   "zone": "normal",
+   "inputs": {
+    "topo": "vsi3",
+    "vdc": 800,
+    "load": "p",
+    "pkw": 100,
+    "iph": 150,
+    "m": 0.9,
+    "cosphi": 0.85,
+    "vout": 400,
+    "fsw": 20,
+    "vrip": 2,
+    "tech": "film",
+    "ta": 55,
+    "cunit": "",
+    "iunit": "",
+    "tref": 70,
+    "phase_ripple": 0
+   }
+  },
+  "800 V, 60 A, M = 0.5, cos phi 1": {
+   "zone": "normal",
+   "inputs": {
+    "topo": "vsi3",
+    "vdc": 800,
+    "load": "i",
+    "pkw": 100,
+    "iph": 60,
+    "m": 0.5,
+    "cosphi": 1,
+    "vout": 400,
+    "fsw": 20,
+    "vrip": 2,
+    "tech": "film",
+    "ta": 55,
+    "cunit": "",
+    "iunit": "",
+    "tref": 70,
+    "phase_ripple": 0
+   }
+  },
+  "buck 800 V to 400 V, 50 kW": {
+   "zone": "normal",
+   "inputs": {
+    "topo": "buck",
+    "vdc": 800,
+    "load": "p",
+    "pkw": 50,
+    "iph": 150,
+    "m": 0.9,
+    "cosphi": 0.85,
+    "vout": 400,
+    "fsw": 50,
+    "vrip": 2,
+    "tech": "film",
+    "ta": 55,
+    "cunit": "",
+    "iunit": "",
+    "tref": 70,
+    "phase_ripple": 0
+   }
+  },
+  "M = 1.15, cos phi 0.1": {
+   "zone": "limit",
+   "inputs": {
+    "topo": "vsi3",
+    "vdc": 800,
+    "load": "i",
+    "pkw": 100,
+    "iph": 150,
+    "m": 1.15,
+    "cosphi": 0.1,
+    "vout": 400,
+    "fsw": 20,
+    "vrip": 2,
+    "tech": "film",
+    "ta": 55,
+    "cunit": "",
+    "iunit": "",
+    "tref": 70,
+    "phase_ripple": 0
+   }
+  },
+  "phase current with 60 % ripple": {
+   "zone": "limit",
+   "inputs": {
+    "topo": "vsi3",
+    "vdc": 800,
+    "load": "i",
+    "pkw": 100,
+    "iph": 60,
+    "m": 0.7,
+    "cosphi": 0.95,
+    "vout": 400,
+    "fsw": 20,
+    "vrip": 2,
+    "tech": "film",
+    "ta": 55,
+    "cunit": "",
+    "iunit": "",
+    "tref": 70,
+    "phase_ripple": 0.6
+   }
+  }
+ }
+}

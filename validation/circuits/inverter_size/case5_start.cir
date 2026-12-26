@@ -1,0 +1,9 @@
+* first case, rms battery current for the fuse, start
+Vac a 0 SIN(0 325.27 50)
+Rl a m 15.202932551319646
+Ll m 0 0.04937020276775846
+Vb e 0 24
+Rb e b 1e-06
+Bdc b 0 I=-V(a)*I(Vac)/0.9/V(b)
+.tran 20u 0.3 0.28 20u
+.end

@@ -1,0 +1,16 @@
+* cutoff close to fsw: 1 uH, 0.1 uF at 800 kHz
+Vin s 0 0
+Llisn s a 100u IC=0.33
+Rlisn a m 100
+Clisn m 0 10u IC=0
+Cf a 0 9.999999999999998e-08 IC=0
+Lf a b 1e-06 IC=0.33
+Rs b c 1e-07
+Ls c d 1e-14
+Cin d 0 1.9999999999999998e-05 IC=0
+Rd b e 3.1622776601683795
+Cd e 0 3.9999999999999993e-07 IC=0
+Isw b 0 PULSE(0 3 0 5n 5n 1.325e-07 1.25e-06)
+.tran 3.1250000000000003e-09 0.00125 0.0012000000000000001 3.1250000000000003e-09 uic
+.options reltol=1e-5 method=gear
+.end

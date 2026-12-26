@@ -1,0 +1,8 @@
+* copper trace as a shunt, 3900 ppm/K: node h is the shunt temperature in Celsius
+Bh 0 h I=0.9*(1+0.0039*(V(h)-25))
+Rh h amb 60
+Va amb 0 25
+Bs sh 0 V=0.004019999999999999*(1+0.0039*(V(h)-25))+0.0*(V(h)-V(amb))
+Bo out 0 V=(V(sh)+9.999999999999999e-06)*1.001
+.op
+.end

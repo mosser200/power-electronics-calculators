@@ -1,0 +1,20 @@
+* flyback clamp, slow diode (500 ns recovery)
+Vin in 0 375
+Lk in a 0.00015 IC=0
+Lm a d 0.0019488805970149254 IC=0
+* the ideal secondary clamps the magnetising inductance at the reflected voltage
+Dr d r DS
+Vr r a 75
+Sq d 0 g 0 SW
+Vg g 0 PULSE(0 1 0 5n 5n 2.238805970149254e-06 1.4925373134328359e-05)
+.model SW SW(ron=10m roff=100Meg vt=.5 vh=.1)
+Dc d k DC
+Cc k in 1.0666666666666666e-08 IC=150
+Rc k in 13992.537313432837
+Cd d 0 20p IC=0
+Rd d in 100k
+.model DS D(IS=1e-9 N=1 RS=0.2)
+.model DC D(IS=1e-9 N=1 RS=0.2 CJO=5p TT=5e-07)
+.tran 1.4925373134328357e-08 0.0008955223880597015 0.0005970149253731343 1.4925373134328357e-08 uic
+.options reltol=1e-3 method=gear
+.end

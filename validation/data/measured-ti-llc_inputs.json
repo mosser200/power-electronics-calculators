@@ -1,0 +1,41 @@
+{
+ "method": "TI test report PMP31342 (SLVT223): 123 kHz resonance, 70 to 222 kHz at full load",
+ "cases": {
+  "225 V in, 297 W": {
+   "zone": "measured",
+   "inputs": {
+    "vdc_min": 225,
+    "vdc_nom": 387,
+    "vdc_max": 450,
+    "vout": 48.4,
+    "pout": 301.99159663865544,
+    "fr_khz": 123.0,
+    "fmax_khz": 222,
+    "td_ns": 200,
+    "czvs_pf": 300,
+    "kq": 0.9,
+    "n_override": 4,
+    "q_override": 0.1887487338329387,
+    "lam_override": 0.2937940930288174
+   }
+  },
+  "450 V in, 297 W": {
+   "zone": "measured",
+   "inputs": {
+    "vdc_min": 225,
+    "vdc_nom": 387,
+    "vdc_max": 450,
+    "vout": 48.4,
+    "pout": 301.99159663865544,
+    "fr_khz": 123.0,
+    "fmax_khz": 222,
+    "td_ns": 200,
+    "czvs_pf": 300,
+    "kq": 0.9,
+    "n_override": 4,
+    "q_override": 0.1887487338329387,
+    "lam_override": 0.2937940930288174
+   }
+  }
+ }
+}

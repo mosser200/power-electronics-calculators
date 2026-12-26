@@ -1,0 +1,137 @@
+{
+ "method": "finite-volume solution of the flow and heat equations in one channel",
+ "cases": {
+  "12 channels 30 x 3 mm, laminar": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "solve_flow",
+    "channel_shape": "rectangular",
+    "q_heat_w": 3000,
+    "t_in_c": 15,
+    "dt_clnt_c": 5,
+    "n_channels": 12,
+    "ch_width_mm": 30,
+    "ch_height_mm": 3,
+    "ch_length_m": 1.2,
+    "rho_kg_m3": 1070,
+    "cp_j_kgk": 3264,
+    "mu_pa_s": 0.0055,
+    "k_w_mk": 0.43,
+    "f_p_add": 0,
+    "eta_pump": 0.5,
+    "t_tim_mm": 0,
+    "k_tim_w_mk": 2
+   }
+  },
+  "20 channels 10 x 1 mm, laminar": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "solve_flow",
+    "channel_shape": "rectangular",
+    "q_heat_w": 1500,
+    "t_in_c": 15,
+    "dt_clnt_c": 8,
+    "n_channels": 20,
+    "ch_width_mm": 10,
+    "ch_height_mm": 1,
+    "ch_length_m": 0.4,
+    "rho_kg_m3": 1070,
+    "cp_j_kgk": 3264,
+    "mu_pa_s": 0.0055,
+    "k_w_mk": 0.43,
+    "f_p_add": 0,
+    "eta_pump": 0.5,
+    "t_tim_mm": 0,
+    "k_tim_w_mk": 2
+   }
+  },
+  "6 round tubes of 8 mm, laminar": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "solve_flow",
+    "channel_shape": "circular",
+    "q_heat_w": 800,
+    "t_in_c": 15,
+    "dt_clnt_c": 5,
+    "n_channels": 6,
+    "ch_width_mm": 8,
+    "ch_height_mm": 3,
+    "ch_length_m": 1,
+    "rho_kg_m3": 1070,
+    "cp_j_kgk": 3264,
+    "mu_pa_s": 0.0055,
+    "k_w_mk": 0.43,
+    "f_p_add": 0,
+    "eta_pump": 0.5,
+    "t_tim_mm": 0,
+    "k_tim_w_mk": 2
+   }
+  },
+  "30 square channels 3 x 3 mm, laminar": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "solve_flow",
+    "channel_shape": "rectangular",
+    "q_heat_w": 1000,
+    "t_in_c": 15,
+    "dt_clnt_c": 5,
+    "n_channels": 30,
+    "ch_width_mm": 3,
+    "ch_height_mm": 3,
+    "ch_length_m": 0.5,
+    "rho_kg_m3": 1070,
+    "cp_j_kgk": 3264,
+    "mu_pa_s": 0.0055,
+    "k_w_mk": 0.43,
+    "f_p_add": 0,
+    "eta_pump": 0.5,
+    "t_tim_mm": 0,
+    "k_tim_w_mk": 2
+   }
+  },
+  "8 channels 10 x 5 mm, laminar": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "solve_flow",
+    "channel_shape": "rectangular",
+    "q_heat_w": 600,
+    "t_in_c": 15,
+    "dt_clnt_c": 5,
+    "n_channels": 8,
+    "ch_width_mm": 10,
+    "ch_height_mm": 5,
+    "ch_length_m": 0.8,
+    "rho_kg_m3": 1070,
+    "cp_j_kgk": 3264,
+    "mu_pa_s": 0.0055,
+    "k_w_mk": 0.43,
+    "f_p_add": 0,
+    "eta_pump": 0.5,
+    "t_tim_mm": 0,
+    "k_tim_w_mk": 2
+   }
+  },
+  "water, turbulent, milled walls (50 um roughness)": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "solve_flow",
+    "channel_shape": "rectangular",
+    "q_heat_w": 4000,
+    "t_in_c": 15,
+    "dt_clnt_c": 5,
+    "n_channels": 2,
+    "ch_width_mm": 12,
+    "ch_height_mm": 6,
+    "ch_length_m": 1.5,
+    "rho_kg_m3": 997,
+    "cp_j_kgk": 4180,
+    "mu_pa_s": 0.00089,
+    "k_w_mk": 0.606,
+    "f_p_add": 0,
+    "eta_pump": 0.5,
+    "t_tim_mm": 0,
+    "k_tim_w_mk": 2
+   }
+  }
+ }
+}

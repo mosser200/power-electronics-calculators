@@ -94,13 +94,13 @@
       "reynolds": 168.8,
       "prandtl": 41.749,
       "regime": "laminar",
-      "nusselt": 9.396,
-      "h_w_m2k": 740.72,
+      "nusselt": 9.28,
+      "h_w_m2k": 731.6,
       "t_out_c": 20.0,
-      "t_wall_max_c": 29.38,
-      "dp_kpa": 5.081,
-      "p_hyd_w": 0.873,
-      "p_pump_w": 1.746
+      "t_wall_max_c": 29.49,
+      "dp_kpa": 4.483,
+      "p_hyd_w": 0.77,
+      "p_pump_w": 1.54
     }
   },
   {
@@ -168,15 +168,15 @@
       "d_h_mm": 4.8,
       "reynolds": 518.8,
       "regime": "laminar",
-      "h_w_m2k": 1063.17,
+      "h_w_m2k": 1052.77,
       "dt_clnt_c": 3.58,
-      "dt_w2f_c": 13.06,
+      "dt_w2f_c": 13.19,
       "dt_tim_c": 9.26,
       "t_out_c": 28.58,
-      "t_wall_max_c": 41.64,
-      "t_cell_base_c": 50.9,
-      "dp_kpa": 28.646,
-      "p_pump_w": 11.458
+      "t_wall_max_c": 41.77,
+      "t_cell_base_c": 51.03,
+      "dp_kpa": 21.764,
+      "p_pump_w": 8.705
     }
   },
   {

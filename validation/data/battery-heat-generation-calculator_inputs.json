@@ -1,0 +1,95 @@
+{
+ "method": "explicit time march at 0.05 s written separately, and 1-D conduction inside the cell",
+ "cases": {
+  "26650 cell, 3 Ah, 1C, no cooling": {
+   "zone": "normal",
+   "inputs": {
+    "cap": 3.0,
+    "mass": 84.5,
+    "cp": 1127,
+    "r25": 28.6,
+    "tr": 25,
+    "acell": 63.7,
+    "cur": 1,
+    "dur": 60,
+    "soc0": 100,
+    "ta": 25,
+    "tmax": 60,
+    "h": 0
+   }
+  },
+  "same cell, 2C, 10 W/m2K, R(T)": {
+   "zone": "normal",
+   "inputs": {
+    "cap": 3.0,
+    "mass": 84.5,
+    "cp": 1127,
+    "r25": 28.6,
+    "tr": 25,
+    "acell": 63.7,
+    "cur": 2,
+    "dur": 28,
+    "soc0": 100,
+    "ta": 25,
+    "tmax": 60,
+    "h": 10,
+    "t2": 45,
+    "r2": 18
+   }
+  },
+  "same cell, 1C with entropy table": {
+   "zone": "normal",
+   "inputs": {
+    "cap": 3.0,
+    "mass": 84.5,
+    "cp": 1127,
+    "r25": 28.6,
+    "tr": 25,
+    "acell": 63.7,
+    "cur": 1,
+    "dur": 60,
+    "soc0": 100,
+    "ta": 25,
+    "tmax": 60,
+    "h": 5,
+    "ent": "0,-0.35\n20,-0.30\n40,0.10\n60,0.05\n80,-0.05\n100,-0.02"
+   }
+  },
+  "100 Ah prismatic, 28 mm, one cooled face": {
+   "zone": "limit",
+   "inputs": {
+    "cap": 100,
+    "mass": 2000,
+    "cp": 1000,
+    "r25": 0.8,
+    "tr": 25,
+    "acell": 520,
+    "cur": 1,
+    "dur": 58,
+    "soc0": 100,
+    "ta": 25,
+    "tmax": 60,
+    "h": 300,
+    "slab": "(0.028, 0.8)"
+   }
+  },
+  "same small cell, resistance x 2.5 below 20 % SOC": {
+   "zone": "limit",
+   "inputs": {
+    "cap": 3.0,
+    "mass": 84.5,
+    "cp": 1127,
+    "r25": 28.6,
+    "tr": 25,
+    "acell": 63.7,
+    "cur": 2,
+    "dur": 29,
+    "soc0": 100,
+    "ta": 25,
+    "tmax": 60,
+    "h": 0,
+    "knee": "2.5"
+   }
+  }
+ }
+}

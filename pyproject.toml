@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "power-electronics-calculators"
-version = "0.1.0"
-description = "Reference calculations for power converters, battery systems and thermal design"
+version = "1.1.0"
+description = "22 Python reference modules for power converters, battery systems and thermal design"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}

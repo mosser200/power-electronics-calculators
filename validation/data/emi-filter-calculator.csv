@@ -1,0 +1,14 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+emi-filter-calculator,"30 V to 3.3 V, 3 A, 800 kHz",normal,noise at fsw on the converter side,dBuV,76.1713,76.1756,-0.0491953,
+emi-filter-calculator,"30 V to 3.3 V, 3 A, 800 kHz",normal,attenuation of the LC section at fsw,dB,41.9154,41.8458,0.804487,
+emi-filter-calculator,"30 V to 3.3 V, 3 A, 800 kHz",bound,noise left at the line network,dBuV,40,34.3298,92.0918,the page targets this limit
+emi-filter-calculator,"48 V to 12 V, 10 A, 300 kHz",normal,noise at fsw on the converter side,dBuV,107.561,107.574,-0.151436,
+emi-filter-calculator,"48 V to 12 V, 10 A, 300 kHz",normal,attenuation of the LC section at fsw,dB,57.5613,57.5496,0.134001,
+emi-filter-calculator,"48 V to 12 V, 10 A, 300 kHz",bound,noise left at the line network,dBuV,50,50.0248,-0.285056,the page targets this limit
+emi-filter-calculator,"24 V to 12 V, 5 A, 400 kHz",normal,noise at fsw on the converter side,dBuV,95.2038,95.211,-0.0838588,
+emi-filter-calculator,"24 V to 12 V, 5 A, 400 kHz",normal,attenuation of the LC section at fsw,dB,49.2038,49.1738,0.344982,
+emi-filter-calculator,"24 V to 12 V, 5 A, 400 kHz",bound,noise left at the line network,dBuV,46,46.0372,-0.427367,the page targets this limit
+emi-filter-calculator,"first case, converter capacitor with 5 mohm and 1.5 nH",limit,noise at fsw on the converter side,dBuV,76.1713,70.8492,84.5458,
+emi-filter-calculator,"first case, converter capacitor with 5 mohm and 1.5 nH",limit,attenuation of the LC section at fsw,dB,41.9154,41.7823,1.54349,
+emi-filter-calculator,"first case, converter capacitor with 5 mohm and 1.5 nH",bound,noise left at the line network,dBuV,40,29.0669,252.091,the page targets this limit
+emi-filter-calculator,"cutoff close to fsw: 1 uH, 0.1 uF at 800 kHz",limit,attenuation of the LC section at fsw,dB,8.05079,3.62406,66.4704,

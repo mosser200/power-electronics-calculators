@@ -1,0 +1,16 @@
+* Si, 48 V, 20 A, 10 V drive
+Vd dd 0 48
+IL dd d 20
+Df d dd DF
+M1 d g 0 MT
+.model MT VDMOS(nchan vto=3.0 kp=40 cgs=1.8e-09 cgdmax=6e-10 cgdmin=3e-11 a=1 cjo=1.5e-09 vj=0.8 m=0.45 rd=0.003 rs=0.1m rg=1 is=1e-12 rb=10m)
+.model DF D(IS=1e-12 N=1 RS=20m CJO=20p)
+Vc c 0 PULSE(0 1 6e-08 0.5n 0.5n 6e-07 1)
+Bdr k 0 V=0+10*V(c)-I(Vg)*(V(c)>0.5 ? 6 : 3)
+Vg k k1 0
+Rgg g 0 1G
+Cgg g 0 1p
+Rgl k1 g 1m
+.tran 6e-11 1.261728e-06 0 1.2e-10
+.options reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=100 gmin=1e-9
+.end

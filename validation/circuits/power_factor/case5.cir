@@ -1,0 +1,6 @@
+* PFC output: rectified sine power into the capacitor, constant-power load
+Bi 0 o I=2*360*sin(295.3097094374406*time)^2/V(o)
+Bl o 0 I=360/V(o)
+Co o 0 270u IC=390
+.tran 5u 0.0851063829787234 0.0425531914893617 5u uic
+.end

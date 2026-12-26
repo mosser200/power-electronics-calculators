@@ -1,0 +1,8 @@
+* resonance: grid current for 1 V at the inverter
+V1 u 0 AC 1
+L1 u c 0.0006274292848380547
+Cf c 0 8.357222384577574e-05
+L2 c g 0.00029585609817606303
+Vg g 0 0
+.ac dec 20000 200 50000
+.end

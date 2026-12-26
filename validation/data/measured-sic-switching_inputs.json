@@ -1,0 +1,41 @@
+{
+ "method": "switching times of the Wolfspeed C3M0075120K data sheet",
+ "cases": {
+  "C3M0075120K, 800 V, 20 A, Rg = 0": {
+   "zone": "measured",
+   "inputs": {
+    "dev": "sic",
+    "qg": 53,
+    "qgs": 17,
+    "qgd": 18,
+    "vgl": -4,
+    "vgh": 15,
+    "vpl": 8.23021582733813,
+    "vth": 2.5,
+    "vthm": 1.8,
+    "rgi": 9,
+    "ciss": 1390,
+    "crss": 2,
+    "von": 15,
+    "voff": -4,
+    "roh": 0,
+    "rol": 0,
+    "rgon": 0,
+    "rgoff": 0,
+    "rcl": "",
+    "vdc": 800,
+    "fsw": 100,
+    "dvx": "",
+    "boot": "no",
+    "tdoff": 22,
+    "tdon": 13,
+    "dtpd": 25,
+    "kdt": 1.2,
+    "tset": 100,
+    "wav": "dc",
+    "ild": 20,
+    "vsd": 4
+   }
+  }
+ }
+}

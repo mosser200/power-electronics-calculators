@@ -1,0 +1,8 @@
+* 50 A, 1 mohm, 85 C ambient: node h is the shunt temperature in Celsius
+Bh 0 h I=1.225*(1+7.5e-05*(V(h)-25))
+Rh h amb 30
+Va amb 0 85
+Bs sh 0 V=0.0010049999999999998*(1+7.5e-05*(V(h)-25))+0.0*(V(h)-V(amb))
+Bo out 0 V=(V(sh)+9.999999999999999e-06)*1.001
+.op
+.end

@@ -1,0 +1,23 @@
+* six SiC devices, 50 W each, 0.15 K/W sink: 1 V = 1 K, 1 A = 1 W
+Va amb 0 45
+Rsa s amb 0.15
+I0 0 j0 50
+Rjc0 j0 c0 0.27
+Rcs0 c0 s 0.25
+I1 0 j1 50
+Rjc1 j1 c1 0.27
+Rcs1 c1 s 0.25
+I2 0 j2 50
+Rjc2 j2 c2 0.27
+Rcs2 c2 s 0.25
+I3 0 j3 50
+Rjc3 j3 c3 0.27
+Rcs3 c3 s 0.25
+I4 0 j4 50
+Rjc4 j4 c4 0.27
+Rcs4 c4 s 0.25
+I5 0 j5 50
+Rjc5 j5 c5 0.27
+Rcs5 c5 s 0.25
+.op
+.end

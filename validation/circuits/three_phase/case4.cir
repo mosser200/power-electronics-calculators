@@ -1,0 +1,42 @@
+* IGBT, 565 V, dead time 2 us at 16 kHz, 1.6 V drop
+.model SW SW(ron=0.008 roff=1Meg vt=0 vh=1u)
+.model DF D(IS=1e-9 N=0.05 RS=1m)
+Vdc dc 0 565
+Vcar car 0 PULSE(-1 1 0 3.1249e-05 3.1249e-05 1n 6.25e-05)
+Br0 r0 0 V=0.9*cos(314.1592653589793*time+0)
+Br1 r1 0 V=0.9*cos(314.1592653589793*time+-2.0943951023931953)
+Br2 r2 0 V=0.9*cos(314.1592653589793*time+2.0943951023931953)
+Bz z 0 V=-0.5*(max(max(V(r0),V(r1)),V(r2))+min(min(V(r0),V(r1)),V(r2)))
+Bp0 p0 0 V=V(r0)+V(z)-V(car)-0.064
+Bn0 n0 0 V=V(car)-V(r0)-V(z)-0.064
+Sp0 dc a0 p0 0 SW
+Vdp0 a0 u0 1.6
+Dp0 u0 dc DF
+Sn0 u0 b0 n0 0 SW
+Vdn0 b0 0 1.6
+Dn0 0 u0 DF
+Bp1 p1 0 V=V(r1)+V(z)-V(car)-0.064
+Bn1 n1 0 V=V(car)-V(r1)-V(z)-0.064
+Sp1 dc a1 p1 0 SW
+Vdp1 a1 u1 1.6
+Dp1 u1 dc DF
+Sn1 u1 b1 n1 0 SW
+Vdn1 b1 0 1.6
+Dn1 0 u1 DF
+Bp2 p2 0 V=V(r2)+V(z)-V(car)-0.064
+Bn2 n2 0 V=V(car)-V(r2)-V(z)-0.064
+Sp2 dc a2 p2 0 SW
+Vdp2 a2 u2 1.6
+Dp2 u2 dc DF
+Sn2 u2 b2 n2 0 SW
+Vdn2 b2 0 1.6
+Dn2 0 u2 DF
+R0 u0 l0 3.0
+L0 l0 n 0.0030000000000000005
+R1 u1 l1 3.0
+L1 l1 n 0.0030000000000000005
+R2 u2 l2 3.0
+L2 l2 n 0.0030000000000000005
+.tran 2.5e-07 25m 5m 2.5e-07
+.options reltol=1e-3
+.end

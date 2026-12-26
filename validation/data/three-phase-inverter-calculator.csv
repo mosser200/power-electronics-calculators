@@ -1,0 +1,6 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+three-phase-inverter-calculator,"SPWM, 700 V, M = 0.80",normal,fundamental line voltage,V,342.929,341.962,0.282616,
+three-phase-inverter-calculator,"SPWM ceiling, 565 V, M = 1",normal,fundamental line voltage,V,345.99,344.676,0.381474,
+three-phase-inverter-calculator,"SVPWM ceiling, 800 V, M = 1.1547",normal,fundamental line voltage,V,565.685,563.403,0.405156,
+three-phase-inverter-calculator,"IGBT, 565 V, dead time 2 us at 16 kHz, 1.6 V drop",limit,fundamental line voltage,V,311.391,281.683,10.5468,
+three-phase-inverter-calculator,"overmodulation, SPWM, M = 1.40",limit,fundamental line voltage,V,600.125,494.094,21.4597,the page flags M above 1.1547

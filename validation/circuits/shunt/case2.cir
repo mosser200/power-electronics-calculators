@@ -1,0 +1,8 @@
+* 200 A, 0.2 mohm: node h is the shunt temperature in Celsius
+Bh 0 h I=2.8800000000000003*(1+9.999999999999999e-05*(V(h)-25))
+Rh h amb 8
+Va amb 0 25
+Bs sh 0 V=0.0010049999999999998*(1+9.999999999999999e-05*(V(h)-25))+0.0*(V(h)-V(amb))
+Bo out 0 V=(V(sh)+4.9999999999999996e-06)*1.001
+.op
+.end

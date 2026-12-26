@@ -1,0 +1,18 @@
+* 12 V to 1 V buck, 40 A, 5 mohm in the path, Vin = 10 V, D = 0.12470
+Vin in 0 10
+.param D=0.12470397439719741 T=2e-06
+.model SW SW(ron=0.004175993599299353 roff=1Meg vt=0.5 vh=0.1)
+Bg0 g0 0 V=((time/T+1.0) - floor(time/T+1.0)) < D ? 1 : 0
+Bn0 n0 0 V=1-V(g0)
+Vh0 in in0 0
+Sh0 in0 x0 g0 0 SW
+Sl0 x0 0 n0 0 SW
+Vl0 x0 y0 0
+L0 y0 q0 2.2e-07 IC=35.90909090909091
+Rd0 q0 out 0.002
+Rc out c 0.001
+Co c 0 0.001 IC=1
+Rl out 0 0.025
+.tran 5e-09 0.00035 0.000338 5e-09 uic
+.options method=trap reltol=1e-4
+.end

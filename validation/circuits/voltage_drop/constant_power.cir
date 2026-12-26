@@ -1,0 +1,7 @@
+* 5 kW converter at the end of the cable, 48 V source
+V1 s 0 48
+Rc s l 0.033651376
+Bl l 0 I=5000/V(l)
+.nodeset v(l)=44
+.op
+.end

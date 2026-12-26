@@ -1,0 +1,132 @@
+{
+ "method": "ngspice, AC analysis of the complete network and transient with a constant-power load",
+ "cases": {
+  "input filter, 30 V, 75 W, RC damping": {
+   "zone": "normal",
+   "inputs": {
+    "solve": "lc",
+    "lv": 330,
+    "lu": "µH",
+    "cv": 470,
+    "cu": "µF",
+    "rl": 0,
+    "rc": 0,
+    "bias": 100,
+    "app": "in",
+    "vin": 30,
+    "pout": 75,
+    "effc": 100,
+    "damp": "rc",
+    "target": 1,
+    "rf": "",
+    "nb": "",
+    "fsw": 100,
+    "iout": 5,
+    "duty": 0.5,
+    "capacitor_esl_nh": 0
+   }
+  },
+  "buck output filter, 10 uH and 100 uF": {
+   "zone": "normal",
+   "inputs": {
+    "solve": "lc",
+    "lv": 10,
+    "lu": "µH",
+    "cv": 100,
+    "cu": "µF",
+    "rl": 8,
+    "rc": 5,
+    "bias": 100,
+    "app": "out",
+    "vin": 30,
+    "pout": 75,
+    "effc": 100,
+    "damp": "rc",
+    "target": 1,
+    "rf": "",
+    "nb": "",
+    "fsw": 300,
+    "iout": 5,
+    "duty": 0.5,
+    "rload": 1,
+    "di": 3,
+    "capacitor_esl_nh": 0
+   }
+  },
+  "input filter, 48 V, 480 W, RL damping": {
+   "zone": "normal",
+   "inputs": {
+    "solve": "lc",
+    "lv": 2.2,
+    "lu": "µH",
+    "cv": 47,
+    "cu": "µF",
+    "rl": 2,
+    "rc": 3,
+    "bias": 100,
+    "app": "in",
+    "vin": 48,
+    "pout": 480,
+    "effc": 100,
+    "damp": "rl",
+    "target": 0.35,
+    "rf": "",
+    "nb": "",
+    "fsw": 250,
+    "iout": 20,
+    "duty": 0.25,
+    "capacitor_esl_nh": 0
+   }
+  },
+  "same first filter, capacitor with 15 nH, 500 kHz": {
+   "zone": "limit",
+   "inputs": {
+    "solve": "lc",
+    "lv": 330,
+    "lu": "µH",
+    "cv": 470,
+    "cu": "µF",
+    "rl": 0,
+    "rc": 0,
+    "bias": 100,
+    "app": "in",
+    "vin": 30,
+    "pout": 75,
+    "effc": 100,
+    "damp": "rc",
+    "target": 1,
+    "rf": "",
+    "nb": "",
+    "fsw": 500,
+    "iout": 5,
+    "duty": 0.5,
+    "capacitor_esl_nh": 15
+   }
+  },
+  "undamped filter feeding a constant-power load": {
+   "zone": "limit",
+   "inputs": {
+    "solve": "lc",
+    "lv": 330,
+    "lu": "µH",
+    "cv": 470,
+    "cu": "µF",
+    "rl": 60,
+    "rc": 30,
+    "bias": 100,
+    "app": "in",
+    "vin": 30,
+    "pout": 150,
+    "effc": 100,
+    "damp": "none",
+    "target": 1,
+    "rf": "",
+    "nb": "",
+    "fsw": 100,
+    "iout": 5,
+    "duty": 0.5,
+    "capacitor_esl_nh": 0
+   }
+  }
+ }
+}

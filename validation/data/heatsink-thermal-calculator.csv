@@ -1,0 +1,6 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+heatsink-thermal-calculator,"one TO-220, 4 W",normal,junction above ambient,K,100,100,2.55795e-13,
+heatsink-thermal-calculator,"six SiC devices, 50 W each, 0.15 K/W sink",normal,junction above ambient,K,71,71,2.00153e-14,
+heatsink-thermal-calculator,"grease layer computed, two devices",normal,junction above ambient,K,69,69,2.05954e-14,
+heatsink-thermal-calculator,"60 W on a 200 x 200 x 6 mm aluminium base, source 20 x 15 mm",limit,junction above ambient,K,60,77.0161,-22.0942,
+heatsink-thermal-calculator,same on a 3 mm base,limit,junction above ambient,K,60,91.3981,-34.3531,

@@ -81,7 +81,7 @@ def pfc(Po, Vo, Vmin, fl, eff, pfa, fsw, rip, L=None, th=None, Vh=None, C=None):
     t = th * 1e-3 if th else 1 / fl
     Cmin = 2 * Po * t / (Vo**2 - Vh**2)
     Cu = C * 1e-6 if C else Cmin
-    Vpp = Iout / (2 * math.pi * 2 * fl * Cu)
+    Vpp = Iout / (2 * math.pi * fl * Cu)
     Ic2 = Iout / math.sqrt(2)
     Ichf = Iout * math.sqrt(16 * Vo / (3 * math.pi * Vr) - 1.5)
     Idr = math.sqrt(

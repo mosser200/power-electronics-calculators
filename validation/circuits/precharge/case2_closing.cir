@@ -1,0 +1,11 @@
+* 824 V, 360 uF, main contactor
+Vb b 0 824
+Vi b a 0
+S1 a c g 0 SW
+Vg g 0 PWL(0 0 1u 0 1.01u 1)
+.model SW SW(ron=1u roff=100Meg vt=.5 vh=.1)
+R1 c d 0.01
+L1 d v 4.9999999999999996e-06
+C1 v 0 0.000396 IC=791.04
+.tran 0.1u 3m 0 0.2u uic
+.end

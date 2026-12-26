@@ -1,0 +1,16 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+inductor-design-calculator,"100 uH, 12 A",normal,inductance obtained with the calculated gap,uH,100,139.923,-28.5323,"ETD 44/22/15, N = 27, gap 1.52 mm"
+inductor-design-calculator,"100 uH, 12 A",normal,gap needed for the target inductance,mm,1.52272,2.39756,-36.4887,
+inductor-design-calculator,"100 uH, 12 A",normal,peak flux density,T,0.299722,0.419381,-28.5323,
+inductor-design-calculator,"47 uH, 20 A",normal,inductance obtained with the calculated gap,uH,47,66.9735,-29.823,"ETD 49/25/16, N = 18, gap 1.76 mm"
+inductor-design-calculator,"47 uH, 20 A",normal,gap needed for the target inductance,mm,1.75807,2.83531,-37.9937,
+inductor-design-calculator,"47 uH, 20 A",normal,peak flux density,T,0.296998,0.423213,-29.823,
+inductor-design-calculator,"300 uH, 9 A",normal,inductance obtained with the calculated gap,uH,300,390.741,-23.2228,"ETD 54/28/19, N = 38, gap 1.61 mm"
+inductor-design-calculator,"300 uH, 9 A",normal,gap needed for the target inductance,mm,1.61454,2.26661,-28.7684,
+inductor-design-calculator,"300 uH, 9 A",normal,peak flux density,T,0.296053,0.3856,-23.2228,
+inductor-design-calculator,"330 uH, 5 A, low flux density",limit,inductance obtained with the calculated gap,uH,330,536.437,-38.483,"ETD 49/25/16, N = 63, gap 3.12 mm"
+inductor-design-calculator,"330 uH, 5 A, low flux density",limit,gap needed for the target inductance,mm,3.11926,6.00908,-48.0909,
+inductor-design-calculator,"330 uH, 5 A, low flux density",limit,peak flux density,T,0.148951,0.242129,-38.483,
+inductor-design-calculator,"22 uH, 45 A, large gap",limit,inductance obtained with the calculated gap,uH,22,32.2664,-31.8177,"ETD 54/28/19, N = 14, gap 3.06 mm"
+inductor-design-calculator,"22 uH, 45 A, large gap",limit,gap needed for the target inductance,mm,3.05567,4.99599,-38.8375,
+inductor-design-calculator,"22 uH, 45 A, large gap",limit,peak flux density,T,0.286224,0.419793,-31.8177,

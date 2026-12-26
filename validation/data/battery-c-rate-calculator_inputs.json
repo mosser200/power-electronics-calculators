@@ -1,0 +1,50 @@
+{
+ "method": "discharge data printed by cell and battery manufacturers",
+ "cases": {
+  "Samsung INR21700-50E, 1C": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "current",
+    "capacity_ah": 4.9,
+    "current_a": 4.9,
+    "source": "Samsung SDI specification INR21700-50E V1.0, discharge rate table: 97 % of 4.9 Ah at 1C"
+   }
+  },
+  "Samsung INR21700-50E, 2C": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "current",
+    "capacity_ah": 4.9,
+    "current_a": 9.8,
+    "source": "Samsung SDI specification INR21700-50E V1.0, discharge rate table: 95 % of 4.9 Ah at 2C"
+   }
+  },
+  "Yuasa NP7-12 lead-acid, 0.093C": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "current",
+    "capacity_ah": 7.0,
+    "current_a": 0.65,
+    "source": "EnerSys NP7-12 data sheet: 6.5 Ah at the 10 h rate, 0.65 A"
+   }
+  },
+  "Yuasa NP7-12 lead-acid, 0.17C": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "current",
+    "capacity_ah": 7.0,
+    "current_a": 1.19,
+    "source": "EnerSys NP7-12 data sheet: 5.95 Ah at the 5 h rate, 1.19 A"
+   }
+  },
+  "Yuasa NP7-12 lead-acid, 0.6C": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "current",
+    "capacity_ah": 7.0,
+    "current_a": 4.2,
+    "source": "EnerSys NP7-12 data sheet: 4.2 Ah at the 1 h rate, 4.20 A"
+   }
+  }
+ }
+}

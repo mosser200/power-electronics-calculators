@@ -1,0 +1,11 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+cell-balancing-calculator,"5 Ah cell 5 % too high, internal switches",normal,time to close the gap,h,3.86905,3.91667,-1.21581,
+cell-balancing-calculator,"5 Ah cell 5 % too high, internal switches",normal,energy burnt,Wh,1.05,1.03775,1.18047,
+cell-balancing-calculator,"100 Ah LFP cell 2 % too high, external 33 ohm",normal,time to close the gap,h,20.1807,20.1931,-0.0610738,
+cell-balancing-calculator,"100 Ah LFP cell 2 % too high, external 33 ohm",normal,energy burnt,Wh,6.64,6.63605,0.0594483,
+cell-balancing-calculator,"one low cell out of 12, 3 %, two at once",normal,time to close the gap,h,45.45,45.6083,-0.347159,
+cell-balancing-calculator,"one low cell out of 12, 3 %, two at once",normal,energy burnt,Wh,66,65.7867,0.32417,
+cell-balancing-calculator,5 Ah NMC cell 30 % too high,limit,time to close the gap,h,23.2143,24.2083,-4.10622,
+cell-balancing-calculator,5 Ah NMC cell 30 % too high,limit,energy burnt,Wh,6.3,6.04387,4.23784,
+cell-balancing-calculator,"two adjacent cells bled together, internal switches",limit,current in each switch,mA,64.6154,93.3333,-30.7692,
+cell-balancing-calculator,"two adjacent cells bled together, internal switches",limit,heat in each switch,mW,104.379,217.778,-52.071,

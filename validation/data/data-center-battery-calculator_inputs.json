@@ -1,0 +1,110 @@
+{
+ "method": "march of the backup discharge with a loss that grows with the C-rate",
+ "cases": {
+  "1 MW of IT, 2 h": {
+   "zone": "normal",
+   "inputs": {
+    "it_mw": 1,
+    "mode": "pue",
+    "pue": 2,
+    "other_mw": 1,
+    "critical_pct": 100,
+    "minutes": 120,
+    "dod_pct": 95,
+    "soh_pct": 80,
+    "c_max": 0.5,
+    "block_mwh": 5.015,
+    "block_mw": 2.5,
+    "smoothing": "off",
+    "swing_mw": 0.05,
+    "period_s": 1,
+    "hours_year": 8760,
+    "efficiency_pct": 96.0
+   }
+  },
+  "5 MW of IT, 4 h, PUE 1.3": {
+   "zone": "normal",
+   "inputs": {
+    "it_mw": 5,
+    "mode": "pue",
+    "pue": 1.3,
+    "other_mw": 1,
+    "critical_pct": 100,
+    "minutes": 240,
+    "dod_pct": 95,
+    "soh_pct": 80,
+    "c_max": 0.5,
+    "block_mwh": 5.015,
+    "block_mw": 2.5,
+    "smoothing": "off",
+    "swing_mw": 0.05,
+    "period_s": 1,
+    "hours_year": 8760,
+    "efficiency_pct": 96.0
+   }
+  },
+  "20 MW, 1 h, 1C containers": {
+   "zone": "normal",
+   "inputs": {
+    "it_mw": 20,
+    "mode": "pue",
+    "pue": 1.2,
+    "other_mw": 1,
+    "critical_pct": 100,
+    "minutes": 60,
+    "dod_pct": 95,
+    "soh_pct": 80,
+    "c_max": 1,
+    "block_mwh": 3.7,
+    "block_mw": 3.7,
+    "smoothing": "off",
+    "swing_mw": 0.05,
+    "period_s": 1,
+    "hours_year": 8760,
+    "efficiency_pct": 96.0
+   }
+  },
+  "2 MW, 10 min, 6C cabinets, efficiency kept at its 0.5C value": {
+   "zone": "limit",
+   "inputs": {
+    "it_mw": 2,
+    "mode": "pue",
+    "pue": 1,
+    "other_mw": 1,
+    "critical_pct": 100,
+    "minutes": 10,
+    "dod_pct": 95,
+    "soh_pct": 80,
+    "c_max": 6,
+    "block_mwh": 0.2,
+    "block_mw": 1.2,
+    "smoothing": "off",
+    "swing_mw": 0.05,
+    "period_s": 1,
+    "hours_year": 8760,
+    "efficiency_pct": 96.0
+   }
+  },
+  "2 MW, 5 min, 10C cabinets, efficiency kept at its 0.5C value": {
+   "zone": "limit",
+   "inputs": {
+    "it_mw": 2,
+    "mode": "pue",
+    "pue": 1,
+    "other_mw": 1,
+    "critical_pct": 100,
+    "minutes": 5,
+    "dod_pct": 95,
+    "soh_pct": 80,
+    "c_max": 10,
+    "block_mwh": 0.1,
+    "block_mw": 1,
+    "smoothing": "off",
+    "swing_mw": 0.05,
+    "period_s": 1,
+    "hours_year": 8760,
+    "efficiency_pct": 96.0
+   }
+  }
+ }
+}

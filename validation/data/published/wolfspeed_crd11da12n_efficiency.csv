@@ -1,0 +1,7 @@
+vdc_v,vac_v,pin_w,pout_w,source
+700,380,545.796,528.864,"Wolfspeed PRD-08373, table 7, CRD-11DA12N-K"
+700,380,5172.48,5128.04,"Wolfspeed PRD-08373, table 7"
+700,380,11175.6,11042.6,"Wolfspeed PRD-08373, table 7"
+850,380,558.501,535.921,"Wolfspeed PRD-08373, table 7"
+850,380,5122.51,5069.49,"Wolfspeed PRD-08373, table 7"
+850,380,11202.6,11046.9,"Wolfspeed PRD-08373, table 7"

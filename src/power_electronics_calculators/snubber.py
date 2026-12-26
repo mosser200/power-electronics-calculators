@@ -53,7 +53,7 @@ def rc(c):
         Cmin=L * I * I / V / V,
         ton=ton,
         Cmax=ton / (10 * Ru),
-        P26=fs / 2 * (Cu * V * V + L * I * I),
+        P26=fs * (Cu * V * V + 0.5 * C * V * V + 0.5 * L * I * I),
         P3=Cu * V * V * fs,
         dV0=I * math.sqrt(L / C),
         dVc=I * math.sqrt(L / (C + Cu)),

@@ -1,0 +1,8 @@
+* one TO-220, 4 W: 1 V = 1 K, 1 A = 1 W
+Va amb 0 50
+Rsa s amb 20.87
+I0 0 j0 4
+Rjc0 j0 c0 3
+Rcs0 c0 s 1.13
+.op
+.end

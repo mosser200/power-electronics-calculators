@@ -1,0 +1,16 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+llc-resonant-converter-calculator,"390 V to 200 V, 400 W",normal,"lowest frequency, Vmin, full load",kHz,78.9984,90.015,-12.2386,current at turn-on -2.02 A
+llc-resonant-converter-calculator,"390 V to 200 V, 400 W",normal,"frequency at Vnom, full load (design: fr)",kHz,120,120.104,-0.0865256,current at turn-on -1.95 A
+llc-resonant-converter-calculator,"390 V to 200 V, 400 W",normal,"highest frequency, Vmax, no load",kHz,150,165.721,-9.48644,
+llc-resonant-converter-calculator,"800 V to 50 V, 6 kW",normal,"lowest frequency, Vmin, full load",kHz,128.479,148.901,-13.715,current at turn-on -10.70 A
+llc-resonant-converter-calculator,"800 V to 50 V, 6 kW",normal,"frequency at Vnom, full load (design: fr)",kHz,200,200.12,-0.0601388,current at turn-on -9.66 A
+llc-resonant-converter-calculator,"800 V to 50 V, 6 kW",normal,"highest frequency, Vmax, no load",kHz,300,334.358,-10.2759,
+llc-resonant-converter-calculator,"400 V to 48 V, 1 kW",normal,"lowest frequency, Vmin, full load",kHz,54.09,63.7324,-15.1296,current at turn-on -3.57 A
+llc-resonant-converter-calculator,"400 V to 48 V, 1 kW",normal,"frequency at Vnom, full load (design: fr)",kHz,100,100.025,-0.0249348,current at turn-on -3.06 A
+llc-resonant-converter-calculator,"400 V to 48 V, 1 kW",normal,"highest frequency, Vmax, no load",kHz,160,178.701,-10.4651,
+llc-resonant-converter-calculator,"wide input, 250 to 420 V",limit,"lowest frequency, Vmin, full load",kHz,51.9472,58.3773,-11.0147,current at turn-on -2.67 A
+llc-resonant-converter-calculator,"wide input, 250 to 420 V",limit,"frequency at Vnom, full load (design: fr)",kHz,120,120.266,-0.221185,current at turn-on -2.20 A
+llc-resonant-converter-calculator,"wide input, 250 to 420 V",limit,"highest frequency, Vmax, no load",kHz,200,223.038,-10.3291,
+llc-resonant-converter-calculator,"12 V output, rectifier drop 0.7 V",limit,"lowest frequency, Vmin, full load",kHz,55.9524,58.6309,-4.56844,current at turn-on -1.27 A
+llc-resonant-converter-calculator,"12 V output, rectifier drop 0.7 V",limit,"frequency at Vnom, full load (design: fr)",kHz,100,81.3712,22.8937,current at turn-on -1.18 A
+llc-resonant-converter-calculator,"12 V output, rectifier drop 0.7 V",limit,"highest frequency, Vmax, no load",kHz,150,106.949,40.2544,

@@ -1,0 +1,16 @@
+* bridge rectifier, 230 V, 470 uF
+Bg e 0 V=325.2691193458119*sin(314.1592653589793*time)
+Vg e g 0
+Ls g a 0.0001
+Rs a a1 0.2
+D1 a1 p DI
+D2 n a1 DI
+D3 0 p DI
+D4 n 0 DI
+.model DI D(IS=1e-9 N=1 RS=5m CJO=100p)
+Cb p n 0.00047 IC=300
+Rl p n 400
+Rn n 0 10Meg
+.tran 10u 0.4 0.36 10u uic
+.options reltol=1e-3 method=gear cshunt=1e-11
+.end

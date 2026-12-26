@@ -1,0 +1,11 @@
+* undamped filter feeding a constant-power load
+Vs s 0 30
+Lf s a 0.00033 IC=5.05102572168219
+Rl a n 0.06
+Cf n b 0.00047 IC=29.726635395155764
+Rc b e 0.03
+Le e 0 1e-15
+Bp n 0 I=150.0/V(n)
+.tran 6.202664867716696e-06 0.019848527576693427 0 6.202664867716696e-06 uic
+.options reltol=1e-6 abstol=1e-9 vntol=1e-9
+.end

@@ -1,0 +1,6 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+mppt-charge-controller-calculator,"350 W module, 800 W/m2, 48 C, 24 V battery",normal,charge current,A,9.43134,9.43137,-0.000265881,
+mppt-charge-controller-calculator,"same, 12 V battery, 15 A limit",normal,charge current,A,15,15,0,
+mppt-charge-controller-calculator,"same, 48 V battery, 400 W/m2",normal,charge current,A,2.4183,2.4183,-0.000269083,
+mppt-charge-controller-calculator,"nameplate power typed for a summer noon, cell at 68 C",limit,charge current,A,13.0053,10.1329,28.3475,
+mppt-charge-controller-calculator,"nameplate power typed for a hazy day, 300 W/m2",limit,charge current,A,13.0704,3.7043,252.845,

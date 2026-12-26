@@ -1,0 +1,14 @@
+* Si, 48 V, 20 A, 10 V drive: gate charge at 5 mA
+Vd dd 0 48
+IL dd d 20
+Df d dd DF
+M1 d g 0 MT
+.model MT VDMOS(nchan vto=3.0 kp=40 cgs=1.8e-09 cgdmax=6e-10 cgdmin=3e-11 a=1 cjo=1.5e-09 vj=0.8 m=0.45 rd=0.003 rs=0.1m rg=1 is=1e-12 rb=10m)
+.model DF D(IS=1e-12 N=1 RS=20m CJO=20p)
+Ig 0 g 0.005
+Rgg g 0 1G
+Cgg g 0 1p
+.ic v(g)=0 v(d)=48.8
+.tran 1.944e-09 7.776e-06 0 1.944e-09
+.options reltol=2e-3 abstol=1e-7 vntol=1e-5 itl4=100
+.end

@@ -1,0 +1,10 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+measured-wolfspeed-13kw,"850 V, 10 kHz, 13 kW",measured,semiconductor loss against total loss,W,133.623,217.1,-38.4512,efficiency 98.99 % against 98.36 %
+measured-wolfspeed-13kw,"850 V, 16 kHz, 13 kW",measured,semiconductor loss against total loss,W,144.51,233.8,-38.1906,efficiency 98.91 % against 98.24 %
+measured-wolfspeed-13kw,"850 V, 20 kHz, 13 kW",measured,semiconductor loss against total loss,W,150.08,229.9,-34.7194,efficiency 98.87 % against 98.26 %
+measured-wolfspeed-13kw,"700 V, 10 kHz, 13 kW",measured,semiconductor loss against total loss,W,131.233,187.2,-29.8971,efficiency 99.01 % against 98.59 %
+measured-wolfspeed-13kw,"700 V, 16 kHz, 13 kW",measured,semiconductor loss against total loss,W,139.19,192.7,-27.7685,efficiency 98.95 % against 98.55 %
+measured-wolfspeed-13kw,"700 V, 20 kHz, 13 kW",measured,semiconductor loss against total loss,W,144.193,199.2,-27.6137,efficiency 98.91 % against 98.50 %
+measured-wolfspeed-13kw,"640 V, 10 kHz, 13 kW",measured,semiconductor loss against total loss,W,128.614,171.4,-24.9627,efficiency 99.02 % against 98.70 %
+measured-wolfspeed-13kw,"640 V, 16 kHz, 13 kW",measured,semiconductor loss against total loss,W,135.33,173.5,-21.9997,efficiency 98.97 % against 98.68 %
+measured-wolfspeed-13kw,"640 V, 20 kHz, 13 kW",measured,semiconductor loss against total loss,W,140.28,183.5,-23.553,efficiency 98.94 % against 98.61 %

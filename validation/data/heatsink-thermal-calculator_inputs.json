@@ -1,0 +1,95 @@
+{
+ "method": "thermal network in ngspice, and 3-D conduction in the base for concentrated sources",
+ "cases": {
+  "one TO-220, 4 W": {
+   "zone": "normal",
+   "inputs": {
+    "tim_mode": "direct",
+    "pd_w": 4,
+    "n_dev": 1,
+    "ta_c": 50,
+    "tj_max_c": 150,
+    "rth_jc": 3,
+    "rth_cs": 1.13,
+    "rvol_cm3": 500,
+    "rth_sa_cand": "",
+    "base": null
+   }
+  },
+  "six SiC devices, 50 W each, 0.15 K/W sink": {
+   "zone": "normal",
+   "inputs": {
+    "tim_mode": "direct",
+    "pd_w": 50,
+    "n_dev": 6,
+    "ta_c": 45,
+    "tj_max_c": 125,
+    "rth_jc": 0.27,
+    "rth_cs": 0.25,
+    "rvol_cm3": 500,
+    "rth_sa_cand": 0.15,
+    "base": null
+   }
+  },
+  "grease layer computed, two devices": {
+   "zone": "normal",
+   "inputs": {
+    "tim_mode": "calc",
+    "pd_w": 20,
+    "n_dev": 2,
+    "ta_c": 40,
+    "tj_max_c": 150,
+    "rth_jc": 0.8,
+    "rth_cs": 1.13,
+    "rvol_cm3": 500,
+    "rth_sa_cand": 1.2,
+    "tim_t_mm": 0.1,
+    "tim_k": 2,
+    "tim_a_mm2": 200,
+    "base": null
+   }
+  },
+  "60 W on a 200 x 200 x 6 mm aluminium base, source 20 x 15 mm": {
+   "zone": "limit",
+   "inputs": {
+    "tim_mode": "direct",
+    "pd_w": 60,
+    "n_dev": 1,
+    "ta_c": 40,
+    "tj_max_c": 150,
+    "rth_jc": 0.3,
+    "rth_cs": 0.2,
+    "rvol_cm3": 500,
+    "rth_sa_cand": 0.5,
+    "base": [
+     0.2,
+     0.2,
+     0.006,
+     0.02,
+     0.015
+    ]
+   }
+  },
+  "same on a 3 mm base": {
+   "zone": "limit",
+   "inputs": {
+    "tim_mode": "direct",
+    "pd_w": 60,
+    "n_dev": 1,
+    "ta_c": 40,
+    "tj_max_c": 150,
+    "rth_jc": 0.3,
+    "rth_cs": 0.2,
+    "rvol_cm3": 500,
+    "rth_sa_cand": 0.5,
+    "base": [
+     0.2,
+     0.2,
+     0.003,
+     0.02,
+     0.015
+    ]
+   }
+  }
+ }
+}

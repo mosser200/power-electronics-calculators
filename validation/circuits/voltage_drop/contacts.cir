@@ -1,0 +1,8 @@
+* 2 m loop with four bolted lugs and a fuse
+V1 s 0 48
+Rc s a 0.00046184899999999996
+Rl a b 80u
+Rf b l 200u
+I1 l 0 250
+.op
+.end

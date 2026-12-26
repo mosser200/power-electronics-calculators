@@ -1,0 +1,9 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+measured-ti-buck,"24 V in, 10 A",measured,total loss,W,2.02704,2.35602,-13.9635,efficiency 96.1 % against 95.5 % measured
+measured-ti-buck,"24 V in, 20 A",measured,total loss,W,5.38055,6.38298,-15.7047,efficiency 94.9 % against 94.0 % measured
+measured-ti-buck,"36 V in, 10 A",measured,total loss,W,2.30744,2.91005,-20.708,efficiency 95.6 % against 94.5 % measured
+measured-ti-buck,"36 V in, 20 A",measured,total loss,W,5.53961,6.95187,-20.3149,efficiency 94.8 % against 93.5 % measured
+measured-ti-buck,"48 V in, 10 A",measured,total loss,W,2.57613,3.19149,-19.2812,efficiency 95.1 % against 94.0 % measured
+measured-ti-buck,"48 V in, 20 A",measured,total loss,W,5.77863,8.10811,-28.7302,efficiency 94.5 % against 92.5 % measured
+measured-ti-buck,"72 V in, 10 A",measured,total loss,W,3.09748,4.94505,-37.362,efficiency 94.2 % against 91.0 % measured
+measured-ti-buck,"72 V in, 20 A",measured,total loss,W,6.33407,10.4972,-39.6597,efficiency 94.0 % against 90.5 % measured

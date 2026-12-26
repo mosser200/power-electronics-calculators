@@ -1,0 +1,75 @@
+{
+ "method": "gapped-core data published by TDK for the same cores (N87)",
+ "cases": {
+  "100 uH, 12 A": {
+   "zone": "normal",
+   "inputs": {
+    "luh": 100,
+    "idc": 12,
+    "dipp": 4,
+    "fsw": 40,
+    "bmax": 0.3,
+    "j": 4.5,
+    "ku": 0.4,
+    "tw": 85,
+    "mat": "n87"
+   }
+  },
+  "47 uH, 20 A": {
+   "zone": "normal",
+   "inputs": {
+    "luh": 47,
+    "idc": 20,
+    "dipp": 8,
+    "fsw": 40,
+    "bmax": 0.3,
+    "j": 5,
+    "ku": 0.4,
+    "tw": 85,
+    "mat": "n87"
+   }
+  },
+  "300 uH, 9 A": {
+   "zone": "normal",
+   "inputs": {
+    "luh": 300,
+    "idc": 9,
+    "dipp": 3,
+    "fsw": 40,
+    "bmax": 0.3,
+    "j": 4.5,
+    "ku": 0.4,
+    "tw": 85,
+    "mat": "n87"
+   }
+  },
+  "330 uH, 5 A, low flux density": {
+   "zone": "limit",
+   "inputs": {
+    "luh": 330,
+    "idc": 5,
+    "dipp": 2,
+    "fsw": 40,
+    "bmax": 0.15,
+    "j": 4.5,
+    "ku": 0.4,
+    "tw": 85,
+    "mat": "n87"
+   }
+  },
+  "22 uH, 45 A, large gap": {
+   "zone": "limit",
+   "inputs": {
+    "luh": 22,
+    "idc": 45,
+    "dipp": 12,
+    "fsw": 40,
+    "bmax": 0.3,
+    "j": 6,
+    "ku": 0.4,
+    "tw": 85,
+    "mat": "n87"
+   }
+  }
+ }
+}

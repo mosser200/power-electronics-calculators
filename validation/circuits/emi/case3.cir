@@ -1,0 +1,16 @@
+* 24 V to 12 V, 5 A, 400 kHz
+Vin s 0 0
+Llisn s a 100u IC=2.5
+Rlisn a m 100
+Clisn m 0 10u IC=0
+Cf a 0 2.076276490949406e-05 IC=0
+Lf a b 2.2e-06 IC=2.5
+Rs b c 1e-07
+Ls c d 1e-14
+Cin d 0 2.2e-05 IC=0
+Rd b e 0.31622776601683794
+Cd e 0 8.8e-05 IC=0
+Isw b 0 PULSE(0 5 0 5n 5n 1.2450000000000002e-06 2.5e-06)
+.tran 6.2500000000000005e-09 0.0025 0.0024000000000000002 6.2500000000000005e-09 uic
+.options reltol=1e-5 method=gear
+.end

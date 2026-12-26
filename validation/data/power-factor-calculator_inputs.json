@@ -1,0 +1,85 @@
+{
+ "method": "ngspice, waveforms of rectifiers and compensated loads, P/S measured directly",
+ "cases": {
+  "bridge rectifier, 230 V, 470 uF": {
+   "zone": "normal",
+   "inputs": {
+    "calc": "pf",
+    "pfin": "cos",
+    "cosf": 0.9953574295297163,
+    "thdi": 234.02045658274253,
+    "thdv": 0
+   }
+  },
+  "bridge rectifier with a 10 mH choke": {
+   "zone": "normal",
+   "inputs": {
+    "calc": "pf",
+    "pfin": "cos",
+    "cosf": 0.9521741549866866,
+    "thdi": 86.89841037867953,
+    "thdv": 0
+   }
+  },
+  "same rectifier, supply voltage with 5 % distortion": {
+   "zone": "limit",
+   "inputs": {
+    "calc": "pf",
+    "pfin": "cos",
+    "cosf": 0.9979460425005475,
+    "thdi": 242.11412359598063,
+    "thdv": 4.999943162498333
+   }
+  },
+  "300 kW from 0.75 to 0.90 with capacitors": {
+   "zone": "normal",
+   "inputs": {
+    "calc": "cap",
+    "pk": 300,
+    "pf1": 0.75,
+    "pf2": 0.9,
+    "conn": "d",
+    "ul": 400,
+    "fr": 50,
+    "ssc": 10000,
+    "tsn": null,
+    "tuk": null,
+    "thdl": null
+   }
+  },
+  "360 W PFC output stage, 270 uF": {
+   "zone": "normal",
+   "inputs": {
+    "calc": "pfc",
+    "po": 360,
+    "vo": 390,
+    "vmin": 85,
+    "fl": 47,
+    "eff": 94,
+    "pfa": 0.99,
+    "fsw": 118,
+    "rip": 40,
+    "lch": 327,
+    "thold": null,
+    "vhold": 300,
+    "cch": 270
+   }
+  },
+  "bank on a supply with a six-pulse drive": {
+   "zone": "limit",
+   "inputs": {
+    "calc": "cap",
+    "pk": 300,
+    "pf1": 0.75,
+    "pf2": 0.9,
+    "conn": "d",
+    "ul": 400,
+    "fr": 50,
+    "ssc": 10000,
+    "tsn": null,
+    "tuk": null,
+    "thdl": null
+   }
+  }
+ }
+}

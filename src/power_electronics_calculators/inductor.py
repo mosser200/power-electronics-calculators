@@ -60,7 +60,15 @@ def compute(p):
     R = rho85 * N * lN * 1e-3 / (Acu * 1e-6)
     r["noyau"] = name
     r["N"] = N
-    r["l_g (mm)"] = max(0.0, lg_cm * 10)
+    g0 = max(0.0, lg_cm * 10)
+    g = g0
+    for _ in range(60):
+        g = (
+            g0 * (1 + g / math.sqrt(Ae) * math.log(max(0.62 * le / g, 1)))
+            if g0
+            else 0.0
+        )
+    r["l_g (mm)"] = g
     r["A_cu (mm²)"] = Acu
     r["P_cu (W)"] = Irms * Irms * R
     return r

@@ -1,0 +1,70 @@
+{
+ "method": "ngspice, floating bus with insulation, Y capacitors and switched branch",
+ "cases": {
+  "400 V, weak negative pole": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "forward",
+    "v_dc_v": 400,
+    "r_isop_kohm": 10000,
+    "r_ison_kohm": 200,
+    "r_st_kohm": 68.1,
+    "r_sense_ohm": 120,
+    "c_y_nf": 10,
+    "second_reading": null
+   }
+  },
+  "800 V, 100 nF per pole": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "forward",
+    "v_dc_v": 800,
+    "r_isop_kohm": 10000,
+    "r_ison_kohm": 80,
+    "r_st_kohm": 68.1,
+    "r_sense_ohm": 120,
+    "c_y_nf": 100,
+    "second_reading": null
+   }
+  },
+  "800 V, both poles at 500 kohm": {
+   "zone": "normal",
+   "inputs": {
+    "mode": "forward",
+    "v_dc_v": 800,
+    "r_isop_kohm": 500,
+    "r_ison_kohm": 500,
+    "r_st_kohm": 250,
+    "r_sense_ohm": 300,
+    "c_y_nf": 220,
+    "second_reading": null
+   }
+  },
+  "400 V falling to 380 V between the two readings": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "forward",
+    "v_dc_v": 400,
+    "r_isop_kohm": 500,
+    "r_ison_kohm": 200,
+    "r_st_kohm": 68.1,
+    "r_sense_ohm": 120,
+    "c_y_nf": 10,
+    "second_reading": 380
+   }
+  },
+  "800 V, 2 uF per pole, read after one time constant": {
+   "zone": "limit",
+   "inputs": {
+    "mode": "forward",
+    "v_dc_v": 800,
+    "r_isop_kohm": 2000,
+    "r_ison_kohm": 400,
+    "r_st_kohm": 68.1,
+    "r_sense_ohm": 120,
+    "c_y_nf": 2000,
+    "second_reading": "1tau"
+   }
+  }
+ }
+}

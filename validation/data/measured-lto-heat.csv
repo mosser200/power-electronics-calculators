@@ -1,0 +1,4 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+measured-lto-heat,"LTO cell, 30 C, 8C discharge",measured,heat of the discharge,J,28400,28138,0.931125,resistance set by the 1C measurement alone
+measured-lto-heat,"LTO cell, 40 C, 8C discharge",measured,heat of the discharge,J,44088,43302,1.81516,resistance set by the 1C measurement alone
+measured-lto-heat,"LTO cell, 50 C, 8C discharge",measured,heat of the discharge,J,55616,50852,9.36836,resistance set by the 1C measurement alone

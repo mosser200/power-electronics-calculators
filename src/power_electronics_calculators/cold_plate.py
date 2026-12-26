@@ -141,10 +141,23 @@ def compute(inputs: dict[str, Any]) -> dict[str, Any]:
         else:
             gz_bp = 2.0 * re * pr * (d_h / ch_length_m)  # BatPaC Eq. 8.22
             n_exp = 3.592
-            nu = ((5.385**n_exp) + ((2.255 * (gz_bp ** (1.0 / 3.0))) ** n_exp)) ** (
+            z = min(w_m / h_m, h_m / w_m)
+            n1 = 5.385 - 6.072 * z + 5.852 * (z**2) - 2.481 * (z**3)
+            nu = ((n1**n_exp) + ((2.255 * (gz_bp ** (1.0 / 3.0))) ** n_exp)) ** (
                 1.0 / n_exp
-            )  # BatPaC Eq. 8.21
-            f_darcy = 96.0 / re  # BatPaC Eq. 8.12 parallel-plate laminar limit
+            )  # Rectangular laminar entrance/developed fit (one broad wall heated)
+            f_darcy = (
+                96.0
+                * (
+                    1.0
+                    - 1.3553 * z
+                    + 1.9467 * (z**2)
+                    - 1.7012 * (z**3)
+                    + 0.9564 * (z**4)
+                    - 0.2537 * (z**5)
+                )
+                / re
+            )  # Shah and London rectangular laminar friction factor
     else:
         regime = "turbulent"
         # MIT AHTT Eq. 7.42 (Filonenko) & Eq. 7.41 (Gnielinski)

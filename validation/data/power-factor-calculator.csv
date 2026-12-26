@@ -1,0 +1,9 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+power-factor-calculator,"bridge rectifier, 230 V, 470 uF",normal,true power factor,-,0.391117,0.39084,0.0709508,THD of the current 234 %
+power-factor-calculator,bridge rectifier with a 10 mH choke,normal,true power factor,-,0.718723,0.718701,0.00296715,THD of the current 87 %
+power-factor-calculator,"same rectifier, supply voltage with 5 % distortion",limit,true power factor,-,0.380489,0.375702,1.27397,THD of the current 242 %
+power-factor-calculator,300 kW from 0.75 to 0.90 with capacitors,normal,power factor after compensation,-,0.9,0.900052,-0.00578132,
+power-factor-calculator,300 kW from 0.75 to 0.90 with capacitors,normal,line current after compensation,A,481.125,481.24,-0.0238649,
+power-factor-calculator,"360 W PFC output stage, 270 uF",normal,output ripple at twice the line frequency,V,5.7885,11.5783,-50.0055,
+power-factor-calculator,"360 W PFC output stage, 270 uF",normal,capacitance for one line period of hold-up,uF,246.685,246.661,0.00987654,
+power-factor-calculator,bank on a supply with a six-pulse drive,limit,power factor after compensation,-,0.9,0.892108,0.884631,"resonance at rank 9.2, THD 13 %"

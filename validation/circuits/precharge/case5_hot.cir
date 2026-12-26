@@ -1,0 +1,11 @@
+* 850 V, 2 mF, resistor drifting 400 ppm/K
+Vb b 0 850
+Vi b a 0
+Br a v I=(V(a)-V(v))/(123.5*(1+0.0004*V(h)))
+Bh 0 h I=(V(a)-V(v))*(V(a)-V(v))/(123.5*(1+0.0004*V(h)))
+Ch h 0 3.0 IC=0
+C1 v 0 0.0024 IC=0
+Rl v 0 100000.0
+Bp v 0 I=V(v)>=400 ? 0/max(V(v),1) : 0
+.tran 0.0002028 4.056 0 0.0002028 uic
+.end

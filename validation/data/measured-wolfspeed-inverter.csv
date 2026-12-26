@@ -1,0 +1,9 @@
+tool,case,zone,quantity,unit,calculator,reference,gap_pct,note
+measured-wolfspeed-inverter,"700 V, 5.1 kW, 16 kHz assumed",measured,semiconductor loss against total loss,W,20.824,44.44,-53.1412,17 W are lost at 5 % load already
+measured-wolfspeed-inverter,"700 V, 5.1 kW, 32 kHz assumed",measured,semiconductor loss against total loss,W,26.3838,44.44,-40.6305,17 W are lost at 5 % load already
+measured-wolfspeed-inverter,"700 V, 11.0 kW, 16 kHz assumed",measured,semiconductor loss against total loss,W,85.4,133,-35.7895,17 W are lost at 5 % load already
+measured-wolfspeed-inverter,"700 V, 11.0 kW, 32 kHz assumed",measured,semiconductor loss against total loss,W,97.3953,133,-26.7705,17 W are lost at 5 % load already
+measured-wolfspeed-inverter,"850 V, 5.1 kW, 16 kHz assumed",measured,semiconductor loss against total loss,W,21.9217,53.02,-58.654,23 W are lost at 5 % load already
+measured-wolfspeed-inverter,"850 V, 5.1 kW, 32 kHz assumed",measured,semiconductor loss against total loss,W,28.9286,53.02,-45.4383,23 W are lost at 5 % load already
+measured-wolfspeed-inverter,"850 V, 11.0 kW, 16 kHz assumed",measured,semiconductor loss against total loss,W,88.8778,155.7,-42.9173,23 W are lost at 5 % load already
+measured-wolfspeed-inverter,"850 V, 11.0 kW, 32 kHz assumed",measured,semiconductor loss against total loss,W,104.287,155.7,-33.0203,23 W are lost at 5 % load already

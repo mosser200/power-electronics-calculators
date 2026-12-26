@@ -1,0 +1,10 @@
+* 400 V falling to 380 V between the two readings, branch on pole p
+Vb p n 400
+Rp p 0 500000.0
+Rn n 0 200000.0
+Cp p 0 1e-08 IC=285.7142857142857
+Cn n 0 1e-08 IC=-114.28571428571428
+Rst p s 68100.0
+Rse s 0 120
+.tran 2.7702803308201464e-06 0.013851401654100733 0 2.7702803308201464e-06 uic
+.end

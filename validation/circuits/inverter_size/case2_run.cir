@@ -1,0 +1,9 @@
+* 2.2 kW pump on 48 V, run
+Vac a 0 SIN(0 325.27 50)
+Rl a m 16.168163636363634
+Ll m 0 0.03592272588003145
+Vb e 0 48
+Rb e b 1e-06
+Bdc b 0 I=-V(a)*I(Vac)/0.92/V(b)
+.tran 20u 0.3 0.28 20u
+.end
